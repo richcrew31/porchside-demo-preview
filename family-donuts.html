@@ -1,0 +1,442 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Family Donuts · Hot Glazed Donuts Before Sunrise in Denham Springs</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
+
+.ic{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:root{--cocoa:#4a2c1f;--ink:#2e1a12;--peach:#ff9e6b;--pl:#ffe1c4;--glaze:#fff3dd;--cream:#fffaf0;--jam:#d6334a;--jamd:#a81f34;--mut:#7a5a48;--e:cubic-bezier(.16,1,.3,1);--s:cubic-bezier(.34,1.56,.64,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:Nunito,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:clip;font-size:1.04rem}
+svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Lilita One",Georgia,serif;font-weight:400;line-height:1.06;letter-spacing:.005em}
+h2{font-size:clamp(1.9rem,4.6vw,3.3rem)}
+h3{font-size:1.24rem}
+::selection{background:var(--peach);color:var(--ink)}
+:focus-visible{outline:3px solid var(--jam);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.7rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+.prog{position:fixed;top:0;left:0;height:4px;width:100%;transform:scaleX(0);transform-origin:0 50%;background:var(--jam);z-index:80}
+.paused *{animation-play-state:paused!important}
+.demonote{background:var(--cocoa);color:#ffe9d6;font-size:.78rem;position:relative;z-index:60}
+.demonote .wrap{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;padding:.25rem 0}
+.demonote b{color:var(--pl)}
+.pauser{margin-left:auto;min-height:44px;padding:.2rem .75rem;font:.72rem Nunito,sans-serif;font-weight:700;color:#ffe9d6;background:transparent;border:1px solid rgba(255,233,214,.4);border-radius:6px;cursor:pointer;transition:background .2s,color .2s}
+.pauser:hover{background:var(--pl);color:var(--ink)}
+header{position:sticky;top:0;z-index:55;background:rgba(255,250,240,.94);backdrop-filter:blur(10px);border-bottom:2px solid transparent;transition:border-color .3s,box-shadow .3s}
+header.on{border-color:var(--ink);box-shadow:0 12px 26px -20px rgba(46,26,18,.7)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.5rem 0}
+.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;min-height:46px;line-height:1}
+.brand-mark{width:46px;height:46px;flex:none}
+.brand-txt{font-family:"Lilita One",Georgia,serif;font-size:1.25rem;color:var(--ink)}
+.brand-txt small{display:block;font:800 .56rem Nunito,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--jam);margin-top:.25rem}
+.nav-links{display:flex;gap:1.3rem;list-style:none;font-weight:700;font-size:.88rem}
+.nav-links a{text-decoration:none;position:relative;padding:.35rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--peach);border-radius:3px;transform:scaleX(0);transform-origin:0 50%;transition:transform .3s var(--e)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{transform:scaleX(1)}
+.nav-cta{display:flex;align-items:center;gap:.5rem}
+.tel{display:inline-flex;align-items:center;gap:.4rem;min-height:46px;padding:.5rem 1rem;border-radius:999px;background:var(--jam);color:#fff;text-decoration:none;font-weight:800;font-size:.86rem;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);transition:transform .22s var(--s),box-shadow .22s,background .22s}
+.tel:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink);background:var(--jamd)}
+.tel:active{transform:scale(.97)}
+.tel svg{width:16px;height:16px}
+.updates{position:relative}
+.updates summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:.4rem;min-height:46px;padding:.5rem 1rem;border-radius:999px;background:var(--peach);color:var(--ink);font-weight:800;font-size:.86rem;border:2px solid var(--ink);transition:transform .22s var(--s),background .22s}
+.updates summary::-webkit-details-marker{display:none}
+.updates summary:hover{transform:translate(-2px,-2px);background:var(--pl)}
+.updates summary svg{width:15px;height:15px}
+.note-pop{position:absolute;right:0;top:calc(100% + .7rem);width:min(300px,86vw);background:#fffdf8;border:2px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--peach);padding:1rem 1.05rem;z-index:90;font-size:.88rem;line-height:1.5;text-align:left;color:var(--ink)}
+.note-pop strong{display:block;font-family:"Lilita One",Georgia,serif;font-weight:400;font-size:1.02rem;margin-bottom:.3rem;color:var(--jam)}
+.note-pop p+p{margin-top:.35rem;color:var(--mut)}
+.updates[open] .note-pop{animation:pop .28s var(--s)}
+@keyframes pop{from{opacity:0;transform:translateY(-8px) scale(.96)}
+to{opacity:1;transform:none}
+}
+.menu-btn{display:none;width:46px;height:46px;border:2px solid var(--ink);border-radius:12px;background:var(--cream);cursor:pointer;padding:0;place-items:center;flex-direction:column;gap:5px}
+.menu-btn span{display:block;width:20px;height:2.5px;background:var(--ink);border-radius:2px;transition:transform .3s var(--s)}
+.menu-btn[aria-expanded="true"] span:first-child{transform:translateY(3.75px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+.mmenu{position:fixed;inset:0;z-index:70;background:var(--cocoa);color:var(--glaze);display:flex;flex-direction:column;justify-content:center;padding:5rem 8vw 3rem;visibility:hidden;opacity:0;transform:translateY(-3%);transition:opacity .35s var(--e),transform .45s var(--e),visibility .45s}
+.mmenu.open{visibility:visible;opacity:1;transform:none}
+.mmenu a{font-family:"Lilita One",Georgia,serif;font-size:clamp(1.7rem,7.2vw,2.6rem);line-height:1.1;text-decoration:none;color:var(--glaze);display:flex;align-items:baseline;gap:.8rem;min-height:58px;padding:.4rem 0;border-bottom:1px dashed rgba(255,243,221,.3);opacity:0;transform:translateY(22px);transition:opacity .45s var(--e),transform .55s var(--e);transition-delay:calc(var(--i,0) * 70ms + 90ms)}
+.mmenu.open a{opacity:1;transform:none}
+.mmenu a span{font:800 .72rem Nunito,sans-serif;color:var(--peach);letter-spacing:.12em}
+.mfoot{margin-top:1.6rem;opacity:0;transition:opacity .5s .45s}
+.mmenu.open .mfoot{opacity:1}
+.mfoot a{font:800 .95rem Nunito,sans-serif;border:2px solid var(--ink);border-radius:999px;padding:.65rem 1.2rem;min-height:46px;background:var(--peach);color:var(--ink);justify-content:center;opacity:1;transform:none;transition-delay:0s;display:inline-flex}
+.mclose{position:absolute;top:1.1rem;right:5vw;width:46px;height:46px;border-radius:50%;border:2px solid var(--glaze);background:transparent;color:var(--glaze);font-size:1.3rem;cursor:pointer}
+.hero{position:relative;overflow:clip;background:linear-gradient(180deg,#ffd7b0 0%,#ffe9d2 46%,var(--cream) 100%);padding:clamp(1.8rem,4.2vw,3rem) 0 clamp(2rem,4.2vw,3.2rem)}
+.hgrid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.kick{display:inline-flex;align-items:center;gap:.5rem;font-weight:800;font-size:.74rem;letter-spacing:.15em;text-transform:uppercase;color:var(--jam);margin-bottom:.9rem}
+.kick::before{content:"";width:24px;height:3px;background:var(--ink);border-radius:2px}
+.hero h1{font-size:clamp(2.3rem,5.7vw,4.5rem);line-height:1.04}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .ln>
+span{display:inline-block;animation:rise .85s var(--e) both}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .ln:nth-child(3)>
+span{animation-delay:.24s}
+.hero h1 .pk{color:var(--jam)}
+@keyframes rise{from{transform:translateY(106%) rotate(1.5deg)}
+to{transform:none}
+}
+.hcopy{margin-top:1.05rem;max-width:33rem;color:#5a3a2a;font-size:1.05rem}
+.hcopy b{color:var(--ink)}
+.hact{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.35rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:52px;padding:.7rem 1.35rem;border-radius:999px;font-weight:800;font-size:.97rem;text-decoration:none;border:2px solid var(--ink);cursor:pointer;transition:transform .22s var(--s),box-shadow .22s,background .22s}
+.btn svg{width:18px;height:18px}
+.btn-j{background:var(--jam);color:#fff;box-shadow:5px 5px 0 var(--ink)}
+.btn-j:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink);background:var(--jamd)}
+.shop{display:grid;place-items:center}
+.shop svg{width:min(470px,92vw);overflow:visible}
+.win{transform-box:fill-box;transform-origin:center;animation:drop .9s var(--s) both}
+@keyframes drop{from{opacity:0;transform:translateY(-20px) scale(.94)}
+to{opacity:1;transform:none}
+}
+.neon{animation:neon 3.2s ease-in-out infinite}
+@keyframes neon{0%,100%{opacity:1}
+42%{opacity:1}
+45%{opacity:.35}
+48%{opacity:1}
+71%{opacity:.75}
+}
+.glow{animation:glow 3.2s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:.5}
+45%{opacity:.2}
+71%{opacity:.7}
+}
+.belt{animation:belt 4.2s linear infinite}
+@keyframes belt{to{transform:translateX(-70px)}
+}
+.steam{animation:steam 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}
+@keyframes steam{0%{opacity:0;transform:translateY(6px) scaleY(.7)}
+35%{opacity:.85}
+100%{opacity:0;transform:translateY(-26px) scaleY(1.15) skewX(6deg)}
+}
+.sunp{animation:sunp 6s ease-in-out infinite}
+@keyframes sunp{0%,100%{transform:translateY(0)}
+50%{transform:translateY(-8px)}
+}
+.sec{padding:clamp(3rem,6.4vw,5.4rem) 0;position:relative}
+.shead{max-width:44rem;margin-bottom:2rem}
+.shead .kick{margin-bottom:.55rem}
+.shead p{margin-top:.7rem;color:var(--mut);max-width:36rem}
+.case{background:var(--glaze);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:start}
+.adds{display:grid;gap:.55rem}
+.add{display:grid;grid-template-columns:1fr auto;gap:.7rem;align-items:center;text-align:left;width:100%;min-height:58px;padding:.55rem .9rem;border:2px solid var(--ink);border-radius:14px;background:#fffdf8;color:var(--ink);font:700 1rem Nunito,sans-serif;cursor:pointer;box-shadow:3px 3px 0 rgba(46,26,18,.16);transition:transform .28s var(--s),box-shadow .28s,background .28s}
+.add b{font-family:"Lilita One",Georgia,serif;font-weight:400;font-size:1.3rem;color:var(--jam);line-height:1}
+.add em{font-style:normal;font-weight:700;font-size:.82rem;color:var(--mut)}
+.add:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink);background:#fff}
+.add:active{transform:scale(.98)}
+.add:disabled{opacity:.45;cursor:default;transform:none;box-shadow:3px 3px 0 rgba(46,26,18,.16)}
+.boxwrap{background:var(--cocoa);color:var(--glaze);border:2px solid var(--ink);border-radius:20px;padding:1.3rem 1.35rem 1.35rem;box-shadow:8px 8px 0 var(--peach)}
+.boxwrap h3{font-size:1.5rem;display:flex;align-items:center;gap:.6rem}
+.boxwrap h3 svg{width:22px;height:22px;color:var(--peach)}
+.box{display:grid;grid-template-columns:repeat(6,1fr);gap:.45rem;margin:1rem 0 .8rem;background:#fffaef;border:2px solid var(--ink);border-radius:14px;padding:.6rem}
+.slot{aspect-ratio:1;border-radius:50%;border:2px dashed rgba(74,44,31,.32);display:grid;place-items:center;transition:transform .35s var(--s)}
+.slot.on{border-style:solid;border-color:var(--ink);background:radial-gradient(circle at 50% 50%,var(--ink) 0 15%,#f3c690 16% 29%,#e09a5c 30% 40%,var(--c,#ffd98a) 41% 100%);animation:slotin .45s var(--s) both}
+.slot.on:last-child{animation-name:slotin,pulse}
+@keyframes slotin{from{opacity:0;transform:scale(.3) rotate(-40deg)}
+to{opacity:1;transform:none}
+}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,158,107,.7)}
+50%{box-shadow:0 0 0 6px rgba(255,158,107,0)}
+}
+.bcount{font-size:.95rem;color:#ffd9c0}
+.bcount b{font-family:"Lilita One",Georgia,serif;font-weight:400;font-size:1.2rem;color:#fff;letter-spacing:.02em}
+.bmsg{font-weight:700;font-size:.95rem;margin:.35rem 0 .8rem;min-height:2.6em;color:#fff}
+.boxwrap .rst{font:800 .85rem Nunito,sans-serif;min-height:46px;padding:.5rem 1.1rem;border-radius:999px;border:2px solid var(--ink);background:var(--peach);color:var(--ink);cursor:pointer;transition:transform .22s var(--s),background .22s}
+.boxwrap .rst:hover{transform:translateY(-2px);background:var(--pl)}
+.track{height:270vh;position:relative;background:var(--ink);color:var(--glaze)}
+.stick{position:sticky;top:0;height:100vh;min-height:580px;overflow:hidden;display:grid;align-items:center}
+.stig{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;width:min(1120px,92vw);margin-inline:auto}
+.beats{display:grid}
+.beat{grid-area:1/1;transition:opacity .55s var(--e),transform .65s var(--e)}
+.js .beat{opacity:0;transform:translateY(16px);pointer-events:none}
+.js .stick[data-beat="1"] .b1,.js .stick[data-beat="2"] .b2,.js .stick[data-beat="3"] .b3{opacity:1;transform:none;pointer-events:auto}
+.beat h2{font-size:clamp(1.9rem,4.4vw,3.2rem)}
+.beat h2 em{font-style:normal;color:var(--peach)}
+.beat p{margin-top:.7rem;color:#e8d3c2;max-width:28rem}
+.rail{display:flex;gap:.5rem;margin-top:1.3rem;max-width:19rem}
+.rail i{height:6px;flex:1;border-radius:3px;background:rgba(255,243,221,.18);overflow:hidden;position:relative}
+.rail i::after{content:"";position:absolute;inset:0;background:var(--peach);transform-origin:0 50%;transform:scaleX(var(--f,0));transition:transform .25s linear}
+.stick[data-beat="2"] .rail i:nth-child(-n+2)::after,.stick[data-beat="3"] .rail i::after{--f:1}
+.scene{display:grid;place-items:center}
+.scene svg{width:100%;height:auto;max-height:68vh;overflow:visible}
+.sc-sky{transition:opacity .8s}
+.sc-sun{transform:translateY(120px);transition:transform 1.1s var(--e)}
+.stick[data-beat="2"] .sc-sun{transform:translateY(46px)}
+.stick[data-beat="3"] .sc-sun{transform:translateY(0)}
+.sc-h{transform-box:view-box;transform-origin:96px 96px;transform:rotate(-70deg);transition:transform 1.2s var(--e)}
+.stick[data-beat="2"] .sc-h{transform:rotate(-18deg)}
+.stick[data-beat="3"] .sc-h{transform:rotate(38deg)}
+.sc-d1,.sc-d2,.sc-d3{opacity:0;transition:opacity .5s}
+.stick[data-beat="2"] .sc-d1,.stick[data-beat="3"] .sc-d1{opacity:1}
+.stick[data-beat="3"] .sc-d2{opacity:1;transition-delay:.15s}
+.stick[data-beat="3"] .sc-d3{opacity:1;transition-delay:.3s}
+.owner{background:var(--cream)}
+.ogrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.8rem,5vw,3.4rem);align-items:center}
+.owner blockquote{font-family:"Lilita One",Georgia,serif;font-size:clamp(1.8rem,4vw,3rem);line-height:1.1;color:var(--ink);border-left:6px solid var(--peach);padding-left:1.1rem}
+.owner p{margin-top:.9rem;color:var(--mut);max-width:34rem}
+.idcard{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:1.4rem 1.45rem;box-shadow:8px 8px 0 var(--peach);position:relative;overflow:hidden}
+.idcard small{display:block;font:800 .66rem Nunito,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--jam)}
+.idcard h3{font-size:1.7rem;margin:.2rem 0 .3rem}
+.idcard ul{list-style:none;margin-top:.8rem;display:grid;gap:.45rem;font-size:.95rem;color:#5a3a2a}
+.idcard li{display:flex;gap:.55rem;align-items:flex-start}
+.idcard li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--jam);margin-top:.5rem;flex:none}
+.hours{background:var(--glaze);border-top:2px solid var(--ink)}
+.hgrid2{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.8rem,5vw,3.4rem);align-items:start}
+.addr{font-style:normal;margin-top:1.1rem;font-size:1.05rem;line-height:1.5;color:#5a3a2a}
+.addr b{display:block;font-family:"Lilita One",Georgia,serif;font-weight:400;font-size:1.15rem;color:var(--ink)}
+.links{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;align-items:center}
+.maplink{display:inline-flex;align-items:center;gap:.45rem;min-height:52px;padding:.5rem 1rem;border-radius:999px;border:2px solid var(--ink);background:#fff;font-weight:800;font-size:.9rem;text-decoration:none;transition:background .22s,transform .22s}
+.maplink:hover{background:var(--pl);transform:translateY(-2px)}
+.maplink svg{width:16px;height:16px}
+.hcard{background:var(--cocoa);color:var(--glaze);border:2px solid var(--ink);border-radius:18px;padding:1.35rem 1.5rem 1.4rem;box-shadow:8px 8px 0 var(--jam)}
+.hcard h3{display:flex;align-items:center;gap:.5rem;font-size:1.3rem;padding-bottom:.65rem;border-bottom:2px dashed rgba(255,243,221,.3);color:#fff}
+.hcard h3 svg{width:22px;height:22px;color:var(--peach)}
+.hcard td{padding:.65rem 0;border-bottom:1px dashed rgba(255,243,221,.24);font-weight:700}
+.hcard td:last-child{text-align:right;color:#fff}
+.hcard tr:last-child td{border-bottom:0}
+.hnote{margin-top:.8rem;background:var(--peach);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:.7rem .85rem;font-size:.88rem;font-weight:700;line-height:1.45;display:flex;gap:.55rem;align-items:flex-start}
+.hnote svg{width:18px;height:18px;flex:none;margin-top:3px}
+.hours .note-pop{left:0;right:auto}
+.cta{background:var(--jam);color:#fff;overflow:clip}
+.cta .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:clamp(2.5rem,5.8vw,4rem) 0}
+.cta h2{font-size:clamp(2rem,5.2vw,3.9rem);color:#fff}
+.cta h2 em{font-style:normal;color:var(--pl)}
+.cta p{margin-top:.8rem;color:#ffe2e6;max-width:32rem}
+.cta-actions{display:flex;flex-direction:column;gap:.8rem;align-items:flex-start}
+.cta .tel{background:var(--ink);color:#fff;border-color:#1d0f0a;box-shadow:4px 4px 0 var(--pl)}
+.cta .updates summary{background:var(--glaze)}
+footer{background:var(--cocoa);color:#f0d9c8;padding:2.8rem 0 3.2rem;font-size:.9rem;line-height:1.65}
+.fb{font-family:"Lilita One",Georgia,serif;font-size:1.3rem;color:#fff}
+.fb small{display:block;margin-top:.3rem;font:800 .62rem Nunito,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--peach)}
+footer p{margin-top:.6rem;max-width:44rem}
+.disc{margin-top:1.4rem;padding-top:1.1rem;border-top:1px solid rgba(255,243,221,.16);font-size:.8rem;max-width:56rem}
+.fdemo{color:var(--pl);font-weight:800;font-size:.8rem}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--e),transform .8s var(--e)}
+.js .reveal.rl{transform:translateX(-28px)}
+.js .reveal.rr{transform:translateX(28px)}
+.js .reveal.in{opacity:1;transform:none}
+@media (max-width:980px){.nav-links{display:none}
+.hgrid,.stig,.ogrid,.hgrid2,.cta .wrap,.cgrid{grid-template-columns:1fr}
+.menu-btn{display:flex}
+.nav-cta .updates{display:none}
+.shop{margin-top:.9rem}
+.stig{gap:1rem}
+.scene svg{max-height:42vh}
+}
+@media (max-width:700px){.js .reveal.rl,.js .reveal.rr{transform:translateY(22px)}
+.note-pop{position:fixed!important;left:4vw!important;right:4vw!important;top:72px!important;width:auto!important;max-width:none!important;margin:0!important}
+.hero h1{font-size:clamp(2rem,10.4vw,3rem)}
+.demonote{font-size:.72rem}
+}
+@media (max-width:400px){.tel span{display:none}
+.tel{padding:.5rem .8rem}
+.brand-txt{font-size:1.08rem}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important;scroll-behavior:auto!important}
+.js .reveal,.win,.hero h1 .ln>
+span{opacity:1!important;transform:none!important}
+.js .beat{opacity:1!important;transform:none!important;position:relative}
+.beat+.beat{display:none}
+.stick{position:relative;height:auto;min-height:0;padding:2rem 0}
+.track{height:auto}
+.rail{display:none}
+.sc-sun{transform:translateY(0)!important}.sc-h{transform:rotate(20deg)!important}
+.sc-d1,.sc-d2,.sc-d3{opacity:1!important}
+}
+</style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcf9e"/><stop offset=".55" stop-color="#ff9e6b"/><stop offset="1" stop-color="#ffe1c4"/></linearGradient></defs><symbol id="ph" viewBox="0 0 24 24"><path d="M6 3h3l2 5-2 2c1 3 3 5 6 6l2-2 5 2v3c0 1-1 2-2 2C10 21 3 14 3 5c0-1 1-2 2-2Z"/></symbol><symbol id="msg" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.4A8 8 0 1 1 21 12Z"/></symbol><symbol id="arw" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol><symbol id="clk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol><symbol id="inf" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/>
+<path d="M12 8v5M12 16h.01"/></symbol></svg><a class="skip" href="#main">
+Skip to content</a><div class="prog" id="prog" aria-hidden="true"></div><div class="demonote" role="note"><div class="wrap"><svg class="ic" aria-hidden="true" style="width:15px;height:15px;color:var(--pl)"><use href="#msg"/></svg><span><b>Demo preview by Porchside Sites</b> &middot; Not the official site</span><button class="pauser" id="pauser" type="button" aria-pressed="false">Pause motion</button></div></div><header id="top"><div class="wrap nav"><a class="brand" href="#top"><svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#4a2c1f"/><circle cx="24" cy="24" r="16" fill="#e09a5c"/><circle cx="24" cy="24" r="13" fill="#ffb27d"/>
+<path d="M14 20c3-4 8-5 12-4M17 29c3 3 7 4 11 3M22 15c3 1 6 3 7 6" stroke="#fff3dd" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="24" cy="24" r="4.5" fill="#4a2c1f"/></svg><span class="brand-txt">Family Donuts<small>Donuts &amp; Bakery &middot; Denham Springs</small></span></a><ul class="nav-links"><li><a href="#case">The case</a></li><li><a href="#dozen">Fill a dozen</a></li><li><a href="#sunrise">Before sunrise</a></li><li><a href="#hours">Hours &amp; location</a></li></ul>
+<div class="nav-cta"><a class="tel" href="tel:+12253805255"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg><span>(225) 380-5255</span></a><details class="updates"><summary><svg class="ic" aria-hidden="true"><use href="#msg"/></svg>Text Porchside updates</summary><div class="note-pop" role="note"><strong>Porchside handles text-in updates.</strong><p>Send a text and the change gets made for the finished site.</p><p>This page is a demo preview, so updates are not switched on here.</p></div></details><button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="mmenu" aria-expanded="false"><span></span><span></span></button></div></div></header><div class="mmenu" id="mmenu" aria-hidden="true">
+<button class="mclose" id="menuClose" type="button" aria-label="Close menu">&times;</button><a href="#case" style="--i:0"><span>01</span>The case</a><a href="#dozen" style="--i:1"><span>02</span>Fill a dozen</a><a href="#sunrise" style="--i:2"><span>03</span>Before sunrise</a><a href="#hours" style="--i:3"><span>04</span>Hours &amp; location</a><div class="mfoot"><a href="tel:+12253805255">Call (225) 380-5255</a></div></div><main id="main">
+<section class="hero"><div class="wrap hgrid"><div><span class="kick">Donut shop &amp; bakery &middot; Cockerham Rd</span><h1><span class="ln"><span>Hot glazed</span></span><span class="ln"><span>donuts before</span></span><span class="ln"><span class="pk">sunrise.</span></span></h1><p class="hcopy">A family donut shop on Cockerham Rd that opens while it's still dark. <b>Glazed donuts and donut holes, jalapeño sausage and fruit kolaches, apple fritters, and king cakes in season.</b> Call ahead and the dozens are ready.</p><div class="hact"><a class="btn btn-j" id="magBtn" href="tel:+12253805255"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg>Call (225) 380-5255</a></div></div><div class="shop">
+<svg viewBox="0 0 480 420" role="img" aria-label="A bakery window at sunrise with a glowing OPEN sign, a conveyor of donuts and a steaming coffee cup"><rect class="win" x="26" y="26" width="428" height="368" rx="22" fill="#4a2c1f" stroke="#2e1a12" stroke-width="5"/><rect x="50" y="50" width="380" height="320" rx="12" fill="url(#sg)" stroke="#2e1a12" stroke-width="4"/><g class="sunp"><circle cx="240" cy="262" r="86" fill="#ffe08a"/>
+<path d="M240 128v22M140 166l16 16M340 166l-16 16M104 252H82M398 252h-22" stroke="#ffd08a" stroke-width="5" stroke-linecap="round"/></g><path d="M50 300h380v58H50Z" fill="#ffb27d" opacity=".55"/><g class="win"><rect x="162" y="88" width="156" height="62" rx="12" fill="#2e1a12"/><rect class="glow" x="162" y="88" width="156" height="62" rx="12" fill="none" stroke="#ffd98a" stroke-width="5"/><text class="neon" x="240" y="131" text-anchor="middle" font-family="'Lilita One',sans-serif" font-size="38" letter-spacing="4" fill="#ffe9b0">OPEN</text></g><clipPath id="beltClip"><rect x="50" y="318" width="380" height="54"/></clipPath><rect x="50" y="352" width="380" height="18" fill="#2e1a12"/><circle cx="74" cy="361" r="11" fill="#ff9e6b" stroke="#2e1a12" stroke-width="3"/>
+<circle cx="406" cy="361" r="11" fill="#ff9e6b" stroke="#2e1a12" stroke-width="3"/><g clip-path="url(#beltClip)"><g class="belt"><g><circle cx="40" cy="334" r="20" fill="#f3c690" stroke="#2e1a12" stroke-width="4"/><circle cx="40" cy="334" r="16" fill="#ffd98a"/><circle cx="40" cy="334" r="6" fill="#4a2c1f"/></g><g><circle cx="110" cy="334" r="20" fill="#f3c690" stroke="#2e1a12" stroke-width="4"/>
+<circle cx="110" cy="334" r="16" fill="#ff9fb0"/><circle cx="110" cy="334" r="6" fill="#4a2c1f"/></g><g><circle cx="180" cy="334" r="20" fill="#f3c690" stroke="#2e1a12" stroke-width="4"/><circle cx="180" cy="334" r="16" fill="#6b3a26"/><circle cx="180" cy="334" r="6" fill="#ffd98a"/></g><g><circle cx="250" cy="334" r="20" fill="#f3c690" stroke="#2e1a12" stroke-width="4"/><circle cx="250" cy="334" r="16" fill="#fff3dd"/><circle cx="250" cy="334" r="6" fill="#4a2c1f"/></g><g><circle cx="320" cy="334" r="20" fill="#f3c690" stroke="#2e1a12" stroke-width="4"/><circle cx="320" cy="334" r="16" fill="#ffd98a"/><circle cx="320" cy="334" r="6" fill="#4a2c1f"/></g><g><circle cx="390" cy="334" r="20" fill="#f3c690" stroke="#2e1a12" stroke-width="4"/><circle cx="390" cy="334" r="16" fill="#ff9fb0"/>
+<circle cx="390" cy="334" r="6" fill="#4a2c1f"/></g><g><circle cx="460" cy="334" r="20" fill="#f3c690" stroke="#2e1a12" stroke-width="4"/><circle cx="460" cy="334" r="16" fill="#6b3a26"/><circle cx="460" cy="334" r="6" fill="#ffd98a"/></g></g></g><g><rect x="392" y="236" width="40" height="42" rx="6" fill="#fffaf0" stroke="#2e1a12" stroke-width="4"/>
+<rect x="388" y="228" width="48" height="12" rx="5" fill="#4a2c1f" stroke="#2e1a12" stroke-width="3"/><path d="M432 246h8q8 0 8 9t-8 9h-8" fill="none" stroke="#2e1a12" stroke-width="4"/><path class="steam" d="M404 216c-7-10 7-14 0-24" fill="none" stroke="#fffaf0" stroke-width="5" stroke-linecap="round"/></g></svg></div></div></section><section class="sec case" id="case"><div class="wrap"><div class="shead reveal"><span class="kick">The case</span><h2>Pick from the case. Fill the box.</h2><p>Tap a bake to drop it in the box. Fill a dozen, then call ahead and the dozens are ready. King cakes are seasonal, so call to reserve.</p></div><div class="cgrid"><div class="adds reveal rl" id="dozen" role="group" aria-label="The case: add a bake to the box">
+<button class="add" type="button" data-i="0"><span>Hot glazed donuts</span><b aria-hidden="true">+</b></button><button class="add" type="button" data-i="1"><span>Donut holes</span><b aria-hidden="true">+</b></button><button class="add" type="button" data-i="2"><span>Jalapeño sausage kolaches</span><b aria-hidden="true">+</b></button><button class="add" type="button" data-i="3"><span>Fruit kolaches</span><b aria-hidden="true">+</b></button>
+<button class="add" type="button" data-i="4"><span>Apple fritters</span><b aria-hidden="true">+</b></button><button class="add" type="button" data-i="5"><span>King cakes <em>(seasonal, call to reserve)</em></span><b aria-hidden="true">+</b></button></div><div class="boxwrap reveal rr"><h3><svg class="ic" aria-hidden="true"><use href="#clk"/></svg>Fill a dozen</h3><div class="box" id="box" aria-hidden="true"><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span><span class="slot"></span></div><p class="bcount"><b id="cnt">0 / 12</b> in the box</p>
+<p class="bmsg" id="bmsg" aria-live="polite">Tap a bake on the left, or pick up the phone.</p><button class="rst" id="rst" type="button">Start over</button></div></div></div></section><section class="track" id="sunrise" aria-label="Before sunrise, told as you scroll"><div class="stick" id="stick" data-beat="0"><div class="stig"><div class="beats"><div class="beat b1"><h2>While it's still <em>dark.</em></h2><p>
+A family donut shop on Cockerham Rd that opens while it's still dark. Hot glazed donuts before sunrise.</p></div><div class="beat b2"><h2>The case <em>fills.</em></h2><p>Glazed donuts and donut holes, jalapeño sausage and fruit kolaches, apple fritters, and king cakes in season.</p></div><div class="beat b3"><h2>Call <em>ahead.</em></h2><p>Open early, so call ahead for dozens and seasonal king cakes. Owner Trang Nguyen, with manager Son Lee.</p></div><div class="rail" aria-hidden="true"><i></i><i></i><i></i></div></div><div class="scene" aria-hidden="true"><svg viewBox="0 0 480 400"><rect x="30" y="30" width="420" height="320" rx="20" fill="#3b2118" stroke="#1d0f0a" stroke-width="5"/><clipPath id="skyClip"><rect x="54" y="54" width="372" height="214" rx="10"/></clipPath>
+<g clip-path="url(#skyClip)"><g class="sc-sky"><rect x="54" y="54" width="372" height="214" fill="#2e1a12"/><g fill="#ffe1c4"><circle class="tw" cx="92" cy="88" r="2.4"/><circle class="tw tw2" cx="160" cy="76" r="1.8"/><circle class="tw tw3" cx="388" cy="96" r="2.4"/><circle class="tw tw4" cx="328" cy="72" r="1.8"/><circle class="tw tw2" cx="120" cy="128" r="1.6"/></g></g>
+<rect x="54" y="54" width="372" height="214" fill="#4a2c1f" opacity="0"/><circle class="sc-sun" cx="240" cy="230" r="86" fill="#ffe08a"/><path d="M54 236c60-34 132-52 186-52s126 18 186 52v32H54Z" fill="#ff9e6b"/><path d="M54 260c70-22 130-30 186-30s116 8 186 30v8H54Z" fill="#ffb27d"/></g><rect x="54" y="54" width="372" height="214" rx="10" fill="none" stroke="#ffd9c0" stroke-width="3"/><circle cx="96" cy="96" r="34" fill="#fffaf0" stroke="#1d0f0a" stroke-width="5"/><g class="sc-h"><path d="M96 96V72" stroke="#1d0f0a" stroke-width="5" stroke-linecap="round"/></g><circle cx="96" cy="96" r="4" fill="#d6334a"/><rect x="54" y="290" width="372" height="18" fill="#1d0f0a"/><rect x="54" y="308" width="372" height="26" fill="#5a3626"/><g class="sc-d1">
+<circle cx="130" cy="286" r="17" fill="#ffd98a" stroke="#1d0f0a" stroke-width="4"/><circle cx="130" cy="286" r="5" fill="#4a2c1f"/><circle cx="286" cy="286" r="17" fill="#ffd98a" stroke="#1d0f0a" stroke-width="4"/><circle cx="286" cy="286" r="5" fill="#4a2c1f"/></g><g class="sc-d2"><circle cx="180" cy="286" r="17" fill="#ff9fb0" stroke="#1d0f0a" stroke-width="4"/><circle cx="180" cy="286" r="5" fill="#4a2c1f"/>
+<circle cx="350" cy="286" r="17" fill="#ff9fb0" stroke="#1d0f0a" stroke-width="4"/><circle cx="350" cy="286" r="5" fill="#4a2c1f"/></g><g class="sc-d3"><circle cx="230" cy="286" r="17" fill="#6b3a26" stroke="#1d0f0a" stroke-width="4"/><circle cx="230" cy="286" r="5" fill="#ffd98a"/><circle cx="404" cy="286" r="17" fill="#fff3dd" stroke="#1d0f0a" stroke-width="4"/><circle cx="404" cy="286" r="5" fill="#4a2c1f"/></g><text x="240" y="382" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="15" fill="#ffb27d">FAMILY DONUTS &middot; COCKERHAM RD</text></svg></div></div></div></section><section class="sec owner"><div class="wrap ogrid"><div class="reveal rl"><blockquote>&ldquo;Hot glazed donuts before sunrise.&rdquo;</blockquote><p>
+Family Donuts is a family donut shop on Cockerham Rd in Denham Springs. It opens while it's still dark, so the case is ready early.</p></div><div class="reveal rr"><div class="idcard"><small>The family</small><h3>Trang Nguyen &amp; Son Lee</h3><ul><li>Owner: Trang Nguyen</li><li>Manager: Son Lee</li></ul></div></div></div></section><section class="sec hours" id="hours"><div class="wrap hgrid2"><div><span class="kick">
+Hours &amp; location</span><h2>9250 Cockerham Rd.</h2><p style="margin-top:.8rem;color:var(--mut);max-width:32rem">Find the shop on Cockerham Rd in Denham Springs. Open early, so call ahead for dozens and seasonal king cakes.</p><address class="addr"><b>Family Donuts</b>9250 Cockerham Rd<br>Denham Springs, LA 70726</address><div class="links"><a class="btn btn-j" href="tel:+12253805255"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg>Call (225) 380-5255</a><a class="maplink" href="https://www.google.com/maps/dir/?api=1&amp;destination=9250%20Cockerham%20Rd%2C%20Denham%20Springs%2C%20LA%2070726" target="_blank" rel="noopener">Directions on Google Maps<svg class="ic" aria-hidden="true"><use href="#arw"/></svg></a></div><div style="margin-top:1rem"><details class="updates"><summary>
+<svg class="ic" aria-hidden="true"><use href="#msg"/></svg>Text Porchside updates</summary><div class="note-pop" role="note"><strong>Porchside handles text-in updates.</strong><p>Send a text and the change gets made for the finished site.</p><p>This page is a demo preview, so updates are not switched on here.</p></div></details></div></div><div class="reveal rr"><div class="hcard"><h3>
+<svg class="ic" aria-hidden="true"><use href="#clk"/></svg>Bakery hours</h3><table><caption style="position:absolute;left:-9999px">Hours for Family Donuts</caption><tbody><tr><td>Mon&ndash;Thu</td><td>4&ndash;11 AM</td></tr><tr><td>Fri</td><td>3:30&ndash;11 AM</td></tr><tr><td>Sat&ndash;Sun</td><td>3:30 AM&ndash;12:30 PM</td></tr></tbody></table><div class="hnote"><svg class="ic" aria-hidden="true"><use href="#inf"/></svg><span><b>Open early, so call ahead for dozens and seasonal king cakes.</b> Older listings show (225) 243-4964.</span></div></div></div></div></section><section class="cta"><div class="wrap"><div class="reveal rl"><h2>Before sunrise, <em>call ahead.</em></h2><p>
+Hot glazed donuts, donut holes, jalapeño sausage and fruit kolaches, apple fritters, and king cakes in season. Call ahead and the dozens are ready.</p></div><div class="cta-actions reveal rr"><a class="tel" href="tel:+12253805255"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg><span>Call (225) 380-5255</span></a><details class="updates"><summary><svg class="ic" aria-hidden="true"><use href="#msg"/></svg>Text Porchside updates</summary><div class="note-pop" role="note"><strong>
+Porchside handles text-in updates.</strong><p>Send a text and the change gets made for the finished site.</p><p>This page is a demo preview, so updates are not switched on here.</p></div></details></div></div></section></main><footer><div class="wrap"><div class="fb">Family Donuts<small>Donut shop &amp; bakery &middot; Cockerham Rd &middot; Denham Springs</small></div><p>Hot glazed donuts before sunrise: glazed donuts and donut holes, jalapeño sausage and fruit kolaches, apple fritters, and king cakes in season. Call ahead and the dozens are ready.</p><p class="disc">
+Demo website made by Porchside Sites for Family Donuts. This is not the official website. It is not affiliated with or endorsed by the business. Details come from public listings and may be out of date. Call the business to confirm hours and services.</p><p class="fdemo">Demo preview by Porchside Sites &middot; Not the official site</p></div></footer>
+<script>
+
+(function(){
+var d=document,root=d.documentElement;
+root.classList.add('js');
+var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fine=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+var header=d.querySelector('header'),prog=d.getElementById('prog'),track=d.getElementById('sunrise'),stick=d.getElementById('stick');
+var pauser=d.getElementById('pauser');
+pauser.addEventListener('click',function(){
+var on=root.classList.toggle('paused');
+pauser.setAttribute('aria-pressed',on?'true':'false');
+pauser.textContent=on?'Play motion':'Pause motion';
+}
+);
+var mb=d.getElementById('menuBtn'),mm=d.getElementById('mmenu'),mc=d.getElementById('menuClose');
+function setMenu(open){
+mm.classList.toggle('open',open);
+mm.setAttribute('aria-hidden',open?'false':'true');
+mb.setAttribute('aria-expanded',open?'true':'false');
+mb.setAttribute('aria-label',open?'Close menu':'Open menu');
+d.body.style.overflow=open?'hidden':'';
+}
+mb.addEventListener('click',function(){
+setMenu(!mm.classList.contains('open'));
+}
+);
+mc.addEventListener('click',function(){
+setMenu(false);
+}
+);
+mm.querySelectorAll('a').forEach(function(a){
+a.addEventListener('click',function(){
+setMenu(false);
+}
+);
+}
+);
+d.querySelectorAll('details.updates').forEach(function(det){
+var sum=det.querySelector('summary');
+function sync(){
+sum.setAttribute('aria-expanded',det.open?'true':'false');
+}
+sync();
+det.addEventListener('toggle',sync);
+}
+);
+d.addEventListener('click',function(e){
+d.querySelectorAll('details.updates[open]').forEach(function(det){
+if(!det.contains(e.target))det.open=false;
+}
+);
+}
+);
+var slots=[].slice.call(d.querySelectorAll('.slot')),adds=[].slice.call(d.querySelectorAll('.add')),cnt=d.getElementById('cnt'),bmsg=d.getElementById('bmsg'),rst=d.getElementById('rst'),n=0,cols=['#ffd98a','#ff9fb0','#f7c26b','#ffbe6b','#e8743b','#d6334a'];
+function upd(){
+cnt.textContent=n+' / 12';
+slots.forEach(function(s,j){
+if(j<n){
+s.classList.add('on');
+s.style.setProperty('--c',cols[+s.getAttribute('data-c')||0]);
+}
+else{
+s.classList.remove('on');
+s.removeAttribute('data-c');
+}
+}
+);
+adds.forEach(function(b){
+b.disabled=n>=12;
+}
+);
+bmsg.textContent=n>=12?'A dozen, boxed. Call ahead and it is ready.':(n===0?'Tap a bake on the left, or pick up the phone.':'In the box: '+n+'. '+(12-n)+' to go.');
+}
+adds.forEach(function(b){
+b.addEventListener('click',function(){
+if(n>=12)return;
+n++;
+slots[n-1].setAttribute('data-c',b.getAttribute('data-i'));
+upd();
+}
+);
+}
+);
+rst.addEventListener('click',function(){
+n=0;
+upd();
+}
+);
+upd();
+var reveals=[].slice.call(d.querySelectorAll('.reveal'));
+if('IntersectionObserver' in window&&!reduced){
+var io=new IntersectionObserver(function(es){
+es.forEach(function(e){
+if(e.isIntersecting){
+e.target.classList.add('in');
+io.unobserve(e.target);
+}
+}
+);
+}
+,{
+threshold:.14,rootMargin:'0px 0px -5% 0px'}
+);
+reveals.forEach(function(el){
+io.observe(el);
+}
+);
+}
+else{
+reveals.forEach(function(el){
+el.classList.add('in');
+}
+);
+}
+function setBeat(p){
+var b=p<.34?1:(p<.68?2:3);
+if(stick.getAttribute('data-beat')!==String(b))stick.setAttribute('data-beat',String(b));
+}
+var mag=d.getElementById('magBtn');
+if(mag&&fine&&!reduced){
+mag.addEventListener('pointermove',function(e){
+if(e.pointerType==='touch')return;
+var r=mag.getBoundingClientRect();
+var dx=Math.max(-1,Math.min(1,(e.clientX-(r.left+r.width/2))/140));
+var dy=Math.max(-1,Math.min(1,(e.clientY-(r.top+r.height/2))/60));
+mag.style.transform='translate('+(dx*7).toFixed(1)+'px,'+(dy*4).toFixed(1)+'px)';
+}
+);
+mag.addEventListener('pointerleave',function(){
+mag.style.transform='';
+}
+);
+}
+var lastY=-1;
+function frame(){
+var y=window.scrollY||root.scrollTop;
+if(y!==lastY){
+lastY=y;
+header.classList.toggle('on',y>
+8);
+var h=root.scrollHeight-window.innerHeight;
+prog.style.transform='scaleX('+(h>0?Math.min(y/h,1):0)+')';
+if(track&&stick&&!reduced){
+var r=track.getBoundingClientRect();
+var span=r.height-window.innerHeight;
+var p=span>0?(-r.top)/span:0;
+setBeat(Math.max(0,Math.min(1,p)));
+}
+}
+requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+d.addEventListener('keydown',function(e){
+if(e.key==='Escape'){
+d.querySelectorAll('details.updates[open]').forEach(function(det){
+det.open=false;
+}
+);
+if(mm.classList.contains('open'))setMenu(false);
+}
+}
+);
+}
+)();
+</script></body></html>
