@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carter's Auto Repair Shop &amp; Wrecker Service · Repair, Towing and Used Parts in Gonzales</title>
+<meta name="description" content="General auto repair, local and long-distance towing, and used auto parts and salvage on Carter Road in Gonzales. Family-run by Donald Carter and Edward Carter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;700;900&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+.ic{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:root{--bg:#131719;--pan:#1c2225;--pan2:#242c30;--ink:#f2eee2;--mut:#a8b3b2;--grn:#3aa76d;--grn-d:#1f6b47;--amb:#ffb23e;--red:#e2563b;--line:rgba(242,238,226,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{font-family:Chivo,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;overflow-x:clip;font-size:1.04rem}
+svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,.disp{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;line-height:.98;text-transform:uppercase;letter-spacing:.01em}
+h2{font-size:clamp(2.2rem,5.2vw,4rem)}
+h3{font-size:1.35rem}
+::selection{background:var(--amb);color:#101416}
+:focus-visible{outline:3px solid var(--amb);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--amb);color:#131719;font-weight:700;padding:.7rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+.haz{height:10px;background:repeating-linear-gradient(-45deg,var(--amb) 0 12px,#131719 12px 24px)}
+.prog{position:fixed;top:0;left:0;height:4px;width:100%;transform:scaleX(0);transform-origin:0 50%;background:var(--amb);z-index:80}
+.paused *{animation-play-state:paused!important}
+.demonote{background:#0c0f10;color:#d8d4c6;font-size:.78rem;position:relative;z-index:60}
+.demonote .wrap{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;padding:.25rem 0}
+.demonote b{color:var(--amb)}
+.pauser{margin-left:auto;min-height:44px;padding:.2rem .75rem;font:.72rem Chivo,sans-serif;font-weight:700;color:#f2eee2;background:transparent;border:1px solid rgba(242,238,226,.4);border-radius:6px;cursor:pointer;transition:background .2s,color .2s}
+.pauser:hover{background:var(--amb);color:#131719}
+header{position:sticky;top:0;z-index:55;background:rgba(19,23,25,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:border-color .3s,box-shadow .3s}
+header.on{border-color:rgba(255,178,62,.5);box-shadow:0 14px 30px -20px #000}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem 0}
+.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;min-height:46px;line-height:1}
+.brand-mark{width:46px;height:46px;flex:none}
+.brand-txt{font-family:Oswald,sans-serif;font-weight:700;font-size:1.3rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ink)}
+.brand-txt small{display:block;font:600 .56rem Chivo,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--amb);margin-top:.2rem}
+.nav-links{display:flex;gap:1.4rem;list-style:none;font-family:Oswald,sans-serif;font-weight:500;font-size:.86rem;letter-spacing:.09em;text-transform:uppercase}
+.nav-links a{text-decoration:none;position:relative;padding:.35rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--amb);transform:scaleX(0);transform-origin:0 50%;transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{transform:scaleX(1)}
+.nav-cta{display:flex;align-items:center;gap:.5rem}
+.tel{display:inline-flex;align-items:center;gap:.4rem;min-height:46px;padding:.5rem .95rem;border-radius:8px;background:var(--amb);color:#131719;text-decoration:none;font-weight:900;font-size:.85rem;border:2px solid #131719;box-shadow:3px 3px 0 var(--grn);transition:transform .22s cubic-bezier(.34,1.56,.64,1),box-shadow .22s}
+.tel:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--grn)}
+.tel:active{transform:scale(.97)}
+.tel svg{width:16px;height:16px}
+.updates{position:relative}
+.updates summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:.4rem;min-height:46px;padding:.5rem .95rem;border-radius:8px;background:var(--pan2);color:var(--ink);font-weight:700;font-size:.85rem;border:2px solid var(--ink);transition:transform .22s cubic-bezier(.34,1.56,.64,1),background .22s}
+.updates summary::-webkit-details-marker{display:none}
+.updates summary:hover{transform:translateY(-2px);background:#303a3f}
+.updates summary svg{width:15px;height:15px;color:var(--amb)}
+.note-pop{position:absolute;right:0;top:calc(100% + .7rem);width:min(300px,86vw);background:#f4efe3;color:#1a1f21;border:2px solid var(--amb);border-radius:10px;box-shadow:6px 6px 0 rgba(0,0,0,.5);padding:1rem 1.05rem;z-index:90;font-size:.88rem;line-height:1.5;text-align:left}
+.note-pop strong{display:block;font-family:Oswald,sans-serif;font-weight:600;font-size:1.1rem;text-transform:uppercase;letter-spacing:.03em;color:#1f6b47;margin-bottom:.25rem}
+.note-pop p+p{margin-top:.35rem;color:#555e5d}
+.updates[open] .note-pop{animation:pop .28s cubic-bezier(.34,1.56,.64,1)}
+@keyframes pop{from{opacity:0;transform:translateY(-8px) scale(.96)}to{opacity:1;transform:none}}
+.menu-btn{display:none;width:46px;height:46px;border:2px solid var(--ink);border-radius:8px;background:var(--pan2);cursor:pointer;padding:0;place-items:center;flex-direction:column;gap:5px}
+.menu-btn span{display:block;width:20px;height:2.5px;background:var(--amb);border-radius:2px;transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.menu-btn[aria-expanded="true"] span:first-child{transform:translateY(3.75px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+.mmenu{position:fixed;inset:0;z-index:70;background:#0f1315;color:var(--ink);display:flex;flex-direction:column;justify-content:center;padding:5rem 7vw 3rem;visibility:hidden;opacity:0;transform:translateX(6%);transition:opacity .35s cubic-bezier(.16,1,.3,1),transform .5s cubic-bezier(.16,1,.3,1),visibility .5s}
+.mmenu.open{visibility:visible;opacity:1;transform:none}
+.mmenu::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:repeating-linear-gradient(0deg,var(--amb) 0 14px,#0f1315 14px 28px)}
+.mmenu a{font-family:Oswald,sans-serif;font-weight:600;font-size:clamp(2rem,9vw,3rem);text-transform:uppercase;text-decoration:none;color:var(--ink);display:flex;align-items:baseline;gap:.9rem;min-height:58px;border-bottom:1px solid var(--line);opacity:0;transform:translateX(30px);transition:opacity .45s cubic-bezier(.16,1,.3,1),transform .55s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i,0) * 75ms + 90ms)}
+.mmenu.open a{opacity:1;transform:none}
+.mmenu a span{font:700 .75rem Chivo,sans-serif;color:var(--amb);letter-spacing:.12em}
+.mmenu .mfoot{margin-top:1.6rem;opacity:0;transition:opacity .5s .45s}
+.mmenu.open .mfoot{opacity:1}
+.mmenu .mfoot a{font:900 .95rem Chivo,sans-serif;text-transform:none;border:0;border-radius:8px;padding:.7rem 1.2rem;min-height:48px;background:var(--amb);color:#131719;justify-content:center;transition-delay:0s;opacity:1;transform:none;display:inline-flex}
+.mclose{position:absolute;top:1.1rem;right:5vw;width:46px;height:46px;border-radius:8px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-size:1.3rem;cursor:pointer}
+.hero{position:relative;overflow:clip;background:radial-gradient(80% 70% at 78% 20%,#1d2a26 0%,rgba(19,23,25,0) 65%),var(--bg);padding:clamp(1.8rem,4.4vw,3.4rem) 0 clamp(2.2rem,4.6vw,3.8rem)}
+.hgrid{position:relative;display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.kick{display:inline-flex;align-items:center;gap:.55rem;font-family:Oswald,sans-serif;font-weight:500;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amb);margin-bottom:1rem}
+.kick::before{content:"";width:9px;height:9px;background:var(--amb);transform:rotate(45deg)}
+.hero h1{font-size:clamp(2.7rem,7.4vw,5.8rem);line-height:.92;font-weight:700}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .ln>span{display:inline-block;animation:slam .9s cubic-bezier(.16,1,.3,1) both}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+.hero h1 .y{color:var(--amb)}
+.hero h1 .o{color:transparent;-webkit-text-stroke:2px var(--ink)}
+@keyframes slam{from{transform:translateY(105%) skewY(5deg)}to{transform:none}}
+.hcopy{margin-top:1.1rem;max-width:33rem;color:#c9cfcb;font-size:1.06rem}
+.hcopy b{color:var(--ink)}
+.hact{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:52px;padding:.7rem 1.35rem;border-radius:8px;font-weight:900;font-size:.97rem;text-decoration:none;border:2px solid var(--ink);cursor:pointer;transition:transform .22s cubic-bezier(.34,1.56,.64,1),box-shadow .22s,background .22s}
+.btn svg{width:18px;height:18px}
+.btn-a{background:var(--amb);color:#131719;border-color:#131719;box-shadow:5px 5px 0 var(--grn)}
+.btn-a:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--grn)}
+/* hero rig */
+.rig{position:relative;display:grid;place-items:center;min-height:430px}
+.rig svg{width:min(520px,94vw);overflow:hidden}
+.hp{transform-box:fill-box;transform-origin:center;animation:drop .9s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes drop{from{opacity:0;transform:translateY(-26px) scale(.9)}to{opacity:1;transform:none}}
+.rig .r1{animation-delay:.1s}.rig .r2{animation-delay:.26s}.rig .r3{animation-delay:.4s}.rig .r4{animation-delay:.56s}.rig .r5{animation-delay:.74s}
+.hookg{transform-origin:138px 108px;animation:swing 2.8s ease-in-out infinite}
+@keyframes swing{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(9deg)}}
+.beacon{transform-box:fill-box;transform-origin:center;animation:beacon 1.1s ease-in-out infinite}
+@keyframes beacon{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.25;transform:scale(.82)}}
+.bglow{animation:glow 1.1s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:.55}50%{opacity:.1}}
+.rig .road{animation:road 1.1s linear infinite}
+@keyframes road{to{transform:translateX(-120px)}}
+/* sections */
+.sec{padding:clamp(3.4rem,7vw,6rem) 0;position:relative}
+.shead{max-width:44rem;margin-bottom:2.2rem}
+.shead .kick{margin-bottom:.6rem}
+.shead p{margin-top:.75rem;color:var(--mut);max-width:36rem}
+/* lanes */
+.lanes{position:relative}
+.lanebar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.lane{min-height:50px;padding:.6rem 1.1rem;border-radius:8px;border:2px solid var(--line);background:var(--pan);color:var(--mut);font-family:Oswald,sans-serif;font-weight:500;font-size:.92rem;letter-spacing:.09em;text-transform:uppercase;cursor:pointer;display:inline-flex;align-items:center;gap:.55rem;transition:transform .22s cubic-bezier(.34,1.56,.64,1),border-color .22s,color .22s,background .22s}
+.lane b{font:700 .7rem Chivo,sans-serif;color:var(--amb);letter-spacing:.08em}
+.lane:hover{transform:translateY(-2px);color:var(--ink);border-color:rgba(255,178,62,.5)}
+.lane[aria-selected="true"]{background:var(--amb);color:#131719;border-color:var(--amb)}
+.lane[aria-selected="true"] b{color:#131719}
+.lanebody{position:relative;background:var(--pan);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.lanebody::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:repeating-linear-gradient(0deg,var(--amb) 0 12px,transparent 12px 24px);opacity:.8}
+.panel{display:grid;grid-template-columns:auto 1fr;gap:1rem 1.4rem;padding:1.5rem 1.5rem 1.5rem 1.8rem;align-items:start}
+.panel+.panel{border-top:1px dashed var(--line)}
+.js .panel{display:none}
+.js .panel.on{display:grid;animation:slidein .5s cubic-bezier(.16,1,.3,1)}
+@keyframes slidein{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
+.pico{width:74px;height:74px;border-radius:12px;background:var(--pan2);border:1px solid var(--line);display:grid;place-items:center}
+.pico svg{width:46px;height:46px}
+.panel h3{font-size:1.6rem;color:var(--ink)}
+.panel .sub{font-family:Oswald,sans-serif;font-weight:500;font-size:1.05rem;letter-spacing:.05em;text-transform:uppercase;color:var(--amb);margin-top:.2rem}
+.panel p{margin-top:.45rem;color:var(--mut);max-width:40rem;font-size:.97rem}
+/* sticky scene */
+.track{height:280vh;position:relative;background:#0e1214}
+.stick{position:sticky;top:0;height:100vh;min-height:560px;overflow:hidden;display:grid;align-items:end}
+.stick svg.scene{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:min(1000px,96vw);max-height:70vh;overflow:visible}
+.scard{position:relative;z-index:2;width:min(1160px,92vw);margin:0 auto clamp(1.4rem,4vh,3rem);background:rgba(16,20,22,.92);border:1px solid var(--line);border-left:6px solid var(--amb);border-radius:12px;padding:1.3rem 1.5rem;min-height:190px;display:grid;align-content:center;max-width:640px}
+.beat{grid-area:1/1;transition:opacity .45s cubic-bezier(.16,1,.3,1),transform .55s cubic-bezier(.16,1,.3,1)}
+.js .beat{opacity:0;transform:translateY(16px);pointer-events:none}
+.js .stick[data-beat="1"] .b1,.js .stick[data-beat="2"] .b2,.js .stick[data-beat="3"] .b3{opacity:1;transform:none;pointer-events:auto}
+.beat h2{font-size:clamp(1.9rem,4.4vw,3.2rem)}
+.beat h2 em{font-style:normal;color:var(--amb)}
+.beat p{margin-top:.55rem;color:var(--mut);font-size:.98rem;max-width:34rem}
+.rail{display:flex;gap:.45rem;margin-top:.9rem}
+.rail i{width:34px;height:5px;border-radius:2px;background:rgba(242,238,226,.16);position:relative;overflow:hidden}
+.rail i::after{content:"";position:absolute;inset:0;background:var(--amb);transform-origin:0 50%;transform:scaleX(var(--f,0));transition:transform .25s linear}
+.stick[data-beat="2"] .rail i:nth-child(-n+2)::after,.stick[data-beat="3"] .rail i::after{--f:1}
+.s-road{animation:sroad 1.6s linear infinite}
+.paused .s-road{animation-play-state:paused}
+@keyframes sroad{to{transform:translateX(-160px)}}
+.s-truck{transition:transform 1.1s cubic-bezier(.16,1,.3,1)}
+.stick[data-beat="0"] .s-truck,.stick[data-beat="1"] .s-truck,.stick[data-beat="2"] .s-truck{transform:translateX(-40px)}
+.stick[data-beat="3"] .s-truck{transform:translateX(520px)}
+.s-car{transform-box:fill-box;transform-origin:center;transition:transform 1.1s cubic-bezier(.34,1.56,.64,1),opacity .5s}
+.stick[data-beat="3"] .s-car{transform:translateY(-56px)}
+.s-hook{transform-origin:0 0;transition:transform 1s cubic-bezier(.34,1.56,.64,1)}
+.stick[data-beat="3"] .s-hook{transform:translateY(-56px)}
+.s-beacon{animation:beacon 1.1s ease-in-out infinite}
+.s-ring{opacity:0;transition:opacity .4s}
+.stick[data-beat="1"] .s-ring{opacity:1}
+.s-ring circle{animation:ring 1.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ring{0%{transform:scale(.5);opacity:.9}100%{transform:scale(1.9);opacity:0}}
+.s-ok{opacity:0;transition:opacity .5s .3s}
+.stick[data-beat="3"] .s-ok{opacity:1}
+/* hours */
+.hours{background:var(--bg)}
+.hgrid2{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(1.8rem,5vw,3.4rem);align-items:start}
+.addr{font-style:normal;margin-top:1.1rem;font-size:1.05rem;line-height:1.5;color:#d2d6cf}
+.addr b{display:block;font-family:Oswald,sans-serif;font-weight:600;font-size:1.15rem;text-transform:uppercase;letter-spacing:.04em;color:var(--ink)}
+.links{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;align-items:center}
+.maplink{display:inline-flex;align-items:center;gap:.45rem;min-height:52px;padding:.5rem 1rem;border-radius:8px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-weight:700;font-size:.9rem;text-decoration:none;transition:background .22s,transform .22s}
+.maplink:hover{background:var(--pan2);transform:translateY(-2px)}
+.maplink svg{width:16px;height:16px;color:var(--amb)}
+.hcard{background:#f4efe3;color:#161b1d;border-radius:14px;padding:1.4rem 1.5rem;box-shadow:10px 10px 0 var(--grn);position:relative;overflow:hidden}
+.hcard::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(-45deg,var(--amb) 0 12px,#161b1d 12px 24px)}
+.hcard h3{display:flex;align-items:center;gap:.5rem;font-size:1.35rem;padding-bottom:.65rem;border-bottom:2px solid #161b1d;margin-top:.35rem}
+.hcard h3 svg{width:22px;height:22px;color:#1f6b47}
+.hcard td{padding:.68rem 0;border-bottom:1px dashed rgba(22,27,29,.3);font-weight:700}
+.hcard td:last-child{text-align:right}
+.hcard tr:last-child td{border-bottom:0}
+.hnote{margin-top:.8rem;background:#ffe2b3;border:1.5px solid #161b1d;border-radius:10px;padding:.7rem .85rem;font-size:.86rem;line-height:1.45;display:flex;gap:.55rem;align-items:flex-start}
+.hnote svg{width:18px;height:18px;flex:none;margin-top:2px}
+.hours .note-pop{left:0;right:auto}
+/* cta */
+.cta{background:var(--grn-d);color:var(--ink);position:relative;overflow:clip}
+.cta::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,rgba(255,255,255,.045) 0 22px,transparent 22px 44px)}
+.cta .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:clamp(2.6rem,6vw,4.4rem) 0}
+.cta h2{font-size:clamp(2.3rem,6vw,4.5rem);color:#fff}
+.cta h2 em{font-style:normal;color:var(--amb)}
+.cta p{margin-top:.8rem;color:#d3ead9;max-width:32rem}
+.cta-actions{display:flex;flex-direction:column;gap:.8rem;align-items:flex-start;position:relative;z-index:2}
+.cta .updates summary{background:#0f1315}
+.cta .updates summary svg{color:var(--amb)}
+/* footer */
+footer{background:#0c0f10;color:#a9b0aa;padding:2.8rem 0 6.8rem;font-size:.9rem;line-height:1.65}
+.fgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:start}
+footer .brand-txt{color:var(--ink);font-size:1.25rem}
+.flinks{display:flex;flex-direction:column}
+.flinks a{display:inline-flex;align-items:center;min-height:44px;width:fit-content;color:var(--ink)}
+.flinks a:hover{color:var(--amb)}
+.disc{margin-top:1.4rem;padding-top:1.1rem;border-top:1px solid var(--line);font-size:.8rem;max-width:56rem}
+.fdemo{color:var(--amb);font-weight:700;margin-top:.4rem;font-size:.8rem}
+.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#0c0f10;border-top:1px solid var(--line);padding:.55rem .75rem calc(.55rem + env(safe-area-inset-bottom))}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:50px;border-radius:8px;background:var(--amb);color:#131719;font-weight:900;text-decoration:none;font-size:.95rem}
+.mbar svg{width:18px;height:18px}
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1);transition-delay:var(--rd,0s)}
+.js .reveal.rl{transform:translateX(-30px)}
+.js .reveal.rr{transform:translateX(30px)}
+.js .reveal.in{opacity:1;transform:none}
+@media (max-width:980px){.nav-links{display:none}.hgrid,.hgrid2,.cta .wrap,.fgrid{grid-template-columns:1fr}.rig{min-height:0;margin-top:1rem}.menu-btn{display:flex}.nav-cta .updates{display:none}.panel{grid-template-columns:1fr}}
+@media (max-width:700px){.js .reveal.rl,.js .reveal.rr{transform:translateY(22px)}.note-pop{position:fixed!important;left:4vw!important;right:4vw!important;top:72px!important;width:auto!important;max-width:none!important;margin:0!important}.mbar{display:block}footer{padding-bottom:7rem}.hero h1{font-size:clamp(2.5rem,13.5vw,3.7rem)}.demonote{font-size:.72rem}.scard{min-height:210px;padding:1rem 1.1rem}}
+@media (max-width:400px){.tel span{display:none}.tel{padding:.5rem .8rem}.brand-txt{font-size:1.1rem}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important;scroll-behavior:auto!important}.js .reveal,.rig .hp{opacity:1!important;transform:none!important}.js .beat{opacity:1!important;transform:none!important;position:relative}.beat+.beat{display:none}.stick{position:relative;height:auto;min-height:0;padding:4.5rem 0 1rem;display:block}.track{height:auto}.s-truck{transform:none!important}.stick svg.scene{position:relative;left:auto;top:auto;transform:none;margin:1rem auto 0}.s-ring,.s-ok{opacity:1}.rail{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ph" viewBox="0 0 24 24"><path d="M6 3h3l2 5-2 2c1 3 3 5 6 6l2-2 5 2v3c0 1-1 2-2 2C10 21 3 14 3 5c0-1 1-2 2-2Z"/></symbol><symbol id="msg" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.4A8 8 0 1 1 21 12Z"/></symbol><symbol id="arw" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol><symbol id="clk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol><symbol id="inf" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<div class="demonote" role="note"><div class="wrap">
+<svg class="ic" aria-hidden="true" style="width:15px;height:15px;color:var(--amb)"><use href="#msg"/></svg>
+<span><b>Demo preview by Porchside Sites</b> &middot; Not the official site</span>
+<button class="pauser" id="pauser" type="button" aria-pressed="false">Pause motion</button>
+</div></div>
+<div class="haz" aria-hidden="true"></div>
+<header id="top">
+<div class="wrap nav">
+<a class="brand" href="#top" aria-label="Carter's Auto Repair Shop and Wrecker Service, top of page">
+<svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="8" fill="#1f6b47" stroke="#ffb23e" stroke-width="3"/><path d="M12 30c0-9 8-15 18-13l6-4 3 3-5 5c3 3 4 6 4 9" fill="none" stroke="#f2eee2" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="23" r="3" fill="#ffb23e"/></svg>
+<span class="brand-txt">Carter's<small>Auto Repair &amp; Wrecker</small></span>
+</a>
+<ul class="nav-links">
+<li><a href="#lanes">What we do</a></li>
+<li><a href="#call">The call</a></li>
+<li><a href="#hours">Hours &amp; location</a></li>
+</ul>
+<div class="nav-cta">
+<a class="tel" href="tel:+12256446191"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg><span>(225) 644-6191</span></a>
+<details class="updates">
+<summary><svg class="ic" aria-hidden="true"><use href="#msg"/></svg>Text Porchside updates</summary>
+<div class="note-pop" role="note"><strong>Porchside handles text-in updates.</strong><p>Send a text and the change gets made for the finished site.</p><p>This page is a demo preview, so updates are not switched on here.</p></div>
+</details>
+<button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="mmenu" aria-expanded="false"><span></span><span></span></button>
+</div>
+</div>
+</header>
+<div class="mmenu" id="mmenu" aria-hidden="true">
+<button class="mclose" id="menuClose" type="button" aria-label="Close menu">&times;</button>
+<a href="#lanes" style="--i:0"><span>01</span>What we do</a>
+<a href="#call" style="--i:1"><span>02</span>The call</a>
+<a href="#hours" style="--i:3"><span>04</span>Hours &amp; location</a>
+<div class="mfoot"><a href="tel:+12256446191">Call (225) 644-6191</a></div>
+</div>
+<main id="main">
+<section class="hero">
+<div class="wrap hgrid">
+<div>
+<span class="kick">Repair &middot; Towing &middot; Used parts &middot; Gonzales</span>
+<h1>
+<span class="ln"><span>Three lanes.</span></span>
+<span class="ln"><span class="y">One call.</span></span>
+<span class="ln"><span class="o">Carter's.</span></span>
+</h1>
+<p class="hcopy">Auto repair, local and long-distance towing, and used parts from the salvage yard. Family-run by <b>Donald Carter</b> and <b>Edward Carter</b> on Carter Road, near the Sorrento side of Gonzales.</p>
+<div class="hact">
+<a class="btn btn-a" id="magBtn" href="tel:+12256446191"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg>Call (225) 644-6191</a>
+</div>
+</div>
+<div class="rig">
+<svg viewBox="64 58 416 372" role="img" aria-label="Carter's wrecker truck with a hanging hook, blinking amber beacon and road markings">
+<g class="hp r2">
+<rect x="64" y="336" width="416" height="46" fill="#0c0f10"/>
+<g class="road"><rect x="-120" y="355" width="52" height="6" rx="3" fill="#ffb23e"/><rect x="0" y="355" width="52" height="6" rx="3" fill="#ffb23e"/><rect x="120" y="355" width="52" height="6" rx="3" fill="#ffb23e"/><rect x="240" y="355" width="52" height="6" rx="3" fill="#ffb23e"/><rect x="360" y="355" width="52" height="6" rx="3" fill="#ffb23e"/></g>
+<line x1="64" y1="336" x2="480" y2="336" stroke="#3a4a4d" stroke-width="2"/>
+</g>
+<g class="hp r3">
+<ellipse cx="272" cy="332" rx="170" ry="12" fill="#000" opacity=".45"/>
+<rect x="150" y="236" width="210" height="78" rx="8" fill="#1f6b47" stroke="#0c0f10" stroke-width="4"/>
+<rect x="150" y="262" width="210" height="16" fill="#ffb23e"/>
+<path d="M356 250h48l30 34v30h-78Z" fill="#2c8a58" stroke="#0c0f10" stroke-width="4" stroke-linejoin="round"/>
+<path d="M366 258h32l20 24h-52Z" fill="#bfe3d0" stroke="#0c0f10" stroke-width="3" stroke-linejoin="round"/>
+<rect x="150" y="300" width="284" height="14" fill="#0e1315"/>
+<circle cx="206" cy="318" r="24" fill="#0c0f10"/><circle cx="206" cy="318" r="11" fill="#8fa0a3"/><circle cx="206" cy="318" r="4" fill="#0c0f10"/>
+<circle cx="382" cy="318" r="24" fill="#0c0f10"/><circle cx="382" cy="318" r="11" fill="#8fa0a3"/><circle cx="382" cy="318" r="4" fill="#0c0f10"/>
+<rect x="392" y="296" width="26" height="9" rx="3" fill="#ffe9a8"/>
+</g>
+<g class="hp r4">
+<path d="M168 236 232 132l26 12-56 100Z" fill="#3aa76d" stroke="#0c0f10" stroke-width="4" stroke-linejoin="round"/>
+<path d="M232 132l18-8 20 8-14 16Z" fill="#ffb23e" stroke="#0c0f10" stroke-width="3.5" stroke-linejoin="round"/>
+<line x1="150" y1="236" x2="196" y2="226" stroke="#0c0f10" stroke-width="6" stroke-linecap="round"/>
+<ellipse class="bglow" cx="322" cy="222" rx="46" ry="16" fill="#ffb23e" opacity=".4"/>
+<rect class="beacon" x="300" y="210" width="44" height="20" rx="7" fill="#ffb23e" stroke="#0c0f10" stroke-width="3.5"/>
+<path d="M310 210v-8h24v8" fill="#ffb23e" stroke="#0c0f10" stroke-width="3.5" stroke-linejoin="round"/>
+</g>
+<g class="hp r5">
+<g class="hookg">
+<line x1="138" y1="108" x2="138" y2="228" stroke="#c9cfcb" stroke-width="5" stroke-dasharray="9 5"/>
+<rect x="122" y="104" width="32" height="18" rx="5" fill="#3a4a4d" stroke="#0c0f10" stroke-width="3.5"/>
+<path d="M138 228c0 26-30 30-34 12-2-10 6-16 14-14" fill="none" stroke="#ffb23e" stroke-width="9" stroke-linecap="round"/>
+<circle cx="138" cy="228" r="6" fill="#0c0f10"/>
+</g>
+</g>
+</svg>
+</div>
+</div>
+</section>
+<section class="sec lanes" id="lanes">
+<div class="wrap">
+<div class="shead reveal">
+<span class="kick">Three lanes, one call</span>
+<h2>Pick your lane.</h2>
+<p>Repairs in the shop, a wrecker on the road, or parts out of the salvage yard. Call and tell us which one you need.</p>
+</div>
+<div class="lanebar reveal" role="tablist" aria-label="Carter's services">
+<button class="lane" type="button" role="tab" id="tab1" aria-selected="true" aria-controls="pan1" data-lane="1"><b>01</b>Repair bay</button>
+<button class="lane" type="button" role="tab" id="tab2" aria-selected="false" aria-controls="pan2" data-lane="2" tabindex="-1"><b>02</b>Tow truck</button>
+<button class="lane" type="button" role="tab" id="tab3" aria-selected="false" aria-controls="pan3" data-lane="3" tabindex="-1"><b>03</b>Parts yard</button>
+</div>
+<div class="lanebody reveal" style="--rd:.1s">
+<div class="panel on" id="pan1" role="tabpanel" aria-labelledby="tab1">
+<div class="pico" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#ffb23e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 8a10 10 0 0 0-11 15L7 35l6 6 12-12A10 10 0 0 0 40 18l-6 4-6-2-2-6Z"/><circle cx="11" cy="37" r="2" fill="#ffb23e"/></svg></div>
+<div>
+<h3>General auto repair &amp; maintenance</h3>
+<div class="sub">Repair bay</div>
+<p>Bring the car in for repairs and routine upkeep. Shop hours are Monday to Friday, 9 to 6. Read the hours note below before you drive out.</p>
+</div>
+</div>
+<div class="panel" id="pan2" role="tabpanel" aria-labelledby="tab2">
+<div class="pico" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#ffb23e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 32h28l4-10h6v10"/><path d="M9 32V20h16l5 6"/><circle cx="14" cy="34" r="4" fill="#1c2225"/><circle cx="34" cy="34" r="4" fill="#1c2225"/><path d="M28 18c0 8 6 10 6 18"/></svg></div>
+<div>
+<h3>Towing, near or far</h3>
+<div class="sub">Local &amp; long-distance towing</div>
+<p>Stuck around Gonzales, or need a haul that runs further? Call and tell us where the vehicle is and where it needs to go. The wrecker service runs alongside the repair shop.</p>
+</div>
+</div>
+<div class="panel" id="pan3" role="tabpanel" aria-labelledby="tab3">
+<div class="pico" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#ffb23e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="22" r="11"/><circle cx="21" cy="22" r="4"/><path d="M29 30l10 10M14 18h14M14 26h14M21 11v22"/><path d="M8 40h20"/></svg></div>
+<div>
+<h3>Used auto parts &amp; salvage</h3>
+<div class="sub">Parts yard</div>
+<p>The salvage yard sits on Carter Road with the shop. Looking for a used part? Call and ask what is on hand for your vehicle.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="track" id="call" aria-label="A call to Carter's, told as you scroll">
+<div class="stick" id="stick" data-beat="0">
+<svg class="scene" viewBox="0 0 900 420" aria-hidden="true">
+<rect x="0" y="318" width="900" height="70" fill="#0a0c0d"/>
+<line x1="0" y1="318" x2="900" y2="318" stroke="#334144" stroke-width="2"/>
+<g class="s-road"><rect x="-160" y="348" width="80" height="7" rx="3.5" fill="#ffb23e"/><rect x="0" y="348" width="80" height="7" rx="3.5" fill="#ffb23e"/><rect x="160" y="348" width="80" height="7" rx="3.5" fill="#ffb23e"/><rect x="320" y="348" width="80" height="7" rx="3.5" fill="#ffb23e"/><rect x="480" y="348" width="80" height="7" rx="3.5" fill="#ffb23e"/><rect x="640" y="348" width="80" height="7" rx="3.5" fill="#ffb23e"/><rect x="800" y="348" width="80" height="7" rx="3.5" fill="#ffb23e"/></g>
+<g class="s-ring"><circle cx="126" cy="214" r="46" fill="none" stroke="#ffb23e" stroke-width="3"/><circle cx="126" cy="214" r="46" fill="none" stroke="#ffb23e" stroke-width="3" style="animation-delay:.5s"/><circle cx="126" cy="214" r="32" fill="#1c2225" stroke="#ffb23e" stroke-width="3"/></g>
+<g class="s-truck">
+<g transform="translate(40 0)">
+<ellipse cx="250" cy="316" rx="210" ry="12" fill="#000" opacity=".5"/>
+<rect x="40" y="232" width="300" height="70" rx="8" fill="#1f6b47" stroke="#0a0c0d" stroke-width="4"/>
+<rect x="40" y="256" width="300" height="12" fill="#ffb23e"/>
+<text x="190" y="290" text-anchor="middle" font-family="Oswald,sans-serif" font-size="20" letter-spacing="3" fill="#f2eee2">CARTER'S</text>
+<path d="M340 246h52l34 38v18h-86Z" fill="#2c8a58" stroke="#0a0c0d" stroke-width="4" stroke-linejoin="round"/>
+<path d="M350 254h36l24 28h-60Z" fill="#bfe3d0" stroke="#0a0c0d" stroke-width="3" stroke-linejoin="round"/>
+<rect x="40" y="296" width="386" height="14" fill="#0e1315"/>
+<circle cx="112" cy="314" r="24" fill="#0a0c0d"/><circle cx="112" cy="314" r="11" fill="#8fa0a3"/><circle cx="112" cy="314" r="4" fill="#0a0c0d"/>
+<circle cx="330" cy="314" r="24" fill="#0a0c0d"/><circle cx="330" cy="314" r="11" fill="#8fa0a3"/><circle cx="330" cy="314" r="4" fill="#0a0c0d"/>
+<path d="M74 232 190 126l26 12-102 94Z" fill="#3aa76d" stroke="#0a0c0d" stroke-width="4" stroke-linejoin="round"/>
+<ellipse cx="240" cy="220" rx="40" ry="14" fill="#ffb23e" opacity=".35"/>
+<rect class="s-beacon" x="220" y="208" width="40" height="18" rx="6" fill="#ffb23e" stroke="#0a0c0d" stroke-width="3.5"/>
+<g class="s-hook">
+<line x1="188" y1="128" x2="188" y2="196" stroke="#c9cfcb" stroke-width="5" stroke-dasharray="8 5"/>
+<path d="M188 196c0 16-22 20-26 6-2-8 4-12 10-10" fill="none" stroke="#ffb23e" stroke-width="7" stroke-linecap="round"/>
+</g>
+<g class="s-car">
+<g transform="translate(128 252)">
+<path d="M4 40c2-12 12-14 22-16l14-16h56l20 16c14 2 26 6 28 16v16H4Z" fill="#e2563b" stroke="#0a0c0d" stroke-width="4" stroke-linejoin="round"/>
+<path d="M46 12h26v14H34Z" fill="#bfe3d0" stroke="#0a0c0d" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="34" cy="56" r="13" fill="#0a0c0d"/><circle cx="34" cy="56" r="6" fill="#8fa0a3"/>
+<circle cx="104" cy="56" r="13" fill="#0a0c0d"/><circle cx="104" cy="56" r="6" fill="#8fa0a3"/>
+</g>
+</g>
+</g>
+</g>
+<g class="s-ok"><circle cx="790" cy="120" r="34" fill="#1f6b47" stroke="#ffb23e" stroke-width="4"/><path d="M774 121l11 11 22-24" fill="none" stroke="#ffb23e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
+<div class="scard">
+<div class="beat b1"><h2>You <em>call.</em></h2><p>The phone rings at the shop on Carter Road. Tell us what the car is doing and where it sits.</p></div>
+<div class="beat b2"><h2>We <em>roll.</em></h2><p>The wrecker heads out. Local towing around Gonzales, or long-distance when the trip runs further.</p></div>
+<div class="beat b3"><h2>Back on the <em>road.</em></h2><p>Towed in for repair, or hauled where it needs to go. When a used part will do, the salvage yard is right here.</p></div>
+<div class="rail" aria-hidden="true"><i></i><i></i><i></i></div>
+</div>
+</div>
+</section>
+<section class="sec hours" id="hours">
+<div class="wrap hgrid2">
+<div>
+<span class="kick">Hours &amp; location</span>
+<h2>Find us on Carter Road.</h2>
+<p style="margin-top:.8rem;color:var(--mut);max-width:32rem">Carter's is family-run by <b style="color:var(--ink)">Donald Carter</b> and <b style="color:var(--ink)">Edward Carter</b>. The shop and salvage yard sit at 7192 Carter Rd in Gonzales, near the Sorrento side. Call before you head out, then call again if you need a tow.</p>
+<address class="addr"><b>Carter's Auto Repair Shop &amp; Wrecker Service</b>7192 Carter Rd<br>Gonzales, LA 70737</address>
+<div class="links">
+<a class="btn btn-a" href="tel:+12256446191"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg>Call (225) 644-6191</a>
+<a class="maplink" href="https://www.google.com/maps/dir/?api=1&amp;destination=7192%20Carter%20Rd%2C%20Gonzales%2C%20LA%2070737" target="_blank" rel="noopener">Directions on Google Maps<svg class="ic" aria-hidden="true"><use href="#arw"/></svg></a>
+</div>
+<div style="margin-top:1rem"><details class="updates">
+<summary><svg class="ic" aria-hidden="true"><use href="#msg"/></svg>Text Porchside updates</summary>
+<div class="note-pop" role="note"><strong>Porchside handles text-in updates.</strong><p>Send a text and the change gets made for the finished site.</p><p>This page is a demo preview, so updates are not switched on here.</p></div>
+</details></div>
+</div>
+<div class="reveal rr">
+<div class="hcard">
+<h3><svg class="ic" aria-hidden="true"><use href="#clk"/></svg>Shop hours</h3>
+<table><caption style="position:absolute;left:-9999px">Hours for Carter's Auto Repair Shop and Wrecker Service</caption><tbody>
+<tr><td>Mon&ndash;Fri</td><td>9 AM&ndash;6 PM</td></tr>
+<tr><td>Sat&ndash;Sun</td><td>Closed</td></tr>
+</tbody></table>
+<div class="hnote"><svg class="ic" aria-hidden="true"><use href="#inf"/></svg><span>Hours vary across directories and recent reviews are older. <b>Call to confirm before you drive out.</b></span></div>
+</div>
+</div>
+</div>
+</section>
+<section class="cta">
+<div class="wrap">
+<div class="reveal rl">
+<h2>Need a wrecker<br><em>or a repair?</em></h2>
+<p>Repair and maintenance, local and long-distance towing, and used parts from the salvage yard. One call to Carter's in Gonzales.</p>
+</div>
+<div class="cta-actions reveal rr">
+<a class="tel" href="tel:+12256446191"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg><span>Call (225) 644-6191</span></a>
+<details class="updates">
+<summary><svg class="ic" aria-hidden="true"><use href="#msg"/></svg>Text Porchside updates</summary>
+<div class="note-pop" role="note"><strong>Porchside handles text-in updates.</strong><p>Send a text and the change gets made for the finished site.</p><p>This page is a demo preview, so updates are not switched on here.</p></div>
+</details>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div class="fgrid">
+<div>
+<div class="brand-txt">Carter's Auto Repair Shop &amp; Wrecker Service<small style="display:block;margin-top:.3rem;font:600 .66rem Chivo,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--amb)">Repair &middot; Towing &middot; Used parts &middot; Gonzales</small></div>
+<p style="margin-top:.6rem">General auto repair and maintenance, local and long-distance towing, and used auto parts and salvage. Family-run by Donald Carter and Edward Carter on Carter Road.</p>
+</div>
+<div class="flinks">
+<a href="tel:+12256446191">(225) 644-6191</a>
+<a href="#lanes">What we do</a>
+<a href="#call">The call</a>
+<a href="#hours">Hours &amp; location</a>
+</div>
+</div>
+<p class="disc">Demo website made by Porchside Sites for Carter's Auto Repair Shop &amp; Wrecker Service. This is not the official website. It is not affiliated with or endorsed by the business. Details come from public listings and may be out of date. Call the business to confirm hours and services.</p>
+<p class="fdemo">Demo preview by Porchside Sites &middot; Not the official site</p>
+</div>
+</footer>
+<div class="mbar"><a href="tel:+12256446191"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg>Call Carter's &middot; (225) 644-6191</a></div>
+<script>
+(function(){
+var d=document,root=d.documentElement;
+root.classList.add('js');
+var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fine=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+var header=d.querySelector('header'),prog=d.getElementById('prog'),track=d.getElementById('call'),stick=d.getElementById('stick');
+var pauser=d.getElementById('pauser');
+pauser.addEventListener('click',function(){
+var on=root.classList.toggle('paused');
+pauser.setAttribute('aria-pressed',on?'true':'false');
+pauser.textContent=on?'Play motion':'Pause motion';
+});
+var mb=d.getElementById('menuBtn'),mm=d.getElementById('mmenu'),mc=d.getElementById('menuClose');
+function setMenu(open){
+mm.classList.toggle('open',open);
+mm.setAttribute('aria-hidden',open?'false':'true');
+mb.setAttribute('aria-expanded',open?'true':'false');
+mb.setAttribute('aria-label',open?'Close menu':'Open menu');
+d.body.style.overflow=open?'hidden':'';
+}
+mb.addEventListener('click',function(){setMenu(!mm.classList.contains('open'));});
+mc.addEventListener('click',function(){setMenu(false);});
+mm.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
+d.querySelectorAll('details.updates').forEach(function(det){
+var sum=det.querySelector('summary');
+function sync(){sum.setAttribute('aria-expanded',det.open?'true':'false');}
+sync();
+det.addEventListener('toggle',sync);
+});
+d.addEventListener('click',function(e){
+d.querySelectorAll('details.updates[open]').forEach(function(det){if(!det.contains(e.target))det.open=false;});
+});
+/* lane tabs */
+var tabs=[].slice.call(d.querySelectorAll('.lane'));
+var panels=[].slice.call(d.querySelectorAll('.panel'));
+function laneTab(i,focus){
+tabs.forEach(function(t,j){
+var on=j===i;
+t.setAttribute('aria-selected',on?'true':'false');
+t.tabIndex=on?0:-1;
+});
+panels.forEach(function(p,j){
+p.classList.toggle('on',j===i);
+if(j===i){p.removeAttribute('hidden');}else{p.setAttribute('hidden','');}
+});
+if(focus)tabs[i].focus();
+}
+panels.forEach(function(p,j){if(j>0)p.setAttribute('hidden','');});
+tabs.forEach(function(t,i){
+t.addEventListener('click',function(){laneTab(i,false);});
+t.addEventListener('keydown',function(e){
+if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();laneTab((i+1)%tabs.length,true);}
+if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();laneTab((i-1+tabs.length)%tabs.length,true);}
+});
+});
+var reveals=[].slice.call(d.querySelectorAll('.reveal'));
+if('IntersectionObserver' in window && !reduced){
+var io=new IntersectionObserver(function(es){
+es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+},{threshold:.14,rootMargin:'0px 0px -5% 0px'});
+reveals.forEach(function(el){io.observe(el);});
+}else{reveals.forEach(function(el){el.classList.add('in');});}
+function setBeat(p){
+var b=p<.34?1:(p<.68?2:3);
+if(stick.getAttribute('data-beat')!==String(b))stick.setAttribute('data-beat',String(b));
+}
+var mag=d.getElementById('magBtn');
+if(mag&&fine&&!reduced){
+mag.addEventListener('pointermove',function(e){
+if(e.pointerType==='touch')return;
+var r=mag.getBoundingClientRect();
+var dx=Math.max(-1,Math.min(1,(e.clientX-(r.left+r.width/2))/140));
+var dy=Math.max(-1,Math.min(1,(e.clientY-(r.top+r.height/2))/60));
+mag.style.transform='translate('+(dx*7).toFixed(1)+'px,'+(dy*4).toFixed(1)+'px)';
+});
+mag.addEventListener('pointerleave',function(){mag.style.transform='';});
+}
+var lastY=-1;
+function frame(){
+var y=window.scrollY||root.scrollTop;
+if(y!==lastY){
+lastY=y;
+header.classList.toggle('on',y>8);
+var h=root.scrollHeight-window.innerHeight;
+prog.style.transform='scaleX('+(h>0?Math.min(y/h,1):0)+')';
+if(track&&stick&&!reduced){
+var r=track.getBoundingClientRect();
+var span=r.height-window.innerHeight;
+var p=span>0?(-r.top)/span:0;
+setBeat(Math.max(0,Math.min(1,p)));
+}
+}
+requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+d.addEventListener('keydown',function(e){
+if(e.key==='Escape'){
+d.querySelectorAll('details.updates[open]').forEach(function(det){det.open=false;});
+if(mm.classList.contains('open'))setMenu(false);
+}
+});
+})();
+</script>
+</body>
+</html>

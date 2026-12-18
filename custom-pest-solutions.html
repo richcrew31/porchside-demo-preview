@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom Pest Solutions, LLC · Pest Control and Termite Treatment in Gonzales, LA</title>
+<meta name="description" content="Owner-operated pest control serving greater Baton Rouge. General pest control, termite treatment and prevention, indoor and outdoor bug control, free inspections. Call Troy Genovese.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+.ic{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:root{--moss:#2e5b3c;--deep:#1b3a28;--cit:#f4c531;--cit-d:#d9a90f;--cream:#f7f5ec;--paper:#fffdf6;--ink:#1a2b22;--mut:#50645a;--rust:#c4552d;--line:rgba(26,43,34,.16)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{font-family:"DM Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;overflow-x:clip;font-size:1.04rem}
+svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,.disp{font-family:Syne,system-ui,sans-serif;font-weight:800;line-height:.98;letter-spacing:-.015em}
+h2{font-size:clamp(2.1rem,5vw,3.8rem)}
+h3{font-size:1.35rem}
+::selection{background:var(--cit);color:var(--ink)}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.7rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+.prog{position:fixed;top:0;left:0;height:4px;width:100%;transform:scaleX(0);transform-origin:0 50%;background:var(--cit-d);z-index:80}
+.paused *{animation-play-state:paused!important}
+.demonote{background:var(--deep);color:#e9f0e6;font-size:.78rem;position:relative;z-index:60}
+.demonote .wrap{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;padding:.25rem 0}
+.demonote b{color:var(--cit)}
+.pauser{margin-left:auto;min-height:44px;padding:.2rem .75rem;font:.72rem "DM Sans",sans-serif;font-weight:700;color:#e9f0e6;background:transparent;border:1px solid rgba(233,240,230,.4);border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
+.pauser:hover{background:var(--cit);color:var(--ink)}
+header{position:sticky;top:0;z-index:55;background:rgba(247,245,236,.93);backdrop-filter:blur(10px);border-bottom:2px solid transparent;transition:border-color .3s,box-shadow .3s}
+header.on{border-color:var(--ink);box-shadow:0 12px 26px -20px rgba(26,43,34,.7)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;min-height:46px;line-height:1}
+.brand-mark{width:46px;height:46px;flex:none}
+.brand-txt{font-family:Syne,sans-serif;font-weight:800;font-size:1.15rem;color:var(--deep);letter-spacing:-.01em}
+.brand-txt small{display:block;font:700 .55rem "DM Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);margin-top:.22rem}
+.nav-links{display:flex;gap:1.4rem;list-style:none;font-weight:700;font-size:.88rem}
+.nav-links a{text-decoration:none;position:relative;padding:.35rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--cit);border-radius:2px;transform:scaleX(0);transform-origin:0 50%;transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{transform:scaleX(1)}
+.nav-cta{display:flex;align-items:center;gap:.5rem}
+.tel{display:inline-flex;align-items:center;gap:.4rem;min-height:46px;padding:.5rem 1rem;border-radius:10px;background:var(--cit);color:var(--ink);text-decoration:none;font-weight:700;font-size:.85rem;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);transition:transform .22s cubic-bezier(.34,1.56,.64,1),box-shadow .22s,background .22s}
+.tel:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink);background:#ffd95a}
+.tel:active{transform:scale(.97)}
+.tel svg{width:16px;height:16px}
+.updates{position:relative}
+.updates summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:.4rem;min-height:46px;padding:.5rem 1rem;border-radius:10px;background:var(--paper);color:var(--ink);font-weight:700;font-size:.85rem;border:2px solid var(--ink);transition:transform .22s cubic-bezier(.34,1.56,.64,1),background .22s}
+.updates summary::-webkit-details-marker{display:none}
+.updates summary:hover{transform:translate(-2px,-2px);background:var(--moss);color:#fff}
+.updates summary svg{width:15px;height:15px}
+.note-pop{position:absolute;right:0;top:calc(100% + .7rem);width:min(300px,86vw);background:var(--paper);border:2px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--moss);padding:1rem 1.05rem;z-index:90;font-size:.88rem;line-height:1.5;text-align:left;color:var(--ink)}
+.note-pop strong{display:block;font-family:Syne,sans-serif;font-weight:800;font-size:1.05rem;margin-bottom:.25rem;color:var(--moss)}
+.note-pop p+p{margin-top:.35rem;color:var(--mut)}
+.updates[open] .note-pop{animation:pop .28s cubic-bezier(.34,1.56,.64,1)}
+@keyframes pop{from{opacity:0;transform:translateY(-8px) scale(.96)}to{opacity:1;transform:none}}
+.menu-btn{display:none;width:46px;height:46px;border:2px solid var(--ink);border-radius:10px;background:var(--paper);cursor:pointer;padding:0;place-items:center;flex-direction:column;gap:5px}
+.menu-btn span{display:block;width:20px;height:2.5px;background:var(--ink);border-radius:2px;transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.menu-btn[aria-expanded="true"] span:first-child{transform:translateY(3.75px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+.mmenu{position:fixed;inset:0;z-index:70;background:var(--deep);color:var(--cream);display:flex;flex-direction:column;justify-content:center;padding:5rem 8vw 3rem;visibility:hidden;opacity:0;transform:translateY(-3%);transition:opacity .35s cubic-bezier(.16,1,.3,1),transform .45s cubic-bezier(.16,1,.3,1),visibility .45s}
+.mmenu.open{visibility:visible;opacity:1;transform:none}
+.mmenu a{font-family:Syne,sans-serif;font-weight:800;font-size:clamp(2rem,9vw,3.1rem);line-height:1.05;text-decoration:none;color:var(--cream);display:flex;align-items:center;gap:.8rem;min-height:58px;opacity:0;transform:translateY(22px);transition:opacity .45s cubic-bezier(.16,1,.3,1),transform .55s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i,0) * 70ms + 90ms)}
+.mmenu.open a{opacity:1;transform:none}
+.mmenu a span{font:700 .76rem "DM Sans",sans-serif;color:var(--cit);letter-spacing:.12em}
+.mmenu .mfoot{margin-top:1.6rem;opacity:0;transition:opacity .5s .45s}
+.mmenu.open .mfoot{opacity:1}
+.mmenu .mfoot a{font:700 .95rem "DM Sans",sans-serif;border:2px solid var(--ink);border-radius:10px;padding:.65rem 1.2rem;min-height:46px;background:var(--cit);color:var(--ink);justify-content:center;opacity:1;transform:none;transition-delay:0s;display:inline-flex}
+.mclose{position:absolute;top:1.1rem;right:5vw;width:46px;height:46px;border-radius:50%;border:2px solid var(--cream);background:transparent;color:var(--cream);font-size:1.3rem;cursor:pointer}
+/* hero */
+.hero{position:relative;overflow:clip;background:radial-gradient(70% 60% at 85% 15%,rgba(244,197,49,.35) 0%,rgba(244,197,49,0) 60%),var(--cream);padding:clamp(1.8rem,4.4vw,3.4rem) 0 clamp(2.2rem,4.6vw,3.8rem)}
+.hgrid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.kick{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;color:var(--rust);margin-bottom:.9rem}
+.kick::before{content:"";width:22px;height:3px;background:currentColor;border-radius:2px}
+.hero h1{font-size:clamp(2.4rem,6.2vw,4.9rem);line-height:.95}
+.hero h1 .w{display:inline-block;animation:rise .8s cubic-bezier(.16,1,.3,1) both}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.05em}
+.hero h1 .cit{color:var(--moss);background:linear-gradient(transparent 62%,var(--cit) 62%);padding:0 .06em}
+.hero h1 .d1{animation-delay:.08s}.hero h1 .d2{animation-delay:.16s}.hero h1 .d3{animation-delay:.24s}.hero h1 .d4{animation-delay:.32s}
+@keyframes rise{from{opacity:0;transform:translateY(28px) rotate(2deg)}to{opacity:1;transform:none}}
+.hcopy{margin-top:1.1rem;max-width:33rem;color:#39483f;font-size:1.06rem}
+.hcopy b{color:var(--ink)}
+.hact{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:52px;padding:.7rem 1.35rem;border-radius:10px;font-weight:700;font-size:.97rem;text-decoration:none;border:2px solid var(--ink);cursor:pointer;transition:transform .22s cubic-bezier(.34,1.56,.64,1),box-shadow .22s,background .22s}
+.btn svg{width:18px;height:18px}
+.btn-c{background:var(--cit);color:var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.btn-c:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink);background:#ffd95a}
+/* hero toy */
+.stage{position:relative}
+.stage-card{position:relative;background:var(--paper);border:2px solid var(--ink);border-radius:18px;box-shadow:8px 8px 0 var(--moss);padding:.9rem .9rem .8rem;overflow:hidden}
+.stage svg{position:relative;width:100%;height:auto;overflow:visible}
+.lens{transform-box:fill-box;transform-origin:center;animation:sweep 6.5s cubic-bezier(.45,0,.55,1) infinite alternate;transition:transform .15s linear}
+@keyframes sweep{from{transform:translateX(-58px) rotate(-4deg)}to{transform:translateX(62px) rotate(3deg)}}
+.stage.manual .lens{animation:none;transition:none}
+.glint{animation:glint 6.5s ease-in-out infinite alternate}
+@keyframes glint{0%,100%{opacity:0;transform:translate(-10px,-10px)}50%{opacity:.55;transform:translate(4px,4px)}}
+.ant{animation:ant 5.5s linear infinite}
+.ant2{animation-delay:-1.4s}.ant3{animation-delay:-2.8s}.ant4{animation-delay:-4.1s}
+@keyframes ant{0%{transform:translate(-70px,10px);opacity:0}12%{opacity:1}35%{transform:translate(-20px,-4px)}60%{transform:translate(20px,4px)}85%{transform:translate(58px,-4px);opacity:1}100%{transform:translate(74px,-8px);opacity:0}}
+.stage.hit .ant{animation-play-state:paused;opacity:0;transition:opacity .25s}
+.antbody{animation:wig .3s steps(2) infinite}
+@keyframes wig{50%{transform:translateY(-1.4px)}}
+.fig{transform-box:fill-box;transform-origin:center;animation:piece .9s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes piece{from{opacity:0;transform:translateY(16px) scale(.84)}to{opacity:1;transform:none}}
+.stage .f1{animation-delay:.1s}.stage .f2{animation-delay:.24s}.stage .f3{animation-delay:.4s}.stage .f4{animation-delay:.56s}
+.toyctl{position:relative;margin-top:.7rem;background:var(--cream);border:2px solid var(--ink);border-radius:12px;padding:.6rem .75rem}
+.toyctl label{display:block;font-weight:700;font-size:.82rem;margin-bottom:.25rem}
+.toyctl input[type=range]{width:100%;height:44px;accent-color:var(--moss);cursor:grab}
+.toyctl input[type=range]:active{cursor:grabbing}
+.toyout{font-size:.78rem;font-weight:700;color:var(--moss);min-height:1.2em}
+/* sections */
+.sec{padding:clamp(3.2rem,6.6vw,5.6rem) 0;position:relative}
+.shead{max-width:44rem;margin-bottom:2rem}
+.shead .kick{margin-bottom:.55rem}
+.shead p{margin-top:.7rem;color:var(--mut);max-width:36rem}
+/* services */
+.services{background:var(--moss);color:var(--cream);overflow:clip}
+.services .kick{color:var(--cit)}
+.services .shead p{color:#d6e4d5}
+.slist{list-style:none;display:grid;gap:.7rem}
+.srow{display:grid;grid-template-columns:auto 1fr auto;gap:.9rem 1.1rem;align-items:center;background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:14px;padding:.85rem 1rem;box-shadow:5px 5px 0 var(--deep);transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .35s,background .3s}
+.srow:hover{transform:translateX(6px);box-shadow:8px 8px 0 var(--deep);background:#fffef9}
+.srow .no{font-family:Syne,sans-serif;font-weight:800;font-size:1.05rem;color:var(--rust);background:var(--cream);border:2px solid var(--ink);border-radius:10px;width:44px;height:44px;display:grid;place-items:center;transition:background .3s,transform .35s cubic-bezier(.34,1.56,.64,1)}
+.srow:hover .no{background:var(--cit);transform:rotate(-6deg)}
+.srow h3{font-size:1.22rem}
+.srow h3 small{display:block;font:500 .86rem "DM Sans",sans-serif;letter-spacing:0;color:var(--mut);margin-top:.15rem}
+.srow .go{width:32px;height:32px;color:var(--ink);transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.srow .go svg{width:32px;height:32px}
+.srow:hover .go{transform:translate(4px,-4px)}
+.srow.free{background:var(--cit)}
+.srow.free .no{background:var(--paper)}
+/* sticky */
+.track{height:270vh;position:relative;background:var(--cream)}
+.stick{position:sticky;top:0;height:100vh;min-height:580px;overflow:hidden;display:grid;align-items:center}
+.sgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;width:min(1120px,92vw);margin-inline:auto}
+.beats{display:grid}
+.beat{grid-area:1/1;transition:opacity .5s cubic-bezier(.16,1,.3,1),transform .6s cubic-bezier(.16,1,.3,1)}
+.js .beat{opacity:0;transform:translateY(16px);pointer-events:none}
+.js .stick[data-beat="1"] .b1,.js .stick[data-beat="2"] .b2,.js .stick[data-beat="3"] .b3{opacity:1;transform:none;pointer-events:auto}
+.beat h2{font-size:clamp(2rem,4.8vw,3.4rem)}
+.beat h2 em{font-style:normal;color:var(--moss);background:linear-gradient(transparent 60%,var(--cit) 60%);padding:0 .05em}
+.beat p{margin-top:.75rem;color:#39483f;max-width:28rem}
+.rail{display:flex;gap:.5rem;margin-top:1.3rem;max-width:19rem}
+.rail i{height:6px;flex:1;border-radius:3px;background:rgba(26,43,34,.16);overflow:hidden;position:relative}
+.rail i::after{content:"";position:absolute;inset:0;background:var(--moss);transform-origin:0 50%;transform:scaleX(var(--f,0));transition:transform .25s linear}
+.stick[data-beat="2"] .rail i:nth-child(-n+2)::after,.stick[data-beat="3"] .rail i::after{--f:1}
+.scene{display:grid;place-items:center}
+.scene svg{width:100%;height:auto;max-height:64vh;overflow:visible}
+.perim{stroke-dasharray:1;stroke-dashoffset:var(--po,1);transition:stroke-dashoffset .6s linear}
+.sc-hide{transition:opacity .5s,transform .6s cubic-bezier(.34,1.56,.64,1)}
+.js .stick[data-beat="1"] .sc-hide,.js .stick[data-beat="2"] .sc-hide{opacity:0;transform:scale(.6);transform-origin:center}
+.sc-call{transition:opacity .4s,transform .6s cubic-bezier(.34,1.56,.64,1)}
+.stick[data-beat="1"] .sc-call{opacity:1;transform:none}
+.sc-lens{transition:transform 1s cubic-bezier(.16,1,.3,1),opacity .4s;opacity:0}
+.stick[data-beat="2"] .sc-lens{transform:translate(34px,-18px) rotate(8deg);opacity:1}
+.sc-lens circle.rng{animation:ping 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ping{0%{transform:scale(.6);opacity:.8}100%{transform:scale(1.5);opacity:0}}
+/* about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.8rem,5vw,3.6rem);align-items:center}
+.about p{margin-top:.85rem;color:#39483f;max-width:34rem}
+.about .lead{font-size:1.14rem;color:var(--ink);font-weight:500}
+.idcard{background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:1.3rem 1.35rem;box-shadow:8px 8px 0 var(--cit);position:relative;overflow:hidden}
+.idtop{display:flex;align-items:center;gap:.9rem;padding-bottom:.9rem;border-bottom:1.5px dashed rgba(26,43,34,.3)}
+.idav{width:56px;height:56px;border-radius:14px;background:var(--moss);color:var(--cit);display:grid;place-items:center;font-family:Syne,sans-serif;font-weight:800;font-size:1.3rem;flex:none}
+.idtop b{display:block;font-family:Syne,sans-serif;font-weight:800;font-size:1.2rem}
+.idtop span{font-size:.84rem;color:var(--mut)}
+.idlist{list-style:none;margin-top:.8rem;display:grid;gap:.55rem;font-size:.92rem}
+.idlist li{display:flex;gap:.6rem;align-items:flex-start;font-weight:500}
+.idlist svg{width:20px;height:20px;flex:none;color:var(--moss);margin-top:2px}
+/* hours */
+.hours{background:var(--paper);border-top:2px solid var(--ink)}
+.hgrid2{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.8rem,5vw,3.4rem);align-items:start}
+.addr{font-style:normal;margin-top:1.1rem;font-size:1.05rem;line-height:1.5;color:#33433a}
+.addr b{display:block;font-family:Syne,sans-serif;font-weight:800;font-size:1.12rem;color:var(--ink)}
+.links{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;align-items:center}
+.maplink{display:inline-flex;align-items:center;gap:.45rem;min-height:52px;padding:.5rem .95rem;border-radius:10px;border:2px solid var(--ink);background:var(--cream);font-weight:700;font-size:.9rem;text-decoration:none;transition:background .22s,transform .22s}
+.maplink:hover{background:#fff;transform:translateY(-2px)}
+.maplink svg{width:16px;height:16px}
+.hcard{background:var(--moss);color:#fff;border-radius:18px;padding:1.4rem 1.5rem;box-shadow:8px 8px 0 var(--cit);position:relative}
+.hcard .big{font-family:Syne,sans-serif;font-weight:800;font-size:clamp(2rem,4.6vw,2.9rem);line-height:1;color:var(--paper)}
+.hnote{margin-top:.9rem;background:var(--cit);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:.7rem .85rem;font-size:.87rem;font-weight:500;line-height:1.45;display:flex;gap:.55rem;align-items:flex-start}
+.hnote svg{width:18px;height:18px;flex:none;margin-top:2px}
+.hours .note-pop{left:0;right:auto}
+/* cta */
+.cta{background:var(--deep);color:var(--cream);position:relative;overflow:clip}
+.cta::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(244,197,49,.16) 1.4px,transparent 1.5px);background-size:22px 22px;pointer-events:none}
+.cta .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:clamp(2.6rem,6vw,4.4rem) 0}
+.cta h2{font-size:clamp(2.2rem,5.8vw,4.3rem);color:var(--paper)}
+.cta h2 em{font-style:normal;color:var(--cit)}
+.cta p{margin-top:.8rem;color:#cfe0cf;max-width:32rem}
+.cta-actions{display:flex;flex-direction:column;gap:.8rem;align-items:flex-start;position:relative;z-index:2}
+.cta .updates summary{background:var(--paper)}
+/* footer */
+footer{background:var(--ink);color:#b9c6be;padding:2.8rem 0 6.8rem;font-size:.9rem;line-height:1.65}
+.fgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:start}
+footer .brand-txt{color:var(--paper)}
+footer .brand-txt small{color:var(--cit)}
+.disc{margin-top:1.4rem;padding-top:1.1rem;border-top:1px solid rgba(247,245,236,.16);font-size:.8rem;max-width:56rem}
+.fdemo{color:var(--cit);font-weight:700;margin-top:.4rem;font-size:.8rem}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1);transition-delay:var(--rd,0s)}
+.js .reveal.rl{transform:translateX(-28px)}
+.js .reveal.rr{transform:translateX(28px)}
+.js .reveal.in{opacity:1;transform:none}
+@media (max-width:980px){.nav-links{display:none}.hgrid,.sgrid,.about-grid,.hgrid2,.cta .wrap,.fgrid{grid-template-columns:1fr}.menu-btn{display:flex}.nav-cta .updates{display:none}.stage{margin-top:.9rem}.sgrid{gap:1rem}.scene svg{max-height:46vh}}
+@media (max-width:700px){.js .reveal.rl,.js .reveal.rr{transform:translateY(22px)}.note-pop{position:fixed!important;left:4vw!important;right:4vw!important;top:72px!important;width:auto!important;max-width:none!important;margin:0!important}footer{padding-bottom:7rem}.hero h1{font-size:clamp(2.2rem,11.5vw,3.3rem)}.demonote{font-size:.72rem}}
+@media (max-width:400px){.tel span{display:none}.tel{padding:.5rem .8rem}.brand-txt{font-size:1rem}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important;scroll-behavior:auto!important}.js .reveal,.stage .fig,.hero h1 .w{opacity:1!important;transform:none!important}.js .beat{opacity:1!important;transform:none!important;position:relative}.beat+.beat{display:none}.stick{position:relative;height:auto;min-height:0;padding:2rem 0}.track{height:auto}.rail{display:none}.lens{transform:none!important}.ant{opacity:1!important}.sc-hide{opacity:1!important;transform:none!important}.sc-lens{opacity:1!important;transform:none!important}.perim{stroke-dashoffset:0!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ph" viewBox="0 0 24 24"><path d="M6 3h3l2 5-2 2c1 3 3 5 6 6l2-2 5 2v3c0 1-1 2-2 2C10 21 3 14 3 5c0-1 1-2 2-2Z"/></symbol><symbol id="msg" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.4A8 8 0 1 1 21 12Z"/></symbol><symbol id="arw" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol><symbol id="chk" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol><symbol id="inf" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></symbol><symbol id="lens" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<div class="demonote" role="note"><div class="wrap">
+<svg class="ic" aria-hidden="true" style="width:15px;height:15px;color:var(--cit)"><use href="#msg"/></svg>
+<span><b>Demo preview by Porchside Sites</b> &middot; Not the official site</span>
+<button class="pauser" id="pauser" type="button" aria-pressed="false">Pause motion</button>
+</div></div>
+<header id="top">
+<div class="wrap nav">
+<a class="brand" href="#top" aria-label="Custom Pest Solutions, top of page">
+<svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" rx="12" fill="#2e5b3c"/><circle cx="22" cy="22" r="10" fill="#f4c531" stroke="#1a2b22" stroke-width="2.6"/><path d="M29 29l8 8" stroke="#1a2b22" stroke-width="4" stroke-linecap="round"/><circle cx="22" cy="22" r="3" fill="#1b3a28"/><path d="M17 19c3-3 7-3 10 0M17 25c3 3 7 3 10 0" fill="none" stroke="#1a2b22" stroke-width="1.8" stroke-linecap="round"/></svg>
+<span class="brand-txt">Custom Pest<small>Solutions, LLC</small></span>
+</a>
+<ul class="nav-links">
+<li><a href="#services">Services</a></li>
+<li><a href="#visit">A visit</a></li>
+<li><a href="#owner">Troy</a></li>
+<li><a href="#hours">Hours &amp; area</a></li>
+</ul>
+<div class="nav-cta">
+<a class="tel" href="tel:+12253354819"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg><span>(225) 335-4819</span></a>
+<details class="updates">
+<summary><svg class="ic" aria-hidden="true"><use href="#msg"/></svg>Text Porchside updates</summary>
+<div class="note-pop" role="note"><strong>Porchside handles text-in updates.</strong><p>Send a text and the change gets made for the finished site.</p><p>This page is a demo preview, so updates are not switched on here.</p></div>
+</details>
+<button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="mmenu" aria-expanded="false"><span></span><span></span></button>
+</div>
+</div>
+</header>
+<div class="mmenu" id="mmenu" aria-hidden="true">
+<button class="mclose" id="menuClose" type="button" aria-label="Close menu">&times;</button>
+<a href="#services" style="--i:0"><span>01</span>Services</a>
+<a href="#visit" style="--i:1"><span>02</span>A visit</a>
+<a href="#owner" style="--i:2"><span>03</span>Troy</a>
+<a href="#hours" style="--i:3"><span>04</span>Hours &amp; area</a>
+<div class="mfoot"><a href="tel:+12253354819">Call (225) 335-4819</a></div>
+</div>
+<main id="main">
+<section class="hero">
+<div class="wrap hgrid">
+<div>
+<span class="kick">Pest control &middot; Gonzales &middot; Greater Baton Rouge</span>
+<h1>
+<span class="ln"><span class="w d1">The owner answers.</span></span>
+<span class="ln"><span class="w d2">The owner</span> <span class="w d3 cit">treats</span></span>
+<span class="ln"><span class="w d4">your home.</span></span>
+</h1>
+<p class="hcopy">Custom Pest Solutions is owner-operated by <b>Troy Genovese</b>. He picks up the phone, inspects the property and does the treatment himself. <b>Free inspections.</b></p>
+<div class="hact">
+<a class="btn btn-c" id="magBtn" href="tel:+12253354819"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg>Call (225) 335-4819</a>
+</div>
+</div>
+<div class="stage" id="stage">
+<div class="stage-card">
+<svg viewBox="0 0 460 330" role="img" aria-label="A magnifying glass sweeping over an ant trail along a baseboard">
+<g class="fig f1">
+<rect x="0" y="236" width="460" height="94" fill="#e9e4d2"/>
+<rect x="0" y="222" width="460" height="16" fill="#2e5b3c"/>
+<rect x="0" y="262" width="460" height="4" fill="rgba(26,43,34,.15)"/>
+<rect x="0" y="288" width="460" height="4" fill="rgba(26,43,34,.15)"/>
+</g>
+<g class="fig f2">
+<path d="M20 258c50-22 96 22 146 0s96 22 146 0 96 22 128 2" fill="none" stroke="#c9a02a" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 13"/>
+<g class="ant"><g transform="translate(60 243)"><g class="antbody"><ellipse cx="0" cy="0" rx="7" ry="4.6" fill="#1a2b22"/><circle cx="-8" cy="-1" r="3.4" fill="#1a2b22"/><path d="M-10-3l-4-4M-8-4l-1-5M3 3l4 4M-2 4l-2 5M3-3l4-4" stroke="#1a2b22" stroke-width="1.6" stroke-linecap="round"/></g></g></g>
+<g class="ant ant3"><g transform="translate(80 250)"><g class="antbody"><ellipse cx="0" cy="0" rx="7" ry="4.4" fill="#1a2b22"/><circle cx="-8" cy="-1" r="3.2" fill="#1a2b22"/><path d="M-10-3l-4-4M-8-4l-1-5M3 3l4 4M-2 4l-2 5" stroke="#1a2b22" stroke-width="1.6" stroke-linecap="round"/></g></g></g>
+</g>
+<g class="fig f3">
+<path d="M150 240c-14-16-12-38 4-50 18-14 44-8 52 12" fill="none" stroke="#c4552d" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+<path d="M354 236c10-18-2-40-22-44" fill="none" stroke="#c4552d" stroke-width="4" stroke-linecap="round" opacity=".4"/>
+</g>
+<g class="fig f4 lens">
+<circle cx="230" cy="176" r="74" fill="rgba(244,197,49,.16)" stroke="#1a2b22" stroke-width="7"/>
+<circle cx="230" cy="176" r="62" fill="rgba(255,253,246,.35)" stroke="rgba(255,255,255,.7)" stroke-width="2"/>
+<path class="glint" d="M196 148c10-14 26-20 42-18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<path d="M282 234l48 52" stroke="#1a2b22" stroke-width="16" stroke-linecap="round"/>
+<path d="M286 238l40 44" stroke="#f4c531" stroke-width="8" stroke-linecap="round"/>
+</g>
+</svg>
+<div class="toyctl">
+<label for="lensRange">Slide the lens across the trail</label>
+<input id="lensRange" type="range" min="0" max="100" value="50" step="1">
+<div class="toyout" id="toyOut" aria-live="polite">Bugs scatter when the lens gets close.</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="sec services" id="services">
+<div class="wrap">
+<div class="shead reveal">
+<span class="kick">Services</span>
+<h2>Pest work, inside and out.</h2>
+<p>Owner-operated pest control serving greater Baton Rouge. Licensed by the Louisiana Department of Agriculture &amp; Forestry for structural pest work.</p>
+</div>
+<ul class="slist">
+<li class="srow free reveal" style="--rd:.02s"><span class="no" aria-hidden="true">01</span><div><h3>Free inspection<small>Call to schedule. Troy inspects the property and tells you what he finds.</small></h3></div><span class="go" aria-hidden="true"><svg class="ic"><use href="#arw"/></svg></span></li>
+<li class="srow reveal" style="--rd:.08s"><span class="no" aria-hidden="true">02</span><div><h3>General pest control<small>Household pests, handled by the owner himself.</small></h3></div><span class="go" aria-hidden="true"><svg class="ic"><use href="#arw"/></svg></span></li>
+<li class="srow reveal" style="--rd:.14s"><span class="no" aria-hidden="true">03</span><div><h3>Termite treatment &amp; prevention<small>Structural pest work by a Louisiana-licensed technician.</small></h3></div><span class="go" aria-hidden="true"><svg class="ic"><use href="#arw"/></svg></span></li>
+<li class="srow reveal" style="--rd:.2s"><span class="no" aria-hidden="true">04</span><div><h3>Indoor &amp; outdoor bug control<small>Inside the house and around the yard, one visit at a time.</small></h3></div><span class="go" aria-hidden="true"><svg class="ic"><use href="#arw"/></svg></span></li>
+<li class="srow reveal" style="--rd:.26s"><span class="no" aria-hidden="true">05</span><div><h3>Multi-property &amp; rental service<small>More than one address, or a rental on your hands? Call and ask.</small></h3></div><span class="go" aria-hidden="true"><svg class="ic"><use href="#arw"/></svg></span></li>
+</ul>
+</div>
+</section>
+<section class="track" id="visit" aria-label="What a visit looks like, told as you scroll">
+<div class="stick" id="stick" data-beat="0">
+<div class="sgrid">
+<div class="beats">
+<div class="beat b1"><h2>He <em>picks up.</em></h2><p>Call Custom Pest Solutions and the owner answers. Tell Troy what you have seen and where, and he schedules the inspection.</p></div>
+<div class="beat b2"><h2>He <em>inspects.</em></h2><p>Troy walks the property himself, checks the trouble spots and explains what he finds before any treatment.</p></div>
+<div class="beat b3"><h2>He <em>treats.</em></h2><p>Treatment for the pests you have, inside and out, with termite prevention when it is needed. One owner, start to finish.</p></div>
+<div class="rail" aria-hidden="true"><i></i><i></i><i></i></div>
+</div>
+<div class="scene" aria-hidden="true">
+<svg viewBox="0 0 480 400">
+<rect x="60" y="52" width="360" height="288" rx="10" fill="#fffdf6" stroke="#1a2b22" stroke-width="4"/>
+<path d="M40 70 240 22l200 48" fill="none" stroke="#1a2b22" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="286" y="96" width="86" height="72" rx="6" fill="#f4c531" stroke="#1a2b22" stroke-width="4"/>
+<path d="M329 96v72M286 132h86" stroke="#1a2b22" stroke-width="3.5"/>
+<rect x="104" y="230" width="84" height="110" rx="6" fill="#2e5b3c" stroke="#1a2b22" stroke-width="4"/>
+<circle cx="174" cy="288" r="5" fill="#f4c531" stroke="#1a2b22" stroke-width="2.5"/>
+<rect x="196" y="108" width="68" height="56" rx="4" fill="#e9e4d2" stroke="#1a2b22" stroke-width="3.5"/>
+<rect x="36" y="340" width="408" height="12" rx="4" fill="#2e5b3c" stroke="#1a2b22" stroke-width="3.5"/>
+<g class="sc-hide">
+<g transform="translate(250 270)"><ellipse cx="0" cy="0" rx="13" ry="8" fill="#1a2b22"/><circle cx="-14" cy="-2" r="5.5" fill="#1a2b22"/><path d="M-18-6l-7-7M-15-7l-2-9M6 6l7 8M-3 7l-3 9M6-5l8-7" stroke="#1a2b22" stroke-width="2.6" stroke-linecap="round"/></g>
+<g transform="translate(310 300)"><ellipse cx="0" cy="0" rx="11" ry="7" fill="#1a2b22"/><circle cx="-12" cy="-2" r="4.6" fill="#1a2b22"/><path d="M-15-5l-6-6M-13-6l-2-8M5 5l6 7M-2 6l-2 8" stroke="#1a2b22" stroke-width="2.4" stroke-linecap="round"/></g>
+</g>
+<g class="sc-call" style="opacity:0">
+<circle cx="112" cy="128" r="22" fill="#f4c531" stroke="#1a2b22" stroke-width="3.5"/>
+<path d="M104 120h4l3 6-3 3c1 4 4 7 8 8l3-3 6 3v4c0 1-1 2-2 2-8 0-19-11-19-21Z" fill="none" stroke="#1a2b22" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="112" cy="128" r="34" fill="none" stroke="#1a2b22" stroke-width="2.5" opacity=".45"/>
+<circle cx="112" cy="128" r="46" fill="none" stroke="#1a2b22" stroke-width="2.5" opacity=".25"/>
+</g>
+<g class="sc-lens">
+<circle class="rng" cx="306" cy="262" r="56" fill="none" stroke="#c4552d" stroke-width="3"/>
+<circle cx="306" cy="262" r="52" fill="rgba(244,197,49,.22)" stroke="#1a2b22" stroke-width="5"/>
+<path d="M344 300l32 36" stroke="#1a2b22" stroke-width="13" stroke-linecap="round"/>
+<path d="M347 303l26 29" stroke="#f4c531" stroke-width="6" stroke-linecap="round"/>
+</g>
+<rect class="perim" x="46" y="40" width="388" height="312" rx="18" fill="none" stroke="#2e5b3c" stroke-width="7" pathLength="1" style="--po:0"/>
+<g class="sc-ok"><circle cx="420" cy="60" r="30" fill="#2e5b3c" stroke="#1a2b22" stroke-width="4"/><path d="M406 60l10 10 20-22" fill="none" stroke="#f4c531" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
+</div>
+</div>
+</div>
+</section>
+<section class="sec about" id="owner">
+<div class="wrap about-grid">
+<div class="reveal rl">
+<span class="kick">The owner</span>
+<h2>Licensed. Owner-operated. One name on the truck.</h2>
+<p class="lead">Troy Genovese is the owner and the technician at Custom Pest Solutions. He answers the phone, inspects the property and handles the treatment himself.</p>
+</div>
+<div class="reveal rr">
+<div class="idcard">
+<div class="idtop"><div class="idav" aria-hidden="true">TG</div><div><b>Troy Genovese</b><span>Owner &amp; technician &middot; Custom Pest Solutions, LLC</span></div></div>
+<ul class="idlist">
+<li><svg class="ic" aria-hidden="true"><use href="#chk"/></svg><span>Licensed by the Louisiana Department of Agriculture &amp; Forestry for structural pest work</span></li>
+<li><svg class="ic" aria-hidden="true"><use href="#chk"/></svg><span>Owner-operated: the person who inspects is the person who treats</span></li>
+<li><svg class="ic" aria-hidden="true"><use href="#chk"/></svg><span>Serving greater Baton Rouge from Gonzales</span></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="sec hours" id="hours">
+<div class="wrap hgrid2">
+<div>
+<span class="kick">Hours &amp; location</span>
+<h2>Call to schedule.</h2>
+<p style="margin-top:.8rem;color:var(--mut);max-width:32rem">Hours are not listed, so the phone is the way in. Call and Troy will set up a time for the free inspection.</p>
+<address class="addr"><b>Custom Pest Solutions, LLC</b>13428 Old Dutchtown Ave<br>Gonzales, LA 70737</address>
+<div class="links">
+<a class="btn btn-c" href="tel:+12253354819"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg>Call (225) 335-4819</a>
+<a class="maplink" href="https://www.google.com/maps/dir/?api=1&amp;destination=13428%20Old%20Dutchtown%20Ave%2C%20Gonzales%2C%20LA%2070737" target="_blank" rel="noopener">Directions on Google Maps<svg class="ic" aria-hidden="true"><use href="#arw"/></svg></a>
+</div>
+<div style="margin-top:1rem"><details class="updates">
+<summary><svg class="ic" aria-hidden="true"><use href="#msg"/></svg>Text Porchside updates</summary>
+<div class="note-pop" role="note"><strong>Porchside handles text-in updates.</strong><p>Send a text and the change gets made for the finished site.</p><p>This page is a demo preview, so updates are not switched on here.</p></div>
+</details></div>
+</div>
+<div class="reveal rr">
+<div class="hcard">
+<div class="big">Call to schedule</div>
+<div class="hnote"><svg class="ic" aria-hidden="true"><use href="#inf"/></svg><span>Hours are not listed. <b>Call to schedule a free inspection.</b></span></div>
+</div>
+</div>
+</div>
+</section>
+<section class="cta">
+<div class="wrap">
+<div class="reveal rl">
+<h2>See something crawling?<br><em>Call Troy.</em></h2>
+<p>Free inspections for homes, rentals and multiple properties across greater Baton Rouge. General pest control, termites and bug control inside and out.</p>
+</div>
+<div class="cta-actions reveal rr">
+<a class="tel" href="tel:+12253354819"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg><span>Call (225) 335-4819</span></a>
+<details class="updates">
+<summary><svg class="ic" aria-hidden="true"><use href="#msg"/></svg>Text Porchside updates</summary>
+<div class="note-pop" role="note"><strong>Porchside handles text-in updates.</strong><p>Send a text and the change gets made for the finished site.</p><p>This page is a demo preview, so updates are not switched on here.</p></div>
+</details>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div class="fgrid">
+<div>
+<div class="brand-txt">Custom Pest Solutions, LLC<small style="display:block;margin-top:.3rem;font:700 .64rem 'DM Sans',sans-serif;letter-spacing:.15em;text-transform:uppercase">Pest control &middot; Gonzales &middot; Greater Baton Rouge</small></div>
+<p style="margin-top:.6rem">Owner-operated pest control by Troy Genovese. General pest control, termite treatment and prevention, indoor and outdoor bug control, and multi-property and rental service. Free inspections.</p>
+</div>
+</div>
+<p class="disc">Demo website made by Porchside Sites for Custom Pest Solutions, LLC. This is not the official website. It is not affiliated with or endorsed by the business. Details come from public listings and may be out of date. Call the business to confirm hours and services.</p>
+<p class="fdemo">Demo preview by Porchside Sites &middot; Not the official site</p>
+</div>
+</footer>
+<script>
+(function(){
+var d=document,root=d.documentElement;
+root.classList.add('js');
+var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fine=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+var header=d.querySelector('header'),prog=d.getElementById('prog'),track=d.getElementById('visit'),stick=d.getElementById('stick');
+var pauser=d.getElementById('pauser');
+pauser.addEventListener('click',function(){
+var on=root.classList.toggle('paused');
+pauser.setAttribute('aria-pressed',on?'true':'false');
+pauser.textContent=on?'Play motion':'Pause motion';
+});
+var mb=d.getElementById('menuBtn'),mm=d.getElementById('mmenu'),mc=d.getElementById('menuClose');
+function setMenu(open){
+mm.classList.toggle('open',open);
+mm.setAttribute('aria-hidden',open?'false':'true');
+mb.setAttribute('aria-expanded',open?'true':'false');
+mb.setAttribute('aria-label',open?'Close menu':'Open menu');
+d.body.style.overflow=open?'hidden':'';
+}
+mb.addEventListener('click',function(){setMenu(!mm.classList.contains('open'));});
+mc.addEventListener('click',function(){setMenu(false);});
+mm.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
+d.querySelectorAll('details.updates').forEach(function(det){
+var sum=det.querySelector('summary');
+function sync(){sum.setAttribute('aria-expanded',det.open?'true':'false');}
+sync();
+det.addEventListener('toggle',sync);
+});
+d.addEventListener('click',function(e){
+d.querySelectorAll('details.updates[open]').forEach(function(det){if(!det.contains(e.target))det.open=false;});
+});
+/* lens toy */
+var rng=d.getElementById('lensRange'),stage=d.getElementById('stage'),lens=stage?stage.querySelector('.lens'):null,out=d.getElementById('toyOut');
+function lensMove(){
+if(!rng||!stage||!lens)return;
+var v=parseFloat(rng.value);
+stage.classList.add('manual');
+lens.style.transform='translateX('+((v-50)*1.5).toFixed(1)+'px) rotate('+((v-50)*.06).toFixed(2)+'deg)';
+var hit=Math.abs(v-50)<11;
+stage.classList.toggle('hit',hit);
+out.textContent=hit?'Scattered. Move the lens away and the ants come back.':'Bugs scatter when the lens gets close.';
+}
+if(rng){rng.addEventListener('input',lensMove);}
+var reveals=[].slice.call(d.querySelectorAll('.reveal'));
+if('IntersectionObserver' in window && !reduced){
+var io=new IntersectionObserver(function(es){
+es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+},{threshold:.14,rootMargin:'0px 0px -5% 0px'});
+reveals.forEach(function(el){io.observe(el);});
+}else{reveals.forEach(function(el){el.classList.add('in');});}
+function setBeat(p){
+var b=p<.34?1:(p<.68?2:3);
+if(stick.getAttribute('data-beat')!==String(b))stick.setAttribute('data-beat',String(b));
+var po=stick.querySelector('.perim');
+if(po)po.style.setProperty('--po',(1-Math.min(1,Math.max(0,(p-.55)/.4))).toFixed(3));
+}
+var mag=d.getElementById('magBtn');
+if(mag&&fine&&!reduced){
+mag.addEventListener('pointermove',function(e){
+if(e.pointerType==='touch')return;
+var r=mag.getBoundingClientRect();
+var dx=Math.max(-1,Math.min(1,(e.clientX-(r.left+r.width/2))/140));
+var dy=Math.max(-1,Math.min(1,(e.clientY-(r.top+r.height/2))/60));
+mag.style.transform='translate('+(dx*7).toFixed(1)+'px,'+(dy*4).toFixed(1)+'px)';
+});
+mag.addEventListener('pointerleave',function(){mag.style.transform='';});
+}
+var lastY=-1;
+function frame(){
+var y=window.scrollY||root.scrollTop;
+if(y!==lastY){
+lastY=y;
+header.classList.toggle('on',y>8);
+var h=root.scrollHeight-window.innerHeight;
+prog.style.transform='scaleX('+(h>0?Math.min(y/h,1):0)+')';
+if(track&&stick&&!reduced){
+var r=track.getBoundingClientRect();
+var span=r.height-window.innerHeight;
+var p=span>0?(-r.top)/span:0;
+setBeat(Math.max(0,Math.min(1,p)));
+}
+}
+requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+d.addEventListener('keydown',function(e){
+if(e.key==='Escape'){
+d.querySelectorAll('details.updates[open]').forEach(function(det){det.open=false;});
+if(mm.classList.contains('open'))setMenu(false);
+}
+});
+})();
+</script>
+</body>
+</html>
