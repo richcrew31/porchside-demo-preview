@@ -3,143 +3,186 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Mosaic Garden | Gift shop in Baton Rouge, LA</title>
-<meta name="description" content="A gift shop on Government Street in Baton Rouge selling useful objects, wearables and necessaries, quirky gifts, small furniture, vintage items, pots and garden items." />
+<title>Porchside Sites &mdash; Demo Preview (110 pages)</title>
+<meta name="description" content="Preview index of 110 demo website pages made by Porchside Sites for small businesses in the Baton Rouge, Louisiana area." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
 <style>
-:root{--bg:#f9f1e6;--ink:#33261d;--muted:#635043;--accent:#c26a3a;--dark:#924a20;--on:#ffffff;--soft:#f3ddc9;--line:#e6d3be;--head:'Fraunces',Georgia,serif}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.5;overflow-x:hidden}
-h1,h2,h3{margin:0;font-family:var(--head);line-height:1.04;letter-spacing:-.01em}
-p{margin:0}
-a{color:inherit}
-.wrap{width:min(1080px,calc(100% - 44px));margin:0 auto}
-.demo-bar{background:var(--ink);color:#fff;text-align:center;padding:9px 16px;font-size:.8rem;font-weight:600;letter-spacing:.02em}
-.demo-bar b{display:inline-block;margin-left:6px;background:var(--accent);color:var(--on);padding:2px 9px;border-radius:999px;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em}
-.head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.02rem;line-height:1.15;max-width:62%}
-.mark{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:50%;background:var(--accent);font-size:1.15rem;box-shadow:0 4px 0 var(--dark)}
-.call-btn{background:var(--accent);color:var(--on);text-decoration:none;font-weight:800;font-size:.88rem;padding:10px 16px;border-radius:999px;box-shadow:0 4px 0 var(--dark);white-space:nowrap}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:30px 0 64px}
-.eyebrow{display:inline-block;background:var(--soft);color:var(--dark);border-radius:999px;padding:8px 14px;font-size:.76rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
-h1{font-size:clamp(2.5rem,5.4vw,4.4rem);margin:18px 0 14px}
-.tagline{font-size:1.22rem;font-weight:700;color:var(--dark);margin-bottom:12px}
-.blurb{font-size:1.05rem;line-height:1.65;color:var(--muted);max-width:560px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 24px;border-radius:999px;font-weight:800;text-decoration:none;font-size:.98rem}
-.btn.primary{background:var(--accent);color:var(--on);box-shadow:0 5px 0 var(--dark)}
-.btn.ghost{border:2px solid var(--ink);color:var(--ink);padding:13px 22px}
-.porch{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:24px;box-shadow:10px 10px 0 var(--accent);transform:rotate(-1.2deg)}
-.porch-top{display:flex;align-items:center;gap:14px;margin-bottom:16px}
-.big-mark{display:grid;place-items:center;flex:none;width:56px;height:56px;border-radius:16px;background:var(--soft);font-size:1.55rem}
-.porch-top strong{display:block;font-size:1.05rem}
-.porch-top small{color:var(--muted);font-size:.86rem}
-.mini{list-style:none;margin:0 0 16px;padding:0;border-top:1px dashed var(--line)}
-.mini li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.94rem}
-.mini li b{font-weight:700}
-.side-call{display:block;text-align:center;background:var(--ink);color:#fff;text-decoration:none;border-radius:14px;padding:13px;font-weight:800}
-.side-loc{text-align:center;color:var(--muted);font-size:.82rem;margin-top:10px}
-.tape{background:var(--accent);color:var(--on);overflow:hidden;white-space:nowrap;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:11px 0;transform:rotate(-1deg) scale(1.03)}
-.tape span{display:inline-block;font-family:var(--head);font-weight:700;font-size:1.2rem;animation:slide 34s linear infinite}
-@keyframes slide{to{transform:translateX(-50%)}}
-section.block{padding:80px 0 20px}
-.kicker{font-size:.76rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--dark);margin-bottom:8px}
-h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:26px}
-.items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
-.items li{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:18px;font-weight:700;display:flex;align-items:center;gap:12px}
-.items li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--accent)}
-.visit{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:56px 0 90px}
-.panel{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:28px}
-.panel h3{font-size:1.55rem;margin-bottom:14px}
-.hours{list-style:none;margin:0;padding:0}
-.hours li{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:.98rem}
-.hours li:last-child{border-bottom:0}
-.hours li b{font-weight:700}
-.note{font-size:.85rem;color:var(--muted);line-height:1.5;margin-top:12px}
-.addr{font-style:normal;font-weight:700;font-size:1.08rem;line-height:1.55;margin-bottom:18px}
-.panel .btn{width:100%;margin-bottom:10px}
-footer{background:var(--ink);color:#fff;padding:46px 0 54px}
-.foot{display:grid;gap:14px}
-.fname{font-family:var(--head);font-weight:700;font-size:1.25rem}
-.demo-note{font-size:.88rem;line-height:1.6;opacity:.78;max-width:780px}
-.foot-cta{font-weight:700;font-size:.98rem;line-height:1.5}
-.foot-cta a{color:#fff}
-.small{font-size:.8rem;opacity:.6}
-@media(max-width:820px){
-  .hero{grid-template-columns:1fr;gap:36px;padding-bottom:52px}
-  .visit{grid-template-columns:1fr}
-  .porch{transform:none;box-shadow:6px 6px 0 var(--accent)}
-  .tape{transform:rotate(-1deg) scale(1.05)}
-}
-@media(max-width:480px){
-  .head{padding:14px 0}
-  .brand{font-size:.9rem;max-width:60%}
-  .mark{width:36px;height:36px;font-size:1rem}
-  .call-btn{font-size:.78rem;padding:9px 12px}
-  .btn{padding:14px 18px;font-size:.94rem}
-  .btn.ghost{padding:12px 16px}
-  section.block{padding-top:62px}
-  .panel{padding:22px}
-}
-@media(prefers-reduced-motion:reduce){*,*::before,*,*::after{animation-duration:.01ms!important}}
+:root{--bg:#f9f1e6;--ink:#33261d;--mu:#635043;--ac:#c26a3a;--dk:#924a20;--sf:#f3ddc9;--ln:#e6d3be;--hd:'Fraunces',Georgia,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.5}a{color:inherit}
+.w{width:min(1120px,calc(100% - 40px));margin:0 auto}
+header{background:var(--ink);color:#fff;padding:32px 0 28px}
+header .w{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+.br{display:flex;align-items:center;gap:12px;font-weight:800;font-size:.95rem;letter-spacing:.03em;text-transform:uppercase}
+.br i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--ac);font-style:normal;font-size:1.1rem}
+h1{font-family:var(--hd);font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.05;margin:14px 0 0;letter-spacing:-.01em}
+header p{margin:8px 0 0;color:#e9d8c6;max-width:58ch}
+.st{display:flex;gap:8px;flex-wrap:wrap}
+.st span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:6px 13px;font-size:.82rem;font-weight:700}
+.sb{padding:22px 0 4px}
+.sb input{width:100%;padding:14px 20px;border-radius:999px;border:2px solid var(--ink);background:#fff;font:inherit;font-size:1rem;color:var(--ink);outline:none;box-shadow:0 4px 0 var(--sf)}
+.sb input:focus{box-shadow:0 4px 0 var(--ac)}
+section{padding:32px 0 4px}
+.gh{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.gh h2{font-family:var(--hd);font-size:clamp(1.5rem,3vw,2.05rem);margin:0;line-height:1.1}
+.gh span{color:var(--mu);font-weight:700;font-size:.88rem}
+.nt{color:var(--mu);font-size:.92rem;margin:0 0 16px;max-width:72ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:11px}
+.c{display:flex;align-items:flex-start;gap:12px;background:#fff;border:1.5px solid var(--ln);border-radius:15px;padding:14px 15px;text-decoration:none;transition:transform .12s,border-color .12s,box-shadow .12s}
+.c:hover{border-color:var(--ink);transform:translateY(-2px);box-shadow:0 4px 0 var(--ac)}
+.m{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--sf);color:var(--dk);font-weight:800;font-size:.95rem}
+.m.e{font-size:1.2rem;background:#fff4e6;border:1.5px solid var(--ln)}
+.b{display:flex;flex-direction:column;min-width:0;flex:1}
+.b strong{font-size:.98rem;line-height:1.25}
+.b small{color:var(--mu);font-size:.82rem;margin-top:2px}
+.g{color:var(--ac);font-weight:800;font-size:1.1rem;margin-left:4px;flex:none}
+.em{display:none;padding:18px 0;color:var(--mu);font-weight:600}
+footer{padding:40px 0 52px;color:var(--mu);font-size:.85rem}
+footer .w{border-top:1.5px solid var(--ln);padding-top:18px}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<div class="demo-bar">Demo preview by Porchside Sites <b>Not the official site</b></div>
-<header class="wrap head">
-  <a class="brand" href="#top"><span class="mark">🎁</span><span>Mosaic Garden</span></a>
-  <a class="call-btn" href="tel:+12253890068">Call (225) 389-0068</a>
-</header>
-<main id="top">
-  <section class="wrap hero">
+<header>
+  <div class="w">
     <div>
-      <span class="eyebrow">Baton Rouge, LA &middot; Gift shop</span>
-      <h1>Mosaic Garden</h1>
-      <p class="tagline">Quirky gifts, vintage finds, and things for the garden.</p>
-      <p class="blurb">A gift shop on Government Street in Baton Rouge selling useful objects, wearables and necessaries, quirky gifts, small furniture, vintage items, pots and garden items.</p>
-      <div class="cta">
-        <a class="btn primary" href="tel:+12253890068">Call (225) 389-0068</a>
-        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=1857%20Government%20St%2C%20Baton%20Rouge%2C%20LA%2070802">Get directions</a>
-      </div>
+      <div class="br"><i>P</i>Porchside Sites &middot; Demo Preview</div>
+      <h1>Demo pages for local businesses</h1>
+      <p>Preview pages made by Porchside Sites for small businesses around Baton Rouge, Louisiana. Each page is a single file and a demo, not the official website.</p>
     </div>
-    <aside class="porch" aria-label="Quick info">
-      <div class="porch-top"><span class="big-mark">🎁</span><div><strong>Gift shop</strong><small>Baton Rouge, LA</small></div></div>
-      <ul class="mini"><li><b>Tue–Sat</b><span>10 AM–5 PM</span></li><li><b>Sun–Mon</b><span>Closed</span></li></ul>
-      <a class="side-call" href="tel:+12253890068">(225) 389-0068</a>
-      <p class="side-loc">1857 Government St, Baton Rouge</p>
-    </aside>
-  </section>
-  <div class="tape" aria-hidden="true"><span>Baton Rouge &middot; Gift shop &middot; (225) 389-0068 &middot;  &nbsp;Baton Rouge &middot; Gift shop &middot; (225) 389-0068 &middot; </span></div>
-  <section class="wrap block">
-    <p class="kicker">Baton Rouge, Louisiana</p>
-    <h2>What you&#x27;ll find</h2>
-    <ul class="items"><li>Gifts</li><li>Wearables</li><li>Small furniture</li><li>Vintage items</li><li>Pots and garden items</li></ul>
-  </section>
-  <section class="wrap visit">
-    <div class="panel">
-      <h3>Hours</h3>
-      <ul class="hours"><li><b>Tue–Sat</b><span>10 AM–5 PM</span></li><li><b>Sun–Mon</b><span>Closed</span></li></ul>
-      
-    </div>
-    <div class="panel">
-      <h3>Find us</h3>
-      <address class="addr">1857 Government St, Baton Rouge, LA 70802</address>
-      <a class="btn primary" href="tel:+12253890068">Call (225) 389-0068</a>
-      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=1857%20Government%20St%2C%20Baton%20Rouge%2C%20LA%2070802">Open in Google Maps</a>
-      <p class="note">Hours and details come from public listings and may change. Call ahead to be sure.</p>
-    </div>
-  </section>
-</main>
-<footer>
-  <div class="wrap foot">
-    <div class="fname">Mosaic Garden</div>
-    <p class="demo-note">This is a demo website made by Porchside Sites for Mosaic Garden. It is not the official website and is not affiliated with or endorsed by the business. Details come from public listings and may be out of date.</p>
-    <p class="foot-cta">Run this business and want a site like this? <a href="sms:+19852448334">Text Jordan at (985) 244-8334</a>.</p>
-    <p class="small">Demo preview &middot; Porchside Sites &middot; Baton Rouge, LA</p>
+    <div class="st"><span>110 pages total</span><span>60 earlier demos</span><span>50 new demos</span></div>
   </div>
-</footer>
+</header>
+<main class="w">
+  <div class="sb"><input id="q" type="search" placeholder="Search by business, category or city&hellip;" aria-label="Search demo pages" /></div>
+  <section id="new">
+    <div class="gh"><h2>New demos</h2><span>50 pages</span></div>
+    <p class="nt">The newest batch of 50 demo pages. Open any card to see the full page.</p>
+    <div class="grid">
+<a class="c" href="fayes-subs-and-salads.html"><span class="m e">🥪</span><span class="b"><strong>Faye&#x27;s Subs &amp; Salads</strong><small>Deli / sandwich shop &middot; Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="tiger-pho-br.html"><span class="m e">🍜</span><span class="b"><strong>Tiger Pho BR (Tiger Phở Vietnamese Kitchen)</strong><small>Vietnamese restaurant &middot; Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="g-and-j-drive-inn.html"><span class="m e">🍔</span><span class="b"><strong>G &amp; J Drive Inn</strong><small>Diner / drive-in &middot; Livingston</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="port-allen-bakery.html"><span class="m e">🍩</span><span class="b"><strong>Port Allen Bakery</strong><small>Bakery / donut shop &middot; Port Allen</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="tasty-cream-donuts.html"><span class="m e">🍩</span><span class="b"><strong>Tasty Cream Donuts</strong><small>Donut shop &middot; Addis</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="maddies-ice-cream.html"><span class="m e">🍦</span><span class="b"><strong>Maddie&#x27;s Ice Cream</strong><small>Ice cream shop &middot; Brusly</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="decareauxs-old-time-store.html"><span class="m e">🐟</span><span class="b"><strong>Decareaux&#x27;s Old Time Store</strong><small>General store / seafood market &middot; French Settlement</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="tams-seafood.html"><span class="m e">🍤</span><span class="b"><strong>Tam&#x27;s Seafood</strong><small>Seafood restaurant &middot; Donaldsonville</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="taqueria-don-beto-2.html"><span class="m e">🌮</span><span class="b"><strong>Taqueria Don Beto 2</strong><small>Taqueria / Mexican &middot; Gonzales</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="louisiana-in-a-box.html"><span class="m e">🚚</span><span class="b"><strong>Louisiana In a Box</strong><small>Food truck &middot; Prairieville</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="riverside-barber-shop.html"><span class="m e">💈</span><span class="b"><strong>Riverside Barber Shop</strong><small>Barbershop &middot; Gonzales</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="the-shave-society.html"><span class="m e">💈</span><span class="b"><strong>The Shave Society</strong><small>Barbershop &middot; Denham Springs</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="fab-four-barbershop.html"><span class="m e">💈</span><span class="b"><strong>Fab Four Barbershop</strong><small>Barbershop &middot; Denham Springs</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="barber-of-seville.html"><span class="m e">✂️</span><span class="b"><strong>Barber Of Seville, LLC</strong><small>Hair salon &amp; barbershop &middot; Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="shear-nv.html"><span class="m e">✂️</span><span class="b"><strong>Shear NV</strong><small>Hair salon &middot; St. Amant</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="amazing-cuts-and-styles.html"><span class="m e">✂️</span><span class="b"><strong>Amazing Cuts &amp; Styles</strong><small>Hair salon &middot; Walker</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="dakar-african-hair-braiding.html"><span class="m e">🧶</span><span class="b"><strong>Dakar African Hair Braiding</strong><small>Hair braiding &middot; Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="kims-nails.html"><span class="m e">💅</span><span class="b"><strong>Kim&#x27;s Nails</strong><small>Nail salon &middot; Zachary</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="sagacious-oasis-massage-therapy.html"><span class="m e">💆</span><span class="b"><strong>Sagacious Oasis Massage Therapy</strong><small>Massage therapy &middot; Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="lucky-7s-barbershop.html"><span class="m e">💈</span><span class="b"><strong>Lucky 7&#x27;s Barbershop</strong><small>Barbershop &middot; New Roads</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="future-cut.html"><span class="m e">💈</span><span class="b"><strong>Future Cut</strong><small>Barber shop &amp; salon &middot; Zachary</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="harveys-tree-surgeons.html"><span class="m e">🌳</span><span class="b"><strong>Harvey&#x27;s Tree Surgeons, LLC</strong><small>Tree service &middot; Prairieville</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="cut-rite-tree-service.html"><span class="m e">🌳</span><span class="b"><strong>Cut Rite Tree Service</strong><small>Tree service &middot; Gonzales</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="dustins-lawn-service.html"><span class="m e">🌱</span><span class="b"><strong>Dustin&#x27;s Lawn Service</strong><small>Lawn care &amp; landscaping &middot; Denham Springs</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="lauras-cleaning-and-organizing-services.html"><span class="m e">🧼</span><span class="b"><strong>Laura&#x27;s Cleaning and Organizing Services</strong><small>Cleaning &amp; organizing &middot; Denham Springs</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="h2o-under-pressure.html"><span class="m e">💦</span><span class="b"><strong>H2O Under Pressure LLC</strong><small>Pressure washing &middot; Denham Springs</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="big-boy-electric.html"><span class="m e">⚡</span><span class="b"><strong>Big Boy Electric LLC</strong><small>Electrical &middot; Denham Springs</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="geaux-plumbing-heating-cooling.html"><span class="m e">🔧</span><span class="b"><strong>Geaux Plumbing, Heating, &amp; Cooling LLC</strong><small>Plumbing &amp; HVAC &middot; Denham Springs</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="gremco-pest-prevention-specialists.html"><span class="m e">🛡️</span><span class="b"><strong>Gremco Pest Prevention Specialists, Inc.</strong><small>Pest control &middot; Port Allen</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="hale-shield-handyman-services.html"><span class="m e">🔨</span><span class="b"><strong>Hale Shield Handyman Services</strong><small>Handyman &middot; Baker</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="a-and-q-maintenance.html"><span class="m e">🔨</span><span class="b"><strong>A&amp;Q Maintenance, LLC</strong><small>Remodeling &amp; maintenance &middot; Zachary</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="jamisons-auto-services.html"><span class="m e">🔧</span><span class="b"><strong>Jamison&#x27;s Auto Services</strong><small>Auto repair &middot; Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="highland-terrace-mechanic-shop.html"><span class="m e">🔧</span><span class="b"><strong>Highland Terrace Mechanic Shop</strong><small>Auto repair &middot; Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="juneaus-auto-repair.html"><span class="m e">🔧</span><span class="b"><strong>Juneau&#x27;s Auto Repair, LLC</strong><small>Auto repair &middot; Baton Rouge (Central area)</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="watson-car-care.html"><span class="m e">🔧</span><span class="b"><strong>Watson Car Care</strong><small>Auto repair &middot; Denham Springs (Watson)</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="tranz-tech-transmissions.html"><span class="m e">⚙️</span><span class="b"><strong>TRANZ TECH Transmissions</strong><small>Transmission shop &middot; Walker</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="s-and-s-tire-and-automotive.html"><span class="m e">🛞</span><span class="b"><strong>S&amp;S Tire And Automotive</strong><small>Tire &amp; auto repair &middot; Livingston</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="st-amant-muffler-and-brake.html"><span class="m e">🔧</span><span class="b"><strong>St. Amant Muffler &amp; Brake, Inc.</strong><small>Auto repair &middot; St. Amant</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="alex-number-1-tire-shop.html"><span class="m e">🛞</span><span class="b"><strong>Alex #1 Tire Shop</strong><small>Tire shop &middot; Donaldsonville</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="terrell-motorsports.html"><span class="m e">🏍️</span><span class="b"><strong>Terrell Motorsports LLC</strong><small>Motorcycle repair &middot; Prairieville</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="dirty-dog-grooming-and-boarding.html"><span class="m e">🐾</span><span class="b"><strong>Dirty Dog Grooming and Boarding</strong><small>Pet grooming &amp; boarding &middot; Prairieville</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="ascension-groomery.html"><span class="m e">🐶</span><span class="b"><strong>Ascension Groomery</strong><small>Pet grooming &middot; Gonzales</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="cajun-cuties-and-co.html"><span class="m e">👗</span><span class="b"><strong>Cajun Cuties &amp; Co</strong><small>Children&#x27;s boutique &middot; Denham Springs (Watson)</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="live-oak-resale-shop.html"><span class="m e">🛍️</span><span class="b"><strong>Live Oak Resale Shop</strong><small>Resale / thrift shop &middot; Denham Springs</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="kingdom-ink-quality-body-art.html"><span class="m e">🖋️</span><span class="b"><strong>Kingdom Ink Quality Body Art</strong><small>Tattoo &amp; piercing &middot; Prairieville</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="fancy-finds.html"><span class="m e">🛍️</span><span class="b"><strong>Fancy Finds</strong><small>Consignment shop &middot; Plaquemine</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="port-allen-hardware-and-supplies.html"><span class="m e">🔩</span><span class="b"><strong>Port Allen Hardware &amp; Supplies</strong><small>Hardware store &middot; Port Allen</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="3-steps-before-and-after-school-care.html"><span class="m e">🧸</span><span class="b"><strong>3 Steps Before &amp; After School Care &amp; Pre-K 3 &amp; 4</strong><small>Childcare &amp; preschool &middot; Denham Springs</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="all-star-inflatables.html"><span class="m e">🎉</span><span class="b"><strong>All Star Inflatables LLC</strong><small>Party rentals &middot; Plaquemine</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="pap-and-pris-baums-flower-shop.html"><span class="m e">💐</span><span class="b"><strong>Pap &amp; Pris Baum&#x27;s Flower Shop</strong><small>Florist &middot; New Roads</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+    </div>
+  </section>
+  <section id="earlier">
+    <div class="gh"><h2>Earlier demos</h2><span>60 pages</span></div>
+    <p class="nt">The original 60 demo pages, kept as they are.</p>
+    <div class="grid">
+<a class="c" href="3-leches-cakes-and-more.html"><span class="m">3</span><span class="b"><strong>3 Leches Cakes and More</strong><small>Bakery in Denham Springs, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="a-driving-school-of-baton-rouge.html"><span class="m">A</span><span class="b"><strong>A Driving School of Baton Rouge</strong><small>OMV-Approved Driver Education</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="angels-playland-childcare.html"><span class="m">A</span><span class="b"><strong>Angels Playland Educational Childcare Center LLC</strong><small>Daycare in Prairieville, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="arzis-greek-and-lebanese-cafe.html"><span class="m">A</span><span class="b"><strong>Arzi&#x27;s Greek &amp; Lebanese Cafe</strong><small>Denham Springs, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="august-sunshine-cleaning.html"><span class="m">A</span><span class="b"><strong>August Sunshine Cleaning Service</strong><small>House &amp; Office Cleaning in Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="auto-pro-car-care.html"><span class="m">A</span><span class="b"><strong>Auto Pro Car Care Center</strong><small>Auto Repair on Burbank Dr, Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="aztecas-taco-truck.html"><span class="m">A</span><span class="b"><strong>Aztecas Taco Truck</strong><small>Birria, Tacos &amp; Quesabirria on Airline Hwy, Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="bb-window-tinting.html"><span class="m">B</span><span class="b"><strong>B &amp; B Window Tinting</strong><small>Same-Day Window Tint on Evangeline St, Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="bearded-painter.html"><span class="m">T</span><span class="b"><strong>The Bearded Painter, LLC</strong><small>Painting &amp; Carpentry in Zachary and Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="beverlys-grooming.html"><span class="m">B</span><span class="b"><strong>Beverly&#x27;s Grooming &amp; Boarding</strong><small>Dog Grooming and Boarding in Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="cajun-waves-detailing.html"><span class="m">C</span><span class="b"><strong>Cajun Waves Detailing</strong><small>Car &amp; Boat Detailing in Prairieville, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="carters-auto-wrecker.html"><span class="m">C</span><span class="b"><strong>Carter&#x27;s Auto Repair Shop &amp; Wrecker Service</strong><small>Repair, Towing and Used Parts in Gonzales</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="changing-faces-barbershop.html"><span class="m">C</span><span class="b"><strong>Changing Faces Barbershop &amp; Beauty Salon</strong><small>Denham Springs, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="cindys-little-angels-daycare.html"><span class="m">C</span><span class="b"><strong>Cindy&#x27;s Little Angels Daycare &amp; Preschool</strong><small>Baton Rouge, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="custom-pest-solutions.html"><span class="m">C</span><span class="b"><strong>Custom Pest Solutions, LLC</strong><small>Pest Control and Termite Treatment in Gonzales, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="cutrones-barber-shop.html"><span class="m">C</span><span class="b"><strong>Cutrone&#x27;s Barber Shop</strong><small>Classic Cuts and Hot-Towel Shaves in Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="d-got-this-cleaning.html"><span class="m">D</span><span class="b"><strong>D Got This Cleaning Company</strong><small>Cleaning in Gonzales, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="destiny-african-hair-braiding.html"><span class="m">D</span><span class="b"><strong>Destiny African Hair Braiding</strong><small>Baton Rouge, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="dis-grooming.html"><span class="m">D</span><span class="b"><strong>Di&#x27;s Grooming LLC</strong><small>Dog &amp; Cat Grooming in Baton Rouge, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="dorothys-soul-food-kitchen.html"><span class="m">D</span><span class="b"><strong>Dorothy&#x27;s Soul Food Kitchen</strong><small>Soul Food in Baton Rouge, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="drusilla-car-care.html"><span class="m">D</span><span class="b"><strong>Drusilla Car Care</strong><small>Honest Auto Diagnosis and Repair in Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="eclipse-glass-tint.html"><span class="m">E</span><span class="b"><strong>Eclipse Glass &amp; Tint</strong><small>Window Tint, Glass and Insurance Claims in Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="evelyns-alterations-shop.html"><span class="m">E</span><span class="b"><strong>Evelyn&#x27;s Alterations Shop</strong><small>Tailor in Baton Rouge, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="family-donuts.html"><span class="m">F</span><span class="b"><strong>Family Donuts</strong><small>Hot Glazed Donuts Before Sunrise in Denham Springs</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="fbis-detailing.html"><span class="m">F</span><span class="b"><strong>FBI&#x27;s Detailing</strong><small>Mobile Auto Detailing in Baton Rouge, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="galvez-lawn-pro.html"><span class="m">G</span><span class="b"><strong>Galvez Lawn Pro, LLC</strong><small>Lawn Care, Landscaping and Pressure Washing in Denham Springs</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="great-taste-cafe.html"><span class="m">G</span><span class="b"><strong>Great Taste Cafe</strong><small>Soul Food in Baton Rouge, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="hop-n-shop-deli.html"><span class="m">H</span><span class="b"><strong>Hop-N-Shop Deli</strong><small>Breakfast in Plaquemine, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="hudson-heating-air.html"><span class="m">H</span><span class="b"><strong>Hudson Heating &amp; Air LLC</strong><small>24-Hour AC and Heating Repair in Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="image-nails-spa.html"><span class="m">I</span><span class="b"><strong>Image Nails Spa</strong><small>Unhurried Nails and Organic Care on Hollydale Ave, Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="in-the-doghouse.html"><span class="m">I</span><span class="b"><strong>In The Doghouse</strong><small>Dog Grooming, Breed Cuts and Baths on Jones Creek Rd, Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="ive-nails-lashes.html"><span class="m">I</span><span class="b"><strong>IVE Nails &amp; Lashes</strong><small>Nails and Lash Studio on Jones Creek Rd, Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="james-barber-shop.html"><span class="m">J</span><span class="b"><strong>James&#x27; Barber Shop</strong><small>Old-Fashioned Barbershop in Zachary, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="jos-automotive-and-body-repair.html"><span class="m">J</span><span class="b"><strong>Jo&#x27;s Automotive &amp; Body Repair LLC</strong><small>Baton Rouge, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="kp-plumbing.html"><span class="m">K</span><span class="b"><strong>KP Plumbing Repair, LLC</strong><small>Plumbing Repair, Water Heaters and Gas Lines in Denham Springs</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="la-monis-panaderia.html"><span class="m">L</span><span class="b"><strong>La Monis Panadería</strong><small>Pan Dulce, Tres Leches and Hispanic Mini-Market in Denham Springs</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="la-sa-ga.html"><span class="m">L</span><span class="b"><strong>LA SA-GA</strong><small>Honduran-Style Chinese Food and Huge Plates in Gonzales</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="lafleur-cleaning-services.html"><span class="m">L</span><span class="b"><strong>Lafleur Cleaning Services LLC</strong><small>Cleaning in Baton Rouge, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="legacy-tattoo-studio.html"><span class="m">L</span><span class="b"><strong>Legacy Tattoo Studio</strong><small>Fine Line to Full Color Tattoos and Piercing in Gonzales</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="los-compadres.html"><span class="m">L</span><span class="b"><strong>Los Compadres</strong><small>Birria and Goat Barbacoa Food Truck on Professional Blvd, Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="malcolm-adams-roofing.html"><span class="m">M</span><span class="b"><strong>Malcolm Adams Roofing, LLC</strong><small>Roofing, Roof Repairs and Gutters in Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="mikes-po-boys.html"><span class="m">M</span><span class="b"><strong>Mike&#x27;s Po-Boys &amp; Fried Rice</strong><small>Po&#x27;boys and Fried Rice in Gonzales</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="mosaic-garden.html"><span class="m">M</span><span class="b"><strong>Mosaic Garden</strong><small>Gift Shop on Government St, Baton Rouge, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="mothers-and-daughters-gift-shoppe.html"><span class="m">M</span><span class="b"><strong>Mothers and Daughters Gift Shoppe</strong><small>Gift Shop in Denham Springs, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="mr-fix-it-all.html"><span class="m">M</span><span class="b"><strong>Mr. Fix It All</strong><small>Handyman and Home Repairs in Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="parc-avenue-pet-grooming.html"><span class="m">P</span><span class="b"><strong>Parc Avenue Pet Grooming</strong><small>Pet Grooming in Denham Springs, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="port-allen-tire-and-service.html"><span class="m">P</span><span class="b"><strong>Port Allen Tire &amp; Service LLC</strong><small>Tires and Auto Service in Port Allen, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="procuts-lawn-care.html"><span class="m">P</span><span class="b"><strong>ProCuts Lawn Care &amp; Landscaping</strong><small>Lawn Care and Landscaping in Prairieville</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="salon-fortyone67.html"><span class="m">S</span><span class="b"><strong>Salon FortyOne67</strong><small>Hair Salon in Port Allen, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="seventh-sword-tattoo.html"><span class="m">S</span><span class="b"><strong>Seventh Sword Tattoo Emporium</strong><small>Tattoo &amp; Piercing in Denham Springs</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="siana-remodeling.html"><span class="m">S</span><span class="b"><strong>Siana Remodeling LLC</strong><small>Walker, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="since-day-13-tattoo-and-art-studio.html"><span class="m">S</span><span class="b"><strong>Since Day 13 Tattoo &amp; Art Studio</strong><small>Baton Rouge, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="spectrum-ac-heating.html"><span class="m">S</span><span class="b"><strong>Spectrum Air Conditioning &amp; Heating, Inc.</strong><small>HVAC in Baker, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="tha-cajun-trinity.html"><span class="m">T</span><span class="b"><strong>Tha Cajun Trinity LLC</strong><small>Cajun Food Truck in Denham Springs, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="tlc-auto-repair.html"><span class="m">T</span><span class="b"><strong>TLC Auto Repair L.L.C</strong><small>Family-Run Repair Shop in Baker, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="trinity-flowers.html"><span class="m">T</span><span class="b"><strong>Trinity Flowers LLC</strong><small>Wedding &amp; Event Florist in Baton Rouge, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="troys-barber-shop.html"><span class="m">T</span><span class="b"><strong>Troy&#x27;s Barber Shop</strong><small>Hollydale Ave, Baton Rouge</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="uncle-earles-cafe.html"><span class="m">U</span><span class="b"><strong>Uncle Earle&#x27;s Cafe</strong><small>Takeout Cafe in Plaquemine, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="wings-nails-and-bar.html"><span class="m">W</span><span class="b"><strong>Wings Nails &amp; Bar</strong><small>Nail Salon in Denham Springs, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+<a class="c" href="zachs-heating-air.html"><span class="m">Z</span><span class="b"><strong>Zach&#x27;s Heating &amp; Air, LLC</strong><small>HVAC in Brusly, LA</small></span><span class="g" aria-hidden="true">&rarr;</span></a>
+    </div>
+  </section>
+  <p class="em" id="em">No demo pages match that search.</p>
+</main>
+<footer><div class="w">Porchside Sites &middot; Baton Rouge, LA &middot; Demo preview. These pages are demos and are not affiliated with or endorsed by the businesses shown.</div></footer>
+<script>
+(function(){var q=document.getElementById('q'),cs=[].slice.call(document.querySelectorAll('.c')),em=document.getElementById('em');q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;cs.forEach(function(c){var ok=!v||c.textContent.toLowerCase().indexOf(v)!==-1||c.getAttribute('href').toLowerCase().indexOf(v)!==-1;c.style.display=ok?'':'none';if(ok)n++;});em.style.display=n?'none':'block';});})();
+</script>
 </body>
 </html>
