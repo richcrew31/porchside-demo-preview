@@ -1,12 +1,45 @@
 # porchside-demo-preview
 
-Public preview of 110 demo website pages made by Porchside Sites for small businesses in the Baton Rouge, Louisiana area.
+Public preview of 140 demo website pages made by Porchside Sites for small businesses in the Baton Rouge, Louisiana area.
 
 **Preview index:** https://richcrew31.github.io/porchside-demo-preview/
 
 Each demo is a single self-contained HTML file at the repo root: `https://richcrew31.github.io/porchside-demo-preview/<slug>.html`
 
 These are demo pages. They are not the official websites and are not affiliated with or endorsed by the businesses shown.
+
+## Newest demos (30 pages)
+
+- [Janan's Dog Grooming & Boarding](https://richcrew31.github.io/porchside-demo-preview/janans-dog-grooming.html) — Pet grooming & boarding, Baton Rouge
+- [Ink Fetish Tattoo](https://richcrew31.github.io/porchside-demo-preview/ink-fetish-tattoo.html) — Tattoo studio, Baton Rouge
+- [Cajun Clean Co.](https://richcrew31.github.io/porchside-demo-preview/cajun-clean-co.html) — Pressure washing & exterior cleaning, Baton Rouge
+- [Revitalize Massage Therapy](https://richcrew31.github.io/porchside-demo-preview/revitalize-massage-therapy.html) — Massage therapy, Baton Rouge
+- [Three Moons Massage and Wellness](https://richcrew31.github.io/porchside-demo-preview/three-moons-massage-and-wellness.html) — Massage therapy, Baton Rouge
+- [Salon Cosmo Hair & Nail Bar](https://richcrew31.github.io/porchside-demo-preview/salon-cosmo-hair-and-nail-bar.html) — Hair & nail salon, Baton Rouge
+- [J & N Auto, LLC](https://richcrew31.github.io/porchside-demo-preview/j-and-n-auto.html) — Auto repair, Denham Springs
+- [H&H Repair LLC](https://richcrew31.github.io/porchside-demo-preview/h-and-h-repair-llc.html) — Small engine & boat repair, Denham Springs
+- [Denham Mobile Mechanics](https://richcrew31.github.io/porchside-demo-preview/denham-mobile-mechanics.html) — Mobile mechanic, Denham Springs
+- [TipToe NailSpa & Tanning](https://richcrew31.github.io/porchside-demo-preview/tiptoe-nailspa-and-tanning.html) — Nail salon & tanning, Denham Springs
+- [Mr. T's Automotive](https://richcrew31.github.io/porchside-demo-preview/mr-ts-automotive.html) — Auto repair, Walker
+- [Double Edge Grooming Barber and Beauty Shop](https://richcrew31.github.io/porchside-demo-preview/double-edge-grooming-barber-and-beauty-shop.html) — Barbershop & beauty shop, Walker
+- [Refresh Professional Painting & Cleaning](https://richcrew31.github.io/porchside-demo-preview/refresh-professional-painting-and-cleaning.html) — Painting & cleaning, Livingston
+- [SUDS Mobile Detailing](https://richcrew31.github.io/porchside-demo-preview/suds-mobile-detailing.html) — Mobile auto detailing, Prairieville
+- [Nail Palace](https://richcrew31.github.io/porchside-demo-preview/nail-palace-prairieville.html) — Nail salon, Prairieville
+- [Aesthetica Salon & Barber](https://richcrew31.github.io/porchside-demo-preview/aesthetica-salon-and-barber.html) — Barbershop & salon, Gonzales
+- [L A Nails Gonzales](https://richcrew31.github.io/porchside-demo-preview/l-a-nails-gonzales.html) — Nail salon, Gonzales
+- [Furry DeTailz](https://richcrew31.github.io/porchside-demo-preview/furry-detailz.html) — Pet grooming, Port Allen
+- [Ray's Barber Shop](https://richcrew31.github.io/porchside-demo-preview/rays-barber-shop-port-allen.html) — Barbershop, Port Allen
+- [Nail Tech](https://richcrew31.github.io/porchside-demo-preview/nail-tech-port-allen.html) — Nail salon, Port Allen
+- [Revive Beauty Spa](https://richcrew31.github.io/porchside-demo-preview/revive-beauty-spa-brusly.html) — Beauty spa & esthetics, Brusly
+- [Plush Beauty](https://richcrew31.github.io/porchside-demo-preview/plush-beauty-plaquemine.html) — Hair salon, Plaquemine
+- [The Mamas Krewe](https://richcrew31.github.io/porchside-demo-preview/the-mamas-krewe.html) — Food stand / snowballs & egg rolls, Ponchatoula
+- [Downtown Pet Salon LLC](https://richcrew31.github.io/porchside-demo-preview/downtown-pet-salon-llc.html) — Pet grooming & boarding, Ponchatoula
+- [Precision Lawn Care of La](https://richcrew31.github.io/porchside-demo-preview/precision-lawn-care-of-la.html) — Lawn care & landscaping, Ponchatoula
+- [Gem&Eye Artistry](https://richcrew31.github.io/porchside-demo-preview/gem-and-eye-artistry.html) — Permanent makeup studio, Ponchatoula
+- [A&D Lawn Care and Services](https://richcrew31.github.io/porchside-demo-preview/a-and-d-lawn-care-and-services.html) — Lawn care, Hammond
+- [Three Kingz Lawn Care](https://richcrew31.github.io/porchside-demo-preview/three-kingz-lawn-care.html) — Lawn care, Zachary
+- [D&L Lawncare and Landscaping LLC](https://richcrew31.github.io/porchside-demo-preview/d-and-l-lawncare-and-landscaping.html) — Lawn care & landscaping, Zachary
+- [ACE Lawn Care LLC](https://richcrew31.github.io/porchside-demo-preview/ace-lawn-care-llc.html) — Lawn care, Central
 
 ## New demos (50 pages)
 
