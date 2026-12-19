@@ -201,9 +201,8 @@ h2{font:400 clamp(2.4rem,4.9vw,4.1rem)/.94 var(--f);text-transform:uppercase;let
 .rl i.on{background:var(--must2)}
 .sa{display:flex;justify-content:center;min-width:0}
 .sa svg{width:min(100%,540px);height:auto;overflow:visible}
-.stg{opacity:0;transform:translateY(10px) scale(.97);transform-box:fill-box;transform-origin:center bottom}
-.stg.fin{opacity:1;transform:none}
-.js .stg{opacity:0;transform:translateY(10px) scale(.97);transition:opacity .45s var(--e),transform .65s var(--eo)}
+.stg{transform-box:fill-box;transform-origin:center bottom}
+.js .stg{opacity:0;transform:translateY(12px) scale(.97);transition:opacity .45s var(--e),transform .65s var(--eo)}
 .js .stg.on{opacity:1;transform:none}
 .lbl{position:absolute;right:6%;top:12%;background:var(--must);color:var(--ink);font:400 1.1rem/1 var(--f);letter-spacing:.08em;padding:8px 12px 6px;border:2px solid var(--ink);border-radius:6px;box-shadow:3px 3px 0 var(--ink);transform:rotate(6deg);transition:transform .5s var(--sp)}
 .sg:hover .lbl{transform:rotate(-4deg) translateY(-4px)}
@@ -349,8 +348,7 @@ h2{font:400 clamp(2.4rem,4.9vw,4.1rem)/.94 var(--f);text-transform:uppercase;let
 .js [data-r],.js .assy,.js .wm i,.js .tkt,.js .stamp{transform:scale(1) rotate(-8deg)!important}
 .js .sn{height:auto!important}
 .js .ss{position:relative!important;height:auto!important;padding:60px 0!important}
-.js .stg{opacity:0!important;transform:none!important}
-.js .stg.fin{opacity:1!important;transform:none!important}
+.js .stg{opacity:1!important;transform:none!important}
 .js .cp{opacity:1!important;transform:none!important}
 .cb{transform:none!important}
 .tks,.stampr,.cta::before,.cta::after{animation:none!important}
@@ -766,22 +764,22 @@ h2{font:400 clamp(2.4rem,4.9vw,4.1rem)/.94 var(--f);text-transform:uppercase;let
 <svg viewBox="0 0 520 300">
 <rect x="26" y="232" width="468" height="44" rx="10" fill="#8A5A2B" stroke="#F6EFDD" stroke-width="4"/>
 <path d="M72 232 V276 M138 232 V276 M204 232 V276 M270 232 V276 M336 232 V276 M402 232 V276" stroke="#F6EFDD" stroke-width="2.5" opacity=".35"/>
-<g class="stg on">
+<g class="stg on" data-s="0">
 <path d="M78 196 Q78 166 112 166 H408 Q442 166 442 196 Q442 226 408 226 H112 Q78 226 78 196Z" fill="#D99A4E" stroke="#1F1A12" stroke-width="6"/>
 <path d="M112 198 H408" stroke="#1F1A12" stroke-width="4" stroke-linecap="round" opacity=".35"/>
 </g>
-<g class="stg">
-<path d="M94 148 Q148 122 202 148 Q256 122 310 148 Q364 122 418 148 Q430 138 436 150 L424 178 H88Z" fill="#E8C9A0" stroke="#1F1A12" stroke-width="5" stroke-linejoin="round"/>
-<path d="M148 142 Q190 132 232 144 M288 142 Q330 132 372 144" fill="none" stroke="#B98F63" stroke-width="4" stroke-linecap="round"/>
-<path d="M92 152 L176 128 L260 152 L344 128 L428 152 L428 164 H92Z" fill="#F2C24A" stroke="#1F1A12" stroke-width="5" stroke-linejoin="round"/>
-</g>
-<g class="stg">
+<g class="stg" data-s="2">
 <path d="M84 178 Q110 152 140 172 Q170 150 200 172 Q230 150 260 172 Q290 150 320 172 Q350 150 380 172 Q406 154 436 178 L436 196 H84Z" fill="#5C7A3A" stroke="#1F1A12" stroke-width="5" stroke-linejoin="round"/>
 <circle cx="150" cy="176" r="17" fill="#C4492F" stroke="#1F1A12" stroke-width="5"/>
 <circle cx="260" cy="176" r="17" fill="#C4492F" stroke="#1F1A12" stroke-width="5"/>
 <circle cx="370" cy="176" r="17" fill="#C4492F" stroke="#1F1A12" stroke-width="5"/>
 </g>
-<g class="stg fin">
+<g class="stg" data-s="1">
+<path d="M94 148 Q148 122 202 148 Q256 122 310 148 Q364 122 418 148 Q430 138 436 150 L424 178 H88Z" fill="#E8C9A0" stroke="#1F1A12" stroke-width="5" stroke-linejoin="round"/>
+<path d="M148 142 Q190 132 232 144 M288 142 Q330 132 372 144" fill="none" stroke="#B98F63" stroke-width="4" stroke-linecap="round"/>
+<path d="M92 152 L176 128 L260 152 L344 128 L428 152 L428 164 H92Z" fill="#F2C24A" stroke="#1F1A12" stroke-width="5" stroke-linejoin="round"/>
+</g>
+<g class="stg" data-s="3">
 <path d="M70 142 Q70 72 140 62 Q260 42 380 62 Q450 72 450 142 Q450 162 426 162 H94 Q70 162 70 142Z" fill="#E0A659" stroke="#1F1A12" stroke-width="6"/>
 <path d="M104 108 Q144 86 184 106 M214 92 Q260 74 306 92 M336 104 Q378 86 414 108" fill="none" stroke="#B97A33" stroke-width="4" stroke-linecap="round"/>
 <g fill="#FFF6DE" stroke="#1F1A12" stroke-width="2.5">
@@ -1164,7 +1162,7 @@ const st=y>14;if(st!==lHd){hd.classList.toggle('st',st);lHd=st}
 pg.style.transform='scaleX('+Math.min(1,y/Math.max(1,document.documentElement.scrollHeight-vh)).toFixed(4)+')';
 const co=y>vh*.55;if(co!==lCb){cb.classList.toggle('sh',co);lCb=co}
 if(heroArt&&!rm&&y<hero.offsetHeight+200)heroArt.style.transform='translate3d(0,'+(y*.07).toFixed(1)+'px,0)';
-if(track&&!rm){const r=track.getBoundingClientRect(),span=track.offsetHeight-vh,p=span>0?Math.min(1,Math.max(0,-r.top/span)):1;track.style.setProperty('--p',p.toFixed(3));const n=stgs.length,s=Math.min(n-1,Math.floor(p*n*.999));if(s!==lSt){lSt=s;stgs.forEach((g,i)=>g.classList.toggle('on',i===s));cps.forEach((c,i)=>c.classList.toggle('on',i===s));ticks.forEach((k,i)=>k.classList.toggle('on',i<=s))}}
+if(track&&!rm){const r=track.getBoundingClientRect(),span=track.offsetHeight-vh,p=span>0?Math.min(1,Math.max(0,-r.top/span)):1;track.style.setProperty('--p',p.toFixed(3));const n=cps.length,s=Math.min(n-1,Math.floor(p*n*.999));if(s>lSt){lSt=s;stgs.forEach(g=>{if((+g.dataset.s)<=s)g.classList.add('on')});cps.forEach((c,i)=>c.classList.toggle('on',i===s));ticks.forEach((k,i)=>k.classList.toggle('on',i<=s))}}
 }
 if(cntA.length){for(let i=cntA.length-1;i>=0;i--){const c=cntA[i],k=Math.min(1,(now-c.t0)/c.dur);c.el.textContent=(c.v*(1-Math.pow(2,-10*k))).toFixed(c.dec);if(k>=1){c.el.textContent=c.v.toFixed(c.dec);cntA.splice(i,1)}}}
 if(curOn&&cur){cx+=(tx-cx)*.18;cy+=(ty-cy)*.18;cur.style.transform='translate3d('+cx.toFixed(1)+'px,'+cy.toFixed(1)+'px,0)'}
