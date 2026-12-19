@@ -22,7 +22,7 @@ These are demo pages. They are not the official websites and are not affiliated 
 - [Louisiana In a Box](https://richcrew31.github.io/porchside-demo-preview/louisiana-in-a-box.html) — Food truck, Prairieville
 - [Riverside Barber Shop](https://richcrew31.github.io/porchside-demo-preview/riverside-barber-shop.html) — Barbershop, Gonzales
 - [The Shave Society](https://richcrew31.github.io/porchside-demo-preview/the-shave-society.html) — Barbershop, Denham Springs
-- [Fab Four Barbershop](https://richcrew31.github.io/porchside-demo-preview/fab-four-barbershop.html) — Barbershop, Denham Springs
+- [Fab Four Barbershop](https://richcrew31.github.io/porchside-demo-preview/fab-four-barbershop.html?v=2) — Barbershop, Denham Springs
 - [Barber Of Seville, LLC](https://richcrew31.github.io/porchside-demo-preview/barber-of-seville.html) — Hair salon & barbershop, Baton Rouge
 - [Shear NV](https://richcrew31.github.io/porchside-demo-preview/shear-nv.html) — Hair salon, St. Amant
 - [Amazing Cuts & Styles](https://richcrew31.github.io/porchside-demo-preview/amazing-cuts-and-styles.html) — Hair salon, Walker
@@ -38,10 +38,10 @@ These are demo pages. They are not the official websites and are not affiliated 
 - [H2O Under Pressure LLC](https://richcrew31.github.io/porchside-demo-preview/h2o-under-pressure.html) — Pressure washing, Denham Springs
 - [Big Boy Electric LLC](https://richcrew31.github.io/porchside-demo-preview/big-boy-electric.html) — Electrical, Denham Springs
 - [Geaux Plumbing, Heating, & Cooling LLC](https://richcrew31.github.io/porchside-demo-preview/geaux-plumbing-heating-cooling.html) — Plumbing & HVAC, Denham Springs
-- [Gremco Pest Prevention Specialists, Inc.](https://richcrew31.github.io/porchside-demo-preview/gremco-pest-prevention-specialists.html) — Pest control, Port Allen
+- [Gremco Pest Prevention Specialists, Inc.](https://richcrew31.github.io/porchside-demo-preview/gremco-pest-prevention-specialists.html?v=2) — Pest control, Port Allen
 - [Hale Shield Handyman Services](https://richcrew31.github.io/porchside-demo-preview/hale-shield-handyman-services.html) — Handyman, Baker
 - [A&Q Maintenance, LLC](https://richcrew31.github.io/porchside-demo-preview/a-and-q-maintenance.html) — Remodeling & maintenance, Zachary
-- [Jamison's Auto Services](https://richcrew31.github.io/porchside-demo-preview/jamisons-auto-services.html) — Auto repair, Baton Rouge
+- [Jamison's Auto Services](https://richcrew31.github.io/porchside-demo-preview/jamisons-auto-services.html?v=2) — Auto repair, Baton Rouge
 - [Highland Terrace Mechanic Shop](https://richcrew31.github.io/porchside-demo-preview/highland-terrace-mechanic-shop.html) — Auto repair, Baton Rouge
 - [Juneau's Auto Repair, LLC](https://richcrew31.github.io/porchside-demo-preview/juneaus-auto-repair.html) — Auto repair, Baton Rouge (Central area)
 - [Watson Car Care](https://richcrew31.github.io/porchside-demo-preview/watson-car-care.html) — Auto repair, Denham Springs (Watson)
