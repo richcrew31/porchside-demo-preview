@@ -10,7 +10,7 @@ These are demo pages. They are not the official websites and are not affiliated 
 
 ## New demos (50 pages)
 
-- [Faye's Subs & Salads](https://richcrew31.github.io/porchside-demo-preview/fayes-subs-and-salads.html?v=2) — Deli / sandwich shop, Baton Rouge
+- [Faye's Subs & Salads](https://richcrew31.github.io/porchside-demo-preview/fayes-subs-and-salads.html?v=3) — Deli / sandwich shop, Baton Rouge
 - [Tiger Pho BR (Tiger Phở Vietnamese Kitchen)](https://richcrew31.github.io/porchside-demo-preview/tiger-pho-br.html) — Vietnamese restaurant, Baton Rouge
 - [G & J Drive Inn](https://richcrew31.github.io/porchside-demo-preview/g-and-j-drive-inn.html) — Diner / drive-in, Livingston
 - [Port Allen Bakery](https://richcrew31.github.io/porchside-demo-preview/port-allen-bakery.html) — Bakery / donut shop, Port Allen
