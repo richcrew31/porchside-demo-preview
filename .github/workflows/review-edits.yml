@@ -1,0 +1,75 @@
+name: Apply review copy edits
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply copy edits
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          def sub(p, pairs):
+              f = pathlib.Path(p)
+              s = f.read_text(encoding='utf-8')
+              o = s
+              for a, b in pairs:
+                  s = s.replace(a, b)
+              if s != o:
+                  f.write_text(s, encoding='utf-8')
+                  print('updated', p)
+          G = [
+              ('''<p class="perm"><b>Founder John &quot;Johnny&quot; Gremillion passed away in 2022.</b> The state permit is held under Matthew Gremillion.</p>''', '''<p class="perm"><b>Founder John &quot;Johnny&quot; Gremillion set the standard, and the Gremillion family has kept it going.</b> The state permit is held under Matthew Gremillion.</p>'''),
+          ]
+          J = [
+              ('''on North Blvd in Baton Rouge, started in 1934. Auto repair''', '''on North Blvd in Baton Rouge. Auto repair'''),
+              ('''Family-run auto repair shop on North Blvd in Baton Rouge. Started in 1934. American vehicles only.''', '''Family-run auto repair shop on North Blvd in Baton Rouge. American vehicles only.'''),
+              ('''<span class="ln"><span class="wm"><i style="--i:2">since</i></span> <span class="wm"><i class="o" style="--i:3">1934.</i></span></span>''', '''<span class="ln"><span class="wm"><i class="o" style="--i:3">Baton Rouge.</i></span></span>'''),
+              ('''Roy Jamison took over from his father. Started in 1934, working on American vehicles only.''', '''Roy Jamison took over from his father. Works on American vehicles only.'''),
+              ('''<span>American vehicles only &middot; family-run since 1934</span>''', '''<span>American vehicles only &middot; family-run</span>'''),
+              ('''<text x="210" y="79" text-anchor="middle" font-family="'Roboto Slab',Georgia,serif" font-weight="800" font-size="28" fill="#FFFBF2">1934</text>''', '''<text x="210" y="79" text-anchor="middle" font-family="'Roboto Slab',Georgia,serif" font-weight="800" font-size="28" fill="#FFFBF2">FAMILY</text>'''),
+              ('''<div class="mq-g"><span>Started 1934</span>''', '''<div class="mq-g"><span>Family-run</span>'''),
+              ('''<h2 data-r style="--rd:.05s">A family counter <em>since 1934.</em></h2>''', '''<h2 data-r style="--rd:.05s">A family counter <em>on North Blvd.</em></h2>'''),
+              ('''BBB lists the business as started in 1934, and Roy Jamison took over from his father.''', '''Roy Jamison took over from his father.'''),
+              ('''<li><b data-count="1934">1934</b><span>started, per BBB</span></li>\n''', ''''''),
+              ('''<p class="big">Family. North Blvd. Since 1934.</p>''', '''<p class="big">Family. North Blvd.</p>'''),
+              ('''<li><svg class="ic" aria-hidden="true"><use href="#ichk"/></svg><span>Started in 1934, per BBB</span></li>\n''', ''''''),
+              ('''JAMISON'S &middot; NORTH BLVD &middot; SINCE 1934''', '''JAMISON'S &middot; NORTH BLVD'''),
+              ('''Tune-ups, alongside the rest of the list. Started in 1934, American vehicles only.''', '''Tune-ups, alongside the rest of the list. American vehicles only.'''),
+              ('''<b>American vehicles only.</b> Family-run on North Blvd since 1934. <small>''', '''<b>American vehicles only.</b> Family-run on North Blvd. <small>'''),
+              ('''<div class="cal-foot">2526 North Blvd &middot; Started 1934</div>''', '''<div class="cal-foot">2526 North Blvd</div>'''),
+              ('''<h3>Since 1934</h3>''', '''<h3>Family-run</h3>'''),
+              ('''<div class="hnums"><div><b>1934</b><span>started, per BBB</span></div><div><b>4.9</b><span>Google rating</span></div><div><b>55</b><span>Google reviews</span></div></div>''', '''<div class="hnums"><div><b>4.9</b><span>Google rating</span></div><div><b>55</b><span>Google reviews</span></div></div>'''),
+              ('''a family-run shop on North Blvd in Baton Rouge since 1934.''', '''a family-run shop on North Blvd in Baton Rouge.'''),
+              ('''Family-run auto repair shop on North Blvd in Baton Rouge. Started in 1934, American vehicles only.''', '''Family-run auto repair shop on North Blvd in Baton Rouge. American vehicles only.'''),
+          ]
+          F = [
+              (''' It is a women-staffed shop in a category customers often assume is male-run.''', ''''''),
+              ('''<li><svg class='ic' aria-hidden='true'><use href='#ia'/></svg>A women-staffed neighborhood shop.</li>\n''', ''''''),
+          ]
+          L = [
+              ('href="fab-four-barbershop.html"', 'href="fab-four-barbershop.html?v=2"'),
+              ('href="gremco-pest-prevention-specialists.html"', 'href="gremco-pest-prevention-specialists.html?v=2"'),
+              ('href="jamisons-auto-services.html"', 'href="jamisons-auto-services.html?v=2"'),
+              ('porchside-demo-preview/fab-four-barbershop.html)', 'porchside-demo-preview/fab-four-barbershop.html?v=2)'),
+              ('porchside-demo-preview/gremco-pest-prevention-specialists.html)', 'porchside-demo-preview/gremco-pest-prevention-specialists.html?v=2)'),
+              ('porchside-demo-preview/jamisons-auto-services.html)', 'porchside-demo-preview/jamisons-auto-services.html?v=2)'),
+          ]
+          sub('gremco-pest-prevention-specialists.html', G)
+          sub('jamisons-auto-services.html', J)
+          sub('fab-four-barbershop.html', F)
+          sub('index.html', L)
+          sub('README.md', L)
+          PY
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then echo 'no changes'; exit 0; fi
+          git commit -m 'Apply review copy edits to Gremco, Jamison and Fab Four preview pages'
+          git push
