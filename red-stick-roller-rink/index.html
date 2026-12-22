@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red Stick Roller Rink · Maple floor since 1958 · Baton Rouge</title>
+<meta name="description" content="Red Stick Roller Rink on Florida Boulevard in Baton Rouge. Four open skate nights a week on a 6,200 square foot hard maple floor laid in 1958.">
+<meta name="theme-color" content="#101D42">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#101D42;
+  --night-deep:#0A1330;
+  --maple:#C97C31;
+  --maple-d:#A45D1F;
+  --cream:#F5E4BE;
+  --butter:#FFC63D;
+  --hot:#FF4D7A;
+  --aqua:#8FE1E8;
+  --ink:#111B39;
+  --line:rgba(245,228,190,.22);
+  --pad:clamp(20px,5vw,56px);
+  --ease:cubic-bezier(.22,1,.36,1);
+  --t-s:.9375rem;
+  --t-b:1.0625rem;
+  --t-l:1.3125rem;
+  --display:'Bowlby One',system-ui,sans-serif;
+  --body:'Figtree',system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--cream);font-family:var(--body);font-size:var(--t-b);line-height:1.6;font-weight:500;overflow-x:hidden}
+img,svg{display:block}
+a{color:inherit}
+h1,h2,h3,p,ul,ol{margin:0}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--butter);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:var(--pad)}
+
+/* ---------- demo bar ---------- */
+.demobar{position:fixed;top:0;left:0;right:0;z-index:80;background:var(--night-deep);color:var(--cream);font-size:var(--t-s);font-weight:600;text-align:center;padding:8px 14px;border-bottom:1px solid rgba(245,228,190,.14);letter-spacing:.01em}
+.demobar b{font-weight:800}
+
+/* ---------- header ---------- */
+.hd{position:fixed;top:38px;left:0;right:0;z-index:70;transition:background .3s var(--ease),box-shadow .3s var(--ease);color:var(--ink)}
+.hd.scrolled{background:var(--night);color:var(--cream);box-shadow:0 10px 30px rgba(5,9,24,.35)}
+.hd-in{display:flex;align-items:center;gap:18px;max-width:1180px;margin:0 auto;padding:14px var(--pad)}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;margin-right:auto}
+.brand svg{width:34px;height:34px;flex:none}
+.brand .wm{font-family:var(--display);font-size:1.32rem;line-height:.9;letter-spacing:.005em}
+.brand .wm small{display:block;font-family:var(--body);font-weight:700;font-size:.6875rem;letter-spacing:.14em;text-transform:uppercase;margin-top:3px;opacity:.78}
+.nav{display:flex;gap:26px;font-weight:700;font-size:var(--t-s)}
+.nav a{text-decoration:none;padding:6px 0;position:relative}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .28s var(--ease)}
+.nav a:hover::after,.nav a:focus-visible::after{transform:scaleX(1)}
+.hd-cta{display:inline-flex;align-items:center;gap:8px;background:var(--hot);color:var(--ink);font-weight:800;font-size:var(--t-s);text-decoration:none;padding:11px 18px;border-radius:999px;white-space:nowrap;transition:transform .2s var(--ease)}
+.hd-cta:hover{transform:translateY(-2px)}
+.hd-cta svg{width:15px;height:15px}
+.pause{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:2px solid currentColor;opacity:.85;flex:none}
+.pause:hover{opacity:1}
+.pause svg{width:14px;height:14px}
+.pause .ico-pause{display:none}
+.pause[aria-pressed="true"] .ico-play{display:none}
+.pause[aria-pressed="true"] .ico-pause{display:block}
+.mbtn{display:none;width:40px;height:40px;flex-direction:column;justify-content:center;align-items:center;gap:5px;flex:none}
+.mbtn i{display:block;width:22px;height:2.5px;background:currentColor;transition:transform .25s var(--ease),opacity .2s}
+.mbtn[aria-expanded="true"] i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.mbtn[aria-expanded="true"] i:nth-child(2){opacity:0}
+.mbtn[aria-expanded="true"] i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+
+/* ---------- hero: the floor, seen from above ---------- */
+.hero{position:relative;min-height:100svh;min-height:100dvh;overflow:hidden;isolation:isolate;color:var(--ink);
+  background-color:var(--maple);
+  background-image:
+    repeating-linear-gradient(180deg,rgba(60,28,4,.28) 0 2px,transparent 2px 62px),
+    repeating-linear-gradient(180deg,rgba(255,236,196,.05) 0 62px,rgba(70,30,0,.07) 62px 124px);
+  background-position:0 0;
+}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;
+  background:
+    radial-gradient(120% 90% at 50% 42%,rgba(255,214,140,.28) 0%,rgba(255,190,95,.06) 42%,transparent 66%),
+    radial-gradient(110% 100% at 50% 50%,transparent 46%,rgba(38,16,2,.52) 100%);
+}
+.track{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.spots{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.spot{position:absolute;border-radius:50%;filter:blur(4px);mix-blend-mode:soft-light;opacity:.9}
+.spot.s1{width:46vmax;height:46vmax;left:-8vmax;top:-10vmax;background:radial-gradient(circle,rgba(255,246,214,.95) 0%,rgba(255,246,214,0) 62%);animation:drift1 19s ease-in-out infinite alternate}
+.spot.s2{width:34vmax;height:34vmax;right:-6vmax;top:6vmax;background:radial-gradient(circle,rgba(143,225,232,.8) 0%,rgba(143,225,232,0) 62%);animation:drift2 23s ease-in-out infinite alternate}
+.spot.s3{width:26vmax;height:26vmax;left:34%;bottom:2vmax;background:radial-gradient(circle,rgba(255,198,61,.75) 0%,rgba(255,198,61,0) 64%);animation:drift3 17s ease-in-out infinite alternate}
+@keyframes drift1{to{transform:translate(22vw,14vh) scale(1.12)}}
+@keyframes drift2{to{transform:translate(-16vw,18vh) scale(.9)}}
+@keyframes drift3{to{transform:translate(-12vw,-12vh) scale(1.15)}}
+
+.trail{position:absolute;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
+.skates{position:absolute;inset:0;z-index:5;pointer-events:none}
+.skate{position:absolute;left:0;top:0;width:46px;height:78px;will-change:transform}
+.skate svg{width:100%;height:100%;filter:drop-shadow(0 10px 8px rgba(40,18,2,.35))}
+
+.hero-copy{position:relative;z-index:6;max-width:1180px;margin:0 auto;padding:clamp(150px,22vh,230px) var(--pad) 44px;transform:rotate(-2.4deg);transform-origin:left center}
+.hero-kicker{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:var(--t-s);letter-spacing:.02em;color:var(--ink);background:var(--butter);padding:7px 15px 7px 12px;border-radius:999px;box-shadow:0 3px 0 rgba(17,27,57,.25)}
+.hero-kicker svg{width:16px;height:16px}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(3.3rem,10.2vw,9.2rem);line-height:.88;letter-spacing:.002em;margin:20px 0 0;color:var(--ink);text-shadow:.028em .04em 0 rgba(255,242,206,.22)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .ln i{display:block;font-style:normal}
+.hero h1 .ln.second i{color:var(--cream);text-shadow:.03em .045em 0 rgba(17,27,57,.55)}
+.hero-sub{max-width:44ch;margin-top:24px;font-size:var(--t-l);line-height:1.45;font-weight:600;color:var(--ink)}
+.hero-cta{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:var(--ink);color:var(--cream);font-weight:800;font-size:var(--t-b);text-decoration:none;padding:15px 26px;border-radius:999px;box-shadow:0 4px 0 rgba(255,246,214,.28);transition:transform .2s var(--ease),background .2s}
+.hero-cta:hover{transform:translateY(-2px);background:var(--night-deep)}
+.hero-cta svg{width:18px;height:18px}
+.hero-hint{display:flex;align-items:center;gap:9px;margin-top:26px;font-size:var(--t-s);font-weight:700;color:rgba(17,27,57,.82)}
+.hero-hint svg{width:16px;height:16px;flex:none}
+
+/* ---------- scrolling marquee ---------- */
+.strip{position:relative;background:var(--hot);color:var(--ink);overflow:hidden;border-block:3px solid var(--ink);padding:13px 0}
+.strip-track{display:flex;width:max-content;gap:0;animation:slide 34s linear infinite;font-family:var(--display);font-size:var(--t-l);letter-spacing:.01em;white-space:nowrap}
+.strip-track span{display:inline-flex;align-items:center;gap:26px;padding-right:26px}
+.strip-track i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--butter);box-shadow:0 0 0 4px rgba(17,27,57,.16),0 0 14px 3px rgba(255,198,61,.75)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- shared section bits ---------- */
+section{position:relative}
+.sec{padding:clamp(72px,10vw,130px) 0}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(2rem,4.3vw,3.5rem);line-height:.95;letter-spacing:.004em}
+.lead{font-size:var(--t-l);line-height:1.5;font-weight:500;max-width:46ch}
+.tag{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:var(--t-s);letter-spacing:.06em;text-transform:uppercase;color:var(--butter);margin-bottom:18px}
+.tag svg{width:14px;height:14px}
+
+/* ---------- tonight ---------- */
+#tonight{background:var(--night);padding-bottom:clamp(60px,8vw,110px)}
+.tonight-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px 32px}
+.tonight-head p{max-width:38ch;color:rgba(245,228,190,.82);font-size:var(--t-b)}
+.days{margin-top:38px}
+.dayset{display:flex;flex-wrap:wrap;gap:2px;background:rgba(245,228,190,.08);border:2px solid var(--line);border-radius:16px;padding:5px;max-width:600px}
+.dayset button{flex:1 1 0;min-width:74px;padding:12px 8px;border-radius:11px;font-weight:800;font-size:var(--t-s);letter-spacing:.02em;color:var(--cream);transition:background .2s var(--ease),color .2s var(--ease)}
+.dayset button:hover{background:rgba(245,228,190,.12)}
+.dayset button[aria-selected="true"]{background:var(--cream);color:var(--ink)}
+.sessions{list-style:none;padding:0;margin:30px 0 0;border-top:2px solid var(--line)}
+.session{display:grid;grid-template-columns:200px 1fr auto;align-items:baseline;gap:8px 26px;padding:26px 4px;border-bottom:1px solid var(--line);position:relative}
+.session .time{font-weight:800;font-size:var(--t-b);font-variant-numeric:tabular-nums;letter-spacing:.01em;color:var(--butter)}
+.session .name{font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.05}
+.session .note{grid-column:2;color:rgba(245,228,190,.78);font-size:var(--t-b);max-width:52ch;margin-top:4px}
+.session .price{font-weight:800;font-size:var(--t-b);color:var(--cream);white-space:nowrap;text-align:right}
+.session.live::before{content:"";position:absolute;left:-14px;top:26px;bottom:26px;width:5px;border-radius:4px;background:var(--hot)}
+.session.live .time{color:var(--hot)}
+.live-tag{display:inline-flex;align-items:center;gap:7px;font-size:var(--t-s);font-weight:800;color:var(--hot);letter-spacing:.02em}
+.live-tag i{width:9px;height:9px;border-radius:50%;background:var(--hot);box-shadow:0 0 0 0 rgba(255,77,122,.6);animation:pulse 1.8s ease-out infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(255,77,122,0)}100%{box-shadow:0 0 0 0 rgba(255,77,122,0)}}
+.closed{margin-top:30px;padding:30px 4px;border-top:2px solid var(--line);border-bottom:1px solid var(--line);font-size:var(--t-l);font-weight:600}
+.closed span{display:block;font-size:var(--t-b);color:rgba(245,228,190,.78);font-weight:500;margin-top:6px}
+.tonight-foot{margin-top:26px;font-size:var(--t-s);color:rgba(245,228,190,.68)}
+
+/* ---------- the floor ---------- */
+#floor{background:var(--maple);color:var(--ink);overflow:hidden;
+  background-image:
+    repeating-linear-gradient(180deg,rgba(60,28,4,.24) 0 2px,transparent 2px 68px),
+    repeating-linear-gradient(180deg,rgba(255,236,196,.045) 0 68px,rgba(70,30,0,.06) 68px 136px);
+}
+#floor::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(90% 70% at 78% 20%,rgba(255,224,160,.4),transparent 60%),linear-gradient(180deg,rgba(40,18,2,.28),transparent 22% 78%,rgba(40,18,2,.3))}
+.floor-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,72px);align-items:start}
+#floor h2{color:var(--ink)}
+#floor .tag{color:var(--ink);opacity:.75}
+.floor-copy p+p{margin-top:18px}
+.floor-copy{max-width:54ch;font-size:var(--t-b);font-weight:500}
+.floor-copy .big{font-family:var(--body);font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.35;font-weight:800;max-width:30ch}
+.floor-facts{margin-top:34px;border-top:2px solid rgba(17,27,57,.35)}
+.floor-facts div{display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding:14px 0;border-bottom:1px solid rgba(17,27,57,.22)}
+.floor-facts dt{font-weight:700;font-size:var(--t-b)}
+.floor-facts dd{margin:0;font-weight:800;font-variant-numeric:tabular-nums;font-size:var(--t-b);text-align:right}
+.floor-art{position:relative;aspect-ratio:4/5;max-width:430px;justify-self:end;width:100%}
+.floor-art svg{width:100%;height:100%;overflow:visible}
+.roll{animation:rollIn 1.4s var(--ease) both}
+.roll path{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.6s var(--ease) 0s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes rollIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+
+/* ---------- prices ---------- */
+#prices{background:var(--night)}
+.price-head{display:grid;grid-template-columns:1fr .8fr;gap:clamp(20px,4vw,60px);align-items:end;margin-bottom:clamp(30px,5vw,56px)}
+.price-head p{color:rgba(245,228,190,.82);max-width:36ch}
+.menu{list-style:none;padding:0;margin:0}
+.menu li{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:18px;padding:22px 2px;border-bottom:2px dashed rgba(245,228,190,.24)}
+.menu li:first-child{border-top:2px dashed rgba(245,228,190,.24)}
+.menu .item{font-family:var(--display);font-weight:400;font-size:clamp(1.35rem,2.3vw,1.9rem);line-height:1.1}
+.menu .item small{display:block;font-family:var(--body);font-weight:500;font-size:var(--t-s);letter-spacing:0;color:rgba(245,228,190,.72);margin-top:6px;max-width:46ch}
+.menu .cost{font-family:var(--display);font-weight:400;font-size:clamp(1.6rem,2.8vw,2.3rem);line-height:1;color:var(--butter);font-variant-numeric:tabular-nums;white-space:nowrap}
+.menu .cost small{font-family:var(--body);font-weight:700;font-size:var(--t-s);color:rgba(245,228,190,.7);margin-left:4px}
+.price-note{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center;margin-top:28px;font-size:var(--t-s);color:rgba(245,228,190,.76)}
+.price-note span{display:inline-flex;align-items:center;gap:9px}
+.price-note svg{width:16px;height:16px;color:var(--butter);flex:none}
+
+/* ---------- first time ---------- */
+#first{background:var(--night);padding-top:0}
+.first-box{border-top:2px solid var(--line);padding-top:clamp(34px,5vw,56px);display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,5vw,72px)}
+.first-box h2{font-size:clamp(2rem,4.4vw,3.4rem)}
+.first-lede{margin-top:18px;color:rgba(245,228,190,.82);max-width:34ch}
+.tips{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.tips li{display:grid;grid-template-columns:34px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tips li:first-child{border-top:1px solid var(--line)}
+.tips svg{width:24px;height:24px;margin-top:3px;color:var(--butter)}
+.tips b{display:block;font-size:var(--t-b);font-weight:800}
+.tips span{color:rgba(245,228,190,.78);font-size:var(--t-s)}
+
+/* ---------- visit ---------- */
+#visit{background:var(--night-deep)}
+.visit-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(26px,5vw,72px)}
+.addr{font-family:var(--display);font-weight:400;font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.05;margin-top:6px}
+.addr span{display:block;font-family:var(--body);font-weight:600;font-size:var(--t-l);margin-top:14px;color:rgba(245,228,190,.82)}
+.hours{list-style:none;padding:0;margin:30px 0 0;border-top:2px solid var(--line)}
+.hours li{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid var(--line);font-size:var(--t-b)}
+.hours li b{font-weight:800}
+.hours li.closed-day{color:rgba(245,228,190,.55)}
+.hours li.today{color:var(--butter)}
+.visit-side p{color:rgba(245,228,190,.82);max-width:40ch}
+.visit-side p+p{margin-top:14px}
+.visit-side h3{font-family:var(--display);font-weight:400;font-size:1.5rem;margin-top:30px}
+.map{position:relative;margin-top:34px;border:2px solid var(--line);border-radius:18px;overflow:hidden;background:var(--night)}
+.map svg{width:100%;height:auto}
+.upd{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:var(--cream);color:var(--ink);font-weight:800;font-size:var(--t-s);padding:13px 20px;border-radius:999px;transition:transform .2s var(--ease)}
+.upd:hover{transform:translateY(-2px)}
+.upd svg{width:16px;height:16px}
+.updnote{margin-top:14px;max-width:40ch;font-size:var(--t-s);color:rgba(245,228,190,.82);background:rgba(245,228,190,.08);border-left:3px solid var(--butter);padding:14px 16px;border-radius:0 10px 10px 0}
+.updnote[hidden]{display:none}
+
+/* ---------- footer ---------- */
+footer{background:var(--night-deep);border-top:1px solid rgba(245,228,190,.14);padding:44px 0 110px}
+.foot-top{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:flex-start}
+.foot-brand{font-family:var(--display);font-size:1.5rem;line-height:1}
+.foot-brand small{display:block;font-family:var(--body);font-size:var(--t-s);font-weight:600;letter-spacing:.04em;margin-top:8px;color:rgba(245,228,190,.72)}
+.foot-links{display:flex;flex-wrap:wrap;gap:10px 26px;font-weight:700;font-size:var(--t-s)}
+.foot-links a{text-decoration:none;opacity:.85}
+.foot-links a:hover{opacity:1;text-decoration:underline}
+.disclaimer{margin-top:34px;padding-top:20px;border-top:1px solid rgba(245,228,190,.14);font-size:var(--t-s);color:rgba(245,228,190,.62);max-width:80ch}
+
+/* ---------- motion ---------- */
+html[data-motion="paused"] .strip-track,
+html[data-motion="paused"] .spot,
+html[data-motion="paused"] .live-tag i{animation-play-state:paused}
+html.anim .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+html.anim .rv.in{opacity:1;transform:none}
+html.anim .hero h1 .ln i{transform:translateY(105%);animation:up 1s var(--ease) forwards;animation-delay:var(--d,0s)}
+html.anim .hero-sub,html.anim .hero-cta,html.anim .hero-hint,html.anim .hero-kicker{opacity:0;animation:fadeUp .9s var(--ease) forwards;animation-delay:var(--d,0s)}
+@keyframes up{to{transform:none}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+  html.anim .rv,html.anim .hero h1 .ln i,html.anim .hero-sub,html.anim .hero-cta,html.anim .hero-hint,html.anim .hero-kicker{opacity:1;transform:none;animation:none}
+  .trail,.skates{display:none}
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:960px){
+  .nav{display:none}
+  .mbtn{display:flex}
+  .hd-cta{display:none}
+  .floor-grid{grid-template-columns:1fr}
+  .floor-art{justify-self:start;max-width:300px}
+  .price-head,.first-box,.visit-grid{grid-template-columns:1fr}
+  .visit-side{margin-top:8px}
+}
+@media (max-width:720px){
+  .hero-copy{padding-top:clamp(140px,24vh,200px);transform:rotate(-1.6deg)}
+  .hero h1{font-size:clamp(2.85rem,15vw,4.6rem)}
+  .hero-sub{font-size:var(--t-b);margin-top:18px}
+  .hero-hint{font-size:.8125rem}
+  .session{grid-template-columns:1fr auto;gap:6px 14px;padding:22px 2px}
+  .session .time{grid-column:1/-1}
+  .session .note{grid-column:1/-1}
+  .session .price{grid-column:2;grid-row:2;text-align:right}
+  .session .name{grid-column:1;grid-row:2}
+  .session.live::before{left:-8px;top:18px;bottom:18px;width:4px}
+  .skate{width:34px;height:58px}
+  .brand .wm{font-size:1.12rem}
+  .hd-in{gap:10px;padding-block:10px}
+  .demobar{font-size:.8125rem;padding:7px 10px}
+}
+@media (min-width:961px){
+  .mnav{display:none !important}
+}
+.mnav{position:fixed;top:0;left:0;right:0;z-index:65;background:var(--night);color:var(--cream);padding:110px var(--pad) 30px;transform:translateY(-102%);transition:transform .42s var(--ease);box-shadow:0 24px 40px rgba(4,8,22,.5)}
+.mnav.open{transform:none}
+.mnav a{display:block;font-family:var(--display);font-size:2rem;line-height:1;text-decoration:none;padding:18px 0;border-bottom:1px solid var(--line)}
+.mnav .hd-cta{display:inline-flex;margin-top:22px}
+</style>
+</head>
+<body>
+
+<div class="demobar">Demo preview by Porchside Sites · <b>Not the official site</b></div>
+
+<header class="hd" id="hd">
+  <div class="hd-in">
+    <a class="brand" href="#top" aria-label="Red Stick Roller Rink, back to top">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#FF4D7A" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="20" r="6" fill="#F5E4BE" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="7.5" r="2.4" fill="currentColor"/><circle cx="31" cy="26" r="2.4" fill="currentColor"/><circle cx="9" cy="26" r="2.4" fill="currentColor"/></svg>
+      <span class="wm">Red Stick<small>Roller Rink</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#tonight">Tonight</a>
+      <a href="#floor">The floor</a>
+      <a href="#prices">Prices</a>
+      <a href="#first">First time?</a>
+      <a href="#visit">Find us</a>
+    </nav>
+    <a class="hd-cta" href="#tonight"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 10l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Skate tonight</a>
+    <button class="pause" id="pause" type="button" aria-pressed="false" aria-label="Pause motion">
+      <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>
+      <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h4v16H7zM13 4h4v16h-4z" fill="currentColor"/></svg>
+    </button>
+    <button class="mbtn" id="mbtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<nav class="mnav" id="mnav" aria-label="Mobile">
+  <a href="#tonight">Tonight</a>
+  <a href="#floor">The floor</a>
+  <a href="#prices">Prices</a>
+  <a href="#first">First time?</a>
+  <a href="#visit">Find us</a>
+  <a class="hd-cta" href="#tonight">Skate tonight</a>
+</nav>
+
+<main id="top">
+
+  <!-- HERO: top-down view of the maple floor -->
+  <section class="hero" id="hero" aria-label="Red Stick Roller Rink">
+    <svg class="track" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none">
+        <rect x="-60" y="70" width="1560" height="860" rx="230" stroke="#F5E4BE" stroke-width="10" opacity=".85"/>
+        <rect x="10" y="140" width="1420" height="720" rx="180" stroke="#111B39" stroke-width="4" stroke-dasharray="22 16" opacity=".5"/>
+        <rect x="70" y="200" width="1300" height="600" rx="140" stroke="#FF4D7A" stroke-width="7" opacity=".9"/>
+        <circle cx="720" cy="500" r="150" stroke="#F5E4BE" stroke-width="9" opacity=".8"/>
+        <circle cx="720" cy="500" r="112" stroke="#111B39" stroke-width="3" stroke-dasharray="10 10" opacity=".45"/>
+        <path d="M720 350v300M570 500h300" stroke="#F5E4BE" stroke-width="5" opacity=".55"/>
+      </g>
+    </svg>
+    <div class="spots" aria-hidden="true"><i class="spot s1"></i><i class="spot s2"></i><i class="spot s3"></i></div>
+    <canvas class="trail" id="trail" aria-hidden="true"></canvas>
+    <div class="skates" id="skates" aria-hidden="true">
+      <div class="skate" id="skL">
+        <svg viewBox="0 0 46 78"><g><path d="M14 4h11c3 0 5 2 5 5v20c0 3 1 5 3 6l7 4c3 2 4 4 4 7v3H12c-3 0-5-2-5-5V9c0-3 2-5 7-5z" fill="#F5E4BE" stroke="#111B39" stroke-width="3.4" stroke-linejoin="round"/><path d="M8 51h37v6c0 3-2 5-5 5H13c-3 0-5-2-5-5z" fill="#FF4D7A" stroke="#111B39" stroke-width="3.4"/><path d="M20 13h7M20 21h7M20 29h7" stroke="#111B39" stroke-width="3" stroke-linecap="round"/><circle cx="14" cy="68" r="5.5" fill="#FFC63D" stroke="#111B39" stroke-width="3"/><circle cx="39" cy="68" r="5.5" fill="#FFC63D" stroke="#111B39" stroke-width="3"/></g></svg>
+      </div>
+      <div class="skate" id="skR">
+        <svg viewBox="0 0 46 78"><g><path d="M14 4h11c3 0 5 2 5 5v20c0 3 1 5 3 6l7 4c3 2 4 4 4 7v3H12c-3 0-5-2-5-5V9c0-3 2-5 7-5z" fill="#F5E4BE" stroke="#111B39" stroke-width="3.4" stroke-linejoin="round"/><path d="M8 51h37v6c0 3-2 5-5 5H13c-3 0-5-2-5-5z" fill="#FF4D7A" stroke="#111B39" stroke-width="3.4"/><path d="M20 13h7M20 21h7M20 29h7" stroke="#111B39" stroke-width="3" stroke-linecap="round"/><circle cx="14" cy="68" r="5.5" fill="#FFC63D" stroke="#111B39" stroke-width="3"/><circle cx="39" cy="68" r="5.5" fill="#FFC63D" stroke="#111B39" stroke-width="3"/></g></svg>
+      </div>
+    </div>
+
+    <div class="hero-copy">
+      <p class="hero-kicker" style="--d:.05s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 10-14 0c0 4.9 7 11 7 11z" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="10" r="2.4" fill="currentColor"/></svg>Baton Rouge · maple floor since 1958</p>
+      <h1>
+        <span class="ln first"><i style="--d:.12s">Red Stick</i></span>
+        <span class="ln second"><i style="--d:.26s">Roller Rink</i></span>
+      </h1>
+      <p class="hero-sub" style="--d:.5s">Four open skate nights a week on 6,200 square feet of hard maple. Bring socks. Bring friends. Leave the week at the door.</p>
+      <a class="hero-cta" href="#tonight" style="--d:.62s">See tonight's sessions<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <p class="hero-hint" style="--d:.74s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l7.5 18 2.6-7.9L21 10.5z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>Move your finger or mouse across the floor and the skates will follow.</p>
+    </div>
+  </section>
+
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track">
+      <span>Open skate Thursday to Sunday<i></i>Admission $9<i></i>Quads $4<i></i>Kids 5 and under free with a paying adult<i></i>4120 Florida Blvd<i></i></span>
+      <span>Open skate Thursday to Sunday<i></i>Admission $9<i></i>Quads $4<i></i>Kids 5 and under free with a paying adult<i></i>4120 Florida Blvd<i></i></span>
+    </div>
+  </div>
+
+  <!-- TONIGHT -->
+  <section class="sec" id="tonight">
+    <div class="wrap">
+      <div class="tonight-head rv">
+        <div>
+          <p class="tag"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M12 7v5l3.2 2" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>Sessions this week</p>
+          <h2>Pick a night and go.</h2>
+        </div>
+        <p>Doors open 15 minutes before the first session. Last skate goes on 20 minutes before we close.</p>
+      </div>
+
+      <div class="days rv" style="--d:.08s">
+        <div class="dayset" role="tablist" aria-label="Day of the week" id="dayset">
+          <button role="tab" type="button" data-day="4" aria-selected="false">Thu</button>
+          <button role="tab" type="button" data-day="5" aria-selected="false">Fri</button>
+          <button role="tab" type="button" data-day="6" aria-selected="false">Sat</button>
+          <button role="tab" type="button" data-day="0" aria-selected="false">Sun</button>
+        </div>
+      </div>
+
+      <div id="sessions" aria-live="polite">
+        <ul class="sessions" id="sessionList"></ul>
+        <p class="closed" id="closedMsg" hidden>We're closed Monday to Wednesday.<span>The floor gets swept, the skates get oiled, and the doors open again Thursday at 6.</span></p>
+      </div>
+      <p class="tonight-foot rv">Card or cash at the door. No booking needed for open skate. Groups of 10 or more can call ahead.</p>
+    </div>
+  </section>
+
+  <!-- THE FLOOR -->
+  <section class="sec" id="floor">
+    <div class="wrap floor-grid">
+      <div class="floor-copy rv">
+        <p class="tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V6a2 2 0 012-2h12a2 2 0 012 2v14M4 20h16M8 4v16M12 4v16M16 4v16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>The floor</p>
+        <h2>Sixty-six years of skate marks.</h2>
+        <p class="big" style="margin-top:22px">Laid strip by strip in 1958, and still the best surface in the parish.</p>
+        <p style="margin-top:22px">Red Stick opened as a dance hall with a maple floor. The bands gave way to organ music, the organ gave way to DJs, and the floor stayed. It was sanded back to bare wood and refinished in 2019. You can still find the old dance-hall seam under the centre circle if you look.</p>
+        <p>The handrails get a fresh coat every spring. The scoreboard clock from the old high school gym still runs. The skate counter has 380 pairs in every size from a kid's 8 to a men's 15.</p>
+        <dl class="floor-facts">
+          <div><dt>Floor area</dt><dd>6,200 sq ft</dd></div>
+          <div><dt>Wood laid</dt><dd>1958</dd></div>
+          <div><dt>Last refinished</dt><dd>2019</dd></div>
+          <div><dt>Rental quads at the counter</dt><dd>380 pairs</dd></div>
+        </dl>
+      </div>
+      <div class="floor-art rv" style="--d:.12s" aria-hidden="true">
+        <svg viewBox="0 0 340 420" fill="none">
+          <g class="roll">
+            <path d="M28 70c60-52 200-56 268 0" stroke="#111B39" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+            <path d="M40 90c50-38 168-40 232 0" stroke="#F5E4BE" stroke-width="8" stroke-linecap="round"/>
+          </g>
+          <g transform="rotate(-12 170 240)">
+            <path d="M96 128h70c18 0 30 12 30 30v76c0 26 10 36 32 44l34 12c18 6 26 20 24 38l-2 20H82c-20 0-34-14-34-34V170c0-24 18-42 48-42z" fill="#F5E4BE" stroke="#111B39" stroke-width="7" stroke-linejoin="round"/>
+            <path d="M48 302h246v26c0 18-14 32-32 32H80c-18 0-32-14-32-32z" fill="#FF4D7A" stroke="#111B39" stroke-width="7"/>
+            <path d="M116 176h44M116 208h44M116 240h44M116 272h44" stroke="#111B39" stroke-width="7" stroke-linecap="round"/>
+            <path d="M52 348v22M290 348v22" stroke="#111B39" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="82" cy="384" r="24" fill="#FFC63D" stroke="#111B39" stroke-width="7"/>
+            <circle cx="258" cy="384" r="24" fill="#FFC63D" stroke="#111B39" stroke-width="7"/>
+            <circle cx="82" cy="384" r="6" fill="#111B39"/>
+            <circle cx="258" cy="384" r="6" fill="#111B39"/>
+          </g>
+          <g opacity=".8">
+            <circle cx="268" cy="92" r="6" fill="#FF4D7A"/>
+            <circle cx="296" cy="120" r="3.5" fill="#111B39"/>
+            <circle cx="52" cy="118" r="3.5" fill="#111B39"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICES -->
+  <section class="sec" id="prices">
+    <div class="wrap">
+      <div class="price-head rv">
+        <div>
+          <p class="tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h9l7 7-9 9-7-7z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><circle cx="9" cy="9" r="1.6" fill="currentColor"/></svg>At the door</p>
+          <h2>Simple prices, no wristbands.</h2>
+        </div>
+        <p>Pay when you walk in. Cash or card. If you bring your own quads, cleaning them at the counter is free and takes a minute.</p>
+      </div>
+      <ul class="menu">
+        <li class="rv"><span class="item">Open skate<small>Thursday, Saturday and Sunday sessions. All ages.</small></span><span class="cost">$9</span></li>
+        <li class="rv" style="--d:.05s"><span class="item">Rental quads<small>Every size from a kid's 8 to a men's 15. Socks required.</small></span><span class="cost">$4<small>a pair</small></span></li>
+        <li class="rv" style="--d:.1s"><span class="item">Kids 5 and under<small>Free with a paying adult. Rentals are $2.</small></span><span class="cost">Free</span></li>
+        <li class="rv" style="--d:.15s"><span class="item">Family four-pack<small>Four admissions and four pairs of quads. Anytime we are open.</small></span><span class="cost">$28</span></li>
+        <li class="rv" style="--d:.2s"><span class="item">Adult night<small>Fridays 8 to 11. 18 and up with ID. Rentals included. DJ on the floor.</small></span><span class="cost">$12</span></li>
+        <li class="rv" style="--d:.25s"><span class="item">Beginner clinic<small>Saturdays at 12:15, before open skate. One hour with a coach and rentals included.</small></span><span class="cost">$15</span></li>
+      </ul>
+      <div class="price-note rv">
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Lockers take a padlock or rent one for $1</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Group of 10 or more? Call the counter</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIRST TIME -->
+  <section class="sec" id="first">
+    <div class="wrap first-box">
+      <div class="rv">
+        <h2>New to the floor?</h2>
+        <p class="first-lede">Most people are circling on their own by the second song. A few things that make the first night easier.</p>
+      </div>
+      <ul class="tips rv" style="--d:.1s">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10a3 3 0 013 3v5a3 3 0 01-3 3h-4l-3 4v-4H7a3 3 0 01-3-3V6a3 3 0 013-3z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><div><b>Wear socks</b><span>Rental quads need socks. Thick socks are the trick.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M8 10V7a4 4 0 018 0v3" fill="none" stroke="currentColor" stroke-width="2.2"/></svg><div><b>Leave the phone and keys in a locker</b><span>Lockers are by the far wall. Bring a padlock or rent one for $1.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15c3-6 5-6 8 0s5 6 8 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><div><b>Go with the traffic</b><span>Everyone rolls the same way round the floor. Stay right, pass on the left.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 7v5l3.2 2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><div><b>Try a Saturday clinic</b><span>12:15 before open skate. An hour with a coach, rentals in the price. Walk in if there's room.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="sec" id="visit">
+    <div class="wrap">
+      <div class="visit-grid">
+        <div class="rv">
+          <p class="tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 10-14 0c0 4.9 7 11 7 11z" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="10" r="2.4" fill="currentColor"/></svg>Find us</p>
+          <h2>Find the pink building.</h2>
+          <p class="addr">4120 Florida Blvd<span>Baton Rouge, LA 70806</span></p>
+          <ul class="hours" id="hoursList"></ul>
+        </div>
+        <div class="visit-side rv" style="--d:.1s">
+          <p>Free lot behind the building off North Foster. The 12 bus stops right out front. Two blocks east of the North Foster traffic light, on the north side of Florida.</p>
+          <h3>Bring a group</h3>
+          <p>Schools, churches and birthday crews book the floor for private hours on weekday evenings. Ten people minimum, two hours, and the whole rink is yours.</p>
+          <div class="map" aria-hidden="true">
+            <svg viewBox="0 0 420 200">
+              <rect width="420" height="200" fill="#101D42"/>
+              <path d="M0 128h420" stroke="#F5E4BE" stroke-width="14" opacity=".28"/>
+              <path d="M0 128h420" stroke="#FFC63D" stroke-width="2" stroke-dasharray="16 12" opacity=".8"/>
+              <path d="M150 0v200M320 0v200" stroke="#F5E4BE" stroke-width="7" opacity=".18"/>
+              <g transform="translate(262 92)">
+                <circle r="20" fill="#FF4D7A" opacity=".22"/>
+                <circle r="11" fill="#FF4D7A" stroke="#F5E4BE" stroke-width="3"/>
+                <circle r="3.4" fill="#F5E4BE"/>
+              </g>
+              <text x="20" y="116" fill="#F5E4BE" font-family="Figtree,sans-serif" font-size="12" font-weight="700" opacity=".8">N Foster Ave</text>
+              <text x="20" y="160" fill="#F5E4BE" font-family="Figtree,sans-serif" font-size="13" font-weight="700">Florida Blvd</text>
+              <text x="284" y="86" fill="#F5E4BE" font-family="Figtree,sans-serif" font-size="12" font-weight="800">4120</text>
+            </svg>
+          </div>
+          <button class="upd" type="button" data-u aria-expanded="false" aria-controls="updnote">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a2 2 0 012 2v8a2 2 0 01-2 2h-7l-4 3v-3H5a2 2 0 01-2-2V7a2 2 0 012-2z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>
+            Text Porchside updates
+          </button>
+          <p class="updnote" id="updnote" role="status" aria-live="polite" hidden>This is a preview, so text updates are not switched on yet. On the finished site you text a change to Porchside and it gets made.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="foot-brand">Red Stick Roller Rink<small>A made-up shop for a Porchside Sites preview</small></p>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="#tonight">Tonight</a>
+        <a href="#floor">The floor</a>
+        <a href="#prices">Prices</a>
+        <a href="#first">First time?</a>
+        <a href="#visit">Find us</a>
+      </nav>
+    </div>
+    <p class="disclaimer">Demo website made by Porchside Sites as a design sample. Red Stick Roller Rink is a fictional business; any resemblance to a real rink in Baton Rouge is a coincidence. Demo preview by Porchside Sites · Not the official site.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- header state on scroll ---------- */
+  var hd=document.getElementById('hd');
+  function onScroll(){ hd.classList.toggle('scrolled', window.scrollY>80); }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  /* ---------- mobile menu ---------- */
+  var mbtn=document.getElementById('mbtn'), mnav=document.getElementById('mnav');
+  mbtn.addEventListener('click',function(){
+    var open=mbtn.getAttribute('aria-expanded')==='true';
+    mbtn.setAttribute('aria-expanded',String(!open));
+    mbtn.setAttribute('aria-label',open?'Open menu':'Close menu');
+    mnav.classList.toggle('open',!open);
+  });
+  mnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mbtn.setAttribute('aria-expanded','false');
+      mnav.classList.remove('open');
+    });
+  });
+
+  /* ---------- updates note ---------- */
+  document.querySelectorAll('[data-u]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var note=document.getElementById(btn.getAttribute('aria-controls'));
+      var open=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',String(!open));
+      if(note) note.hidden=open;
+    });
+  });
+
+  /* ---------- schedule ---------- */
+  var SCHEDULE={
+    4:[{s:'18:00',e:'22:00',name:'Open skate',note:'All ages. First night of the week, so the floor is fresh and the music is slow to start.',price:'$9'},
+       {s:'18:00',e:'22:00',name:'',note:'',price:''}],
+    5:[{s:'18:00',e:'20:00',name:'Family skate',note:'All ages. Lights up, slow songs first, and the little ones get the middle of the floor.',price:'$9'},
+       {s:'20:00',e:'23:00',name:'Adult night',note:'18 and up with ID. DJ on the floor. Rentals included in the price.',price:'$12'}],
+    6:[{s:'13:00',e:'17:00',name:'Open skate',note:'All ages. Beginner clinic at 12:15 before the doors open for skate.',price:'$9'},
+       {s:'19:00',e:'23:00',name:'Open skate, lights down',note:'The disco ball runs and the lights drop low after 8.',price:'$9'}],
+    0:[{s:'13:00',e:'18:00',name:'Open skate',note:'All ages. Kids 5 and under skate free with a paying adult.',price:'$9'}]
+  };
+  SCHEDULE[4].pop();
+  var DAYNAMES={0:'Sunday',1:'Monday',2:'Tuesday',3:'Wednesday',4:'Thursday',5:'Friday',6:'Saturday'};
+  var dayBtns=[].slice.call(document.querySelectorAll('#dayset button'));
+  var list=document.getElementById('sessionList');
+  var closed=document.getElementById('closedMsg');
+  var now=new Date();
+  var today=now.getDay();
+  var mins=now.getHours()*60+now.getMinutes();
+  function toMin(t){ var p=t.split(':'); return (+p[0])*60+(+p[1]); }
+  function fmt(t){ var p=t.split(':'),h=+p[0],m=p[1],ap=h>=12?'pm':'am'; h=h%12||12; return h+(m==='00'?'':':'+m)+' '+ap; }
+  function isLive(day,ses){ return day===today && mins>=toMin(ses.s) && mins<toMin(ses.e); }
+
+  function render(day){
+    list.innerHTML='';
+    var ses=SCHEDULE[day];
+    dayBtns.forEach(function(b){ b.setAttribute('aria-selected', String(+b.dataset.day===day)); });
+    if(!ses){ list.hidden=true; closed.hidden=false; return; }
+    list.hidden=false; closed.hidden=true;
+    ses.forEach(function(x){
+      var live=isLive(day,x);
+      var li=document.createElement('li');
+      li.className='session'+(live?' live':'');
+      var time=document.createElement('span'); time.className='time';
+      time.textContent=fmt(x.s)+' to '+fmt(x.e);
+      var name=document.createElement('span'); name.className='name';
+      if(live){ var lt=document.createElement('span'); lt.className='live-tag'; lt.innerHTML='<i></i>On now'; name.appendChild(lt); name.appendChild(document.createElement('br')); }
+      name.appendChild(document.createTextNode(x.name));
+      var note=document.createElement('span'); note.className='note'; note.textContent=x.note;
+      var price=document.createElement('span'); price.className='price'; price.textContent=x.price;
+      li.appendChild(time); li.appendChild(name); li.appendChild(note); li.appendChild(price);
+      list.appendChild(li);
+    });
+  }
+  dayBtns.forEach(function(b){ b.addEventListener('click',function(){ render(+b.dataset.day); }); });
+  /* default tab: today if open, else the next open day */
+  var startDay=today;
+  if(!SCHEDULE[startDay]){ for(var i=1;i<=7;i++){ var d=(today+i)%7; if(SCHEDULE[d]){ startDay=d; break; } } }
+  render(startDay);
+
+  /* hours list */
+  var HOURS=[[4,'Thursday','6 pm to 10 pm'],[5,'Friday','6 pm to 11 pm'],[6,'Saturday','1 pm to 5 pm, 7 pm to 11 pm'],[0,'Sunday','1 pm to 6 pm']];
+  var hl=document.getElementById('hoursList');
+  HOURS.forEach(function(h){
+    var li=document.createElement('li');
+    if(h[0]===today) li.className='today';
+    var a=document.createElement('b'); a.textContent=h[1]+(h[0]===today?' (today)':'');
+    var b=document.createElement('span'); b.textContent=h[2];
+    li.appendChild(a); li.appendChild(b); hl.appendChild(li);
+  });
+  [1,2,3].forEach(function(d){
+    var li=document.createElement('li'); li.className='closed-day';
+    var a=document.createElement('b'); a.textContent=DAYNAMES[d];
+    var b=document.createElement('span'); b.textContent='Closed';
+    li.appendChild(a); li.appendChild(b); hl.appendChild(li);
+  });
+
+  /* ---------- reveal on scroll ---------- */
+  var rv=[].slice.call(document.querySelectorAll('.rv'));
+  if(!reduce && 'IntersectionObserver' in window){
+    root.classList.add('anim');
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.12});
+    rv.forEach(function(el){ io.observe(el); });
+  }
+
+  /* ---------- motion pause ---------- */
+  var paused=false, pauseBtn=document.getElementById('pause');
+  pauseBtn.addEventListener('click',function(){
+    paused=!paused;
+    pauseBtn.setAttribute('aria-pressed',String(paused));
+    pauseBtn.setAttribute('aria-label',paused?'Resume motion':'Pause motion');
+    root.dataset.motion=paused?'paused':'';
+  });
+
+  /* ---------- hero: skates follow the pointer and leave a chalk trail ---------- */
+  var hero=document.getElementById('hero');
+  var cvs=document.getElementById('trail');
+  var skL=document.getElementById('skL'), skR=document.getElementById('skR');
+  if(reduce){ cvs.style.display='none'; document.getElementById('skates').style.display='none'; return; }
+  var ctx=cvs.getContext('2d');
+  var W=0,H=0,dpr=1,copyBottom=0;
+  function size(){
+    var r=hero.getBoundingClientRect();
+    W=r.width; H=r.height; dpr=Math.min(window.devicePixelRatio||1,2);
+    var cp=document.querySelector('.hero-copy').getBoundingClientRect();
+    copyBottom=cp.bottom-r.top;
+    cvs.width=Math.floor(W*dpr); cvs.height=Math.floor(H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  size(); window.addEventListener('resize',size);
+  if(document.fonts && document.fonts.ready){ document.fonts.ready.then(function(){ size(); if(!userActive){ var bb=band(); pos.x=bb.cx; pos.y=bb.cy; tx=bb.cx; ty=bb.cy; trail.length=0; } }); }
+
+  function band(){
+    var narrow=W<760;
+    var top=copyBottom+18, bottom=H-52;
+    if(bottom-top<80){ top=H-78; bottom=H-46; }
+    var h=bottom-top;
+    return { cx:W*0.5, cy:(top+bottom)/2, ax:narrow?Math.min(W*0.3,120):Math.min(W*0.34,520), ay:Math.max(4,Math.min(h/2-12,narrow?20:66)) };
+  }
+  var b0=band();
+  var pos={x:b0.cx,y:b0.cy}, tx=pos.x, ty=pos.y;
+  var vel={x:0,y:0};
+  var userActive=false, lastPointer=0;
+  var trail=[];
+  hero.addEventListener('pointermove',function(e){
+    var r=hero.getBoundingClientRect();
+    tx=e.clientX-r.left; ty=e.clientY-r.top;
+    userActive=true; lastPointer=performance.now();
+  },{passive:true});
+  hero.addEventListener('pointerdown',function(e){
+    var r=hero.getBoundingClientRect();
+    tx=e.clientX-r.left; ty=e.clientY-r.top;
+    userActive=true; lastPointer=performance.now();
+  },{passive:true});
+
+  var t0=performance.now();
+  var last=performance.now();
+  function frame(ts){
+    var dt=Math.min(40,ts-last); last=ts;
+    var idle=ts-lastPointer>2600;
+    if(idle){
+      /* lazy figure eight up in the open part of the floor */
+      var t=(ts-t0)/1000*0.42;
+      var bd=band();
+      tx=bd.cx+Math.sin(t)*bd.ax;
+      ty=bd.cy+Math.sin(t*2)*bd.ay*0.5+bd.ay*0.3;
+    }
+    if(paused){ requestAnimationFrame(frame); return; }
+    var k=1-Math.pow(1-0.085,dt/16.67);
+    var px=pos.x, py=pos.y;
+    pos.x+=(tx-pos.x)*k; pos.y+=(ty-pos.y)*k;
+    vel.x=(pos.x-px); vel.y=(pos.y-py);
+    var speed=Math.hypot(vel.x,vel.y);
+    var ang=Math.atan2(vel.y,vel.x)+Math.PI/2;
+    /* smooth heading */
+    if(!frame.ang) frame.ang=ang;
+    var da=Math.atan2(Math.sin(ang-frame.ang),Math.cos(ang-frame.ang));
+    frame.ang+=da*0.18;
+    var nx=-Math.sin(frame.ang+Math.PI/2), ny=-Math.cos(frame.ang+Math.PI/2);
+    /* perpendicular to heading: heading vector is (sin(ang), -cos(ang)) for the svg pointing up */
+    var hx=Math.sin(frame.ang), hy=-Math.cos(frame.ang);
+    var offX=-hy, offY=hx;
+    var gap=Math.max(15,Math.min(24,W*0.018));
+    skL.style.transform='translate('+(pos.x+offX*gap-23)+'px,'+(pos.y+offY*gap-39)+'px) rotate('+(frame.ang*180/Math.PI+8)+'deg)';
+    skR.style.transform='translate('+(pos.x-offX*gap-23)+'px,'+(pos.y-offY*gap-39)+'px) rotate('+(frame.ang*180/Math.PI-8)+'deg)';
+
+    /* trail */
+    if(speed>0.12){
+      trail.push({x:pos.x+offX*gap*0.3,y:pos.y+offY*gap*0.3,life:1});
+      trail.push({x:pos.x-offX*gap*0.3,y:pos.y-offY*gap*0.3,life:1});
+      if(trail.length>260) trail.splice(0,trail.length-260);
+    }
+    ctx.clearRect(0,0,W,H);
+    for(var j=0;j<trail.length;j++){
+      var p=trail[j];
+      p.life-=0.012*(dt/16.67);
+      if(p.life<=0) continue;
+      ctx.beginPath();
+      ctx.fillStyle='rgba(245,228,190,'+(p.life*0.5)+')';
+      ctx.arc(p.x,p.y,1.5+p.life*5.2,0,Math.PI*2);
+      ctx.fill();
+    }
+    trail=trail.filter(function(p){return p.life>0;});
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
