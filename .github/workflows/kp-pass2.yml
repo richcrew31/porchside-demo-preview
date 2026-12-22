@@ -1,0 +1,47 @@
+name: kp-pass2
+on:
+  push:
+    paths:
+      - .github/workflows/kp-pass2.yml
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply fixes
+        run: |
+          python3 - <<'PY'
+          import re
+          p='kp-plumbing.html'
+          s=open(p).read()
+          def r(a,b):
+              global s
+              assert a in s, a[:70]
+              s=s.replace(a,b)
+          r('.scO{fill:none;stroke:var(--ink);stroke-width:32;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:100;','.scO{fill:none;stroke:var(--ink);stroke-width:32;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:0;')
+          r('.scC{fill:none;stroke:var(--cop);stroke-width:22;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:100;','.scC{fill:none;stroke:var(--cop);stroke-width:22;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:0;')
+          r('.scH{fill:none;stroke:var(--copl);stroke-width:6;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;','.scH{fill:none;stroke:var(--copl);stroke-width:6;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:0;')
+          s,n=re.subn(r'\.stick\[data-beat="[123]"\] \.sc[OCH][^{]*\{[^}]*\}','',s)
+          assert n>=1
+          r('.sc-badge{opacity:0;transform:scale(.5);transform-box:fill-box;transform-origin:center;transition:opacity .5s .25s,transform .65s var(--s)}.stick[data-beat="3"] .sc-badge{opacity:1;transform:none}.sc-drop{opacity:0;transition:opacity .5s .5s}.stick[data-beat="3"] .sc-drop{opacity:1}','.sc-badge{opacity:1;transform:none}.sc-drop{opacity:1}')
+          r('.demonote{font-size:.72rem}','.demonote{font-size:.72rem}.demonote .wrap>svg,.pauser{display:none}')
+          r('Call to confirm hours before you head over.','Call to confirm hours.')
+          r('<a href="#visit" style="--i:3"><span>04</span>Visit</a>','<a href="#visit" style="--i:3"><span>04</span>Hours &amp; service area</a>')
+          r('<li><a href="#visit">Visit</a></li>','<li><a href="#visit">Hours &amp; service area</a></li>')
+          r('<div style="margin-top:1rem"><a class="maplink" href="tel:+12253478931" aria-label="Request service from KP Plumbing"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg>Request service</a></div>','')
+          r('<a class="tel" href="tel:+12253478931" style="background:#fffdf7;color:var(--ink)" aria-label="Request service from KP Plumbing"><svg class="ic" aria-hidden="true"><use href="#ph"/></svg><span>Request service</span></a>','')
+          assert 'Request service' not in s
+          assert 'before you head over' not in s
+          open(p,'w').write(s)
+          print('ok', len(s))
+          PY
+          git rm -q .github/workflows/kp-pass2.yml
+      - name: commit
+        run: |
+          git config user.name richcrew31
+          git config user.email thecrew.rich01@gmail.com
+          git add -A
+          git commit -m "kp demo: finished drawing, phone top bar, hours note, menu label, remove request service"
+          git push
